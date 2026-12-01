@@ -1,2 +1,10 @@
 考情查询/app/phase-3c-assets/*.js text eol=lf
 考情查询/data/phase-3c/**/*.json text eol=lf
+扩展资料/** -text
+精品题库/bank/originals/** -text
+精品题库/bank/pdf/** -text
+考情查询/assets/pilot2026/** -text
+考情查询/assets/rc2-version-evidence/** -text
+考情查询/assets/updates/**/*.docx -text
+考情查询/assets/updates/**/*.pdf -text
+下载资源包/** -text

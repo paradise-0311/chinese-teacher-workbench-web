@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-05",
+  "by": "用户",
+  "question_id": "pilot_eab7d389db0a7fbb5d",
+  "paper_id": "七上|26-40-M",
+  "number": "17",
+  "adopted_version": "RC2孙悟空求学版",
+  "work_title": "《西游记》",
+  "primary_label": "主旨与情感理解",
+  "secondary_label": "启示感悟",
+  "auxiliary_detection_points": [
+    "人物求学经历",
+    "情节证据"
+  ],
+  "statistical_category": "启示感悟",
+  "historical_luxun_in_statistics": false,
+  "source_conflict_resolved": false,
+  "source_verification": "采用版本已由用户确认；当前可见PDF仍为鲁迅版，孙悟空版不冒充该PDF原题",
+  "confirmation_text": "确认：40中七上期中第17题最终采用孙悟空求学版。",
+  "authority": "本次用户明确要求优先于审核文件内暂缓及条件化映射建议；其余20条审核结论原样执行。"
+}

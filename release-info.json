@@ -15,5 +15,28 @@
     "materials": 4,
     "questions": 3,
     "sourceSha256": "0b36934fbc62de411f173de9a76afc6aca3e11eea43a8180b2466adb31703cd1"
+  },
+  "originalDownloads": {
+    "version": "github-originals-20261201",
+    "date": "2026-12-01",
+    "files": 675,
+    "bytes": 425313680,
+    "incrementalPackages": [
+      {
+        "path": "下载资源包/R_原始Word与PDF_增量资源包_20261122.zip",
+        "sha256": "1dcd8507c5ee93c82f019378d5b2af22d578fb5b548093e5b12dbb9292012718",
+        "bytes": 72565161,
+        "resources": 77
+      },
+      {
+        "path": "下载资源包/R_现代文新增题库原件_20261124.zip",
+        "sha256": "606f0897e887e077331de9478dd9e8e6adbd097ea1bf43301352eb969506900b",
+        "bytes": 8011158,
+        "resources": 4
+      }
+    ],
+    "deferred": [
+      "R_原始Word与PDF_增量资源包_20261124_十七中.zip"
+    ]
   }
 }

@@ -1,0 +1,349 @@
+{
+  "question_id": "pilot_eab7d389db0a7fbb5d",
+  "confirmation": {
+    "date": "2026-11-05",
+    "by": "用户",
+    "question_id": "pilot_eab7d389db0a7fbb5d",
+    "paper_id": "七上|26-40-M",
+    "number": "17",
+    "adopted_version": "RC2孙悟空求学版",
+    "work_title": "《西游记》",
+    "primary_label": "主旨与情感理解",
+    "secondary_label": "启示感悟",
+    "auxiliary_detection_points": [
+      "人物求学经历",
+      "情节证据"
+    ],
+    "statistical_category": "启示感悟",
+    "historical_luxun_in_statistics": false,
+    "source_conflict_resolved": false,
+    "source_verification": "采用版本已由用户确认；当前可见PDF仍为鲁迅版，孙悟空版不冒充该PDF原题",
+    "confirmation_text": "确认：40中七上期中第17题最终采用孙悟空求学版。",
+    "authority": "本次用户明确要求优先于审核文件内暂缓及条件化映射建议；其余20条审核结论原样执行。"
+  },
+  "conflict": {
+    "id": "conflict:40-7A-Q17:luxun-wukong",
+    "question_id": "pilot_eab7d389db0a7fbb5d",
+    "adopted_version": "RC2孙悟空求学版",
+    "user_decision_date": "2026-11-05",
+    "conflict_retained": true,
+    "visible_pdf_path": "assets/rc2-version-evidence/40中26-27七上期中_可见PDF_鲁迅版.pdf",
+    "visible_pdf_sha256": "5dde8996b11b6dfce47f8e521539e067e13acf30599749265ae17ffcb57570bd",
+    "visible_pdf_page": 4,
+    "visible_pdf_version": "鲁迅弃医从文版",
+    "adopted_version_verified_in_visible_pdf": false
+  },
+  "before": {
+    "question": {
+      "id": "pilot_eab7d389db0a7fbb5d",
+      "paper_id": "七上|26-40-M",
+      "material_id": null,
+      "number": "17",
+      "number_key": "17",
+      "main_number": "17",
+      "text": "17． 求学是成长的重要主题，我们一直在求学之路上不断前进。在《西游记》中，孙悟空也曾拜师求学，颇有收获。他的求学经历带给你怎样的启示？请结合具体内容说一说。（3分）\n第三部分（18题　40分）",
+      "text_scope": "原题组全文，未冒充逐小问切片",
+      "instruction": null,
+      "reviewed_excerpt": "鲁迅仙台弃医从文及其原因",
+      "label_task": "鲁迅仙台弃医从文及其原因",
+      "types": [
+        "人物抉择"
+      ],
+      "abilities": [
+        "情节内容"
+      ],
+      "ability_eligible": false,
+      "blocks": [
+        "名著阅读"
+      ],
+      "themes": [],
+      "genres": [],
+      "score": 3,
+      "group_score": null,
+      "score_note": "明确",
+      "answer_id": "ans_pilot_eab7d389db0a7fbb5d",
+      "answer_status": "原题组参考答案",
+      "source_path": "assets/pilot2026/2026-2027学年河北省石家庄市第四十中学七年级上学期期中语文试卷（含答案）.docx",
+      "source_anchor": "docx:p00137",
+      "source_record_ids": [
+        "pilot:逐题标签:31"
+      ],
+      "history_chart_ids": [],
+      "warnings": [
+        "题型字典未精确匹配；保留ChatGPT原标签，待映射后再参加题型统计",
+        "原题编号需核对；不作为确定题型考查记录",
+        "审核状态：待核"
+      ],
+      "label_status": "待核",
+      "theme_eligible": false,
+      "type_eligible": false,
+      "source": {
+        "path": "assets/pilot2026/2026秋期中三卷_考情逐题标签_供Codex导入.xlsx",
+        "sheet": "逐题标签",
+        "row": 31
+      },
+      "batch": "2026秋期中三卷",
+      "raw_primary_label": "情节内容",
+      "raw_secondary_label": "人物抉择",
+      "classification_status": "非空二级标签待ChatGPT审核",
+      "secondary_required": true
+    },
+    "occurrence": {
+      "id": "pilot_work_f86ada282b98e89df6",
+      "paper_id": "七上|26-40-M",
+      "work_identity": "《朝花夕拾》",
+      "title": "《朝花夕拾》",
+      "formal_reading": false,
+      "basis": [
+        "ChatGPT已审核篇目分类"
+      ],
+      "blocks": [
+        "名著"
+      ],
+      "genres": [
+        "回忆性散文集"
+      ],
+      "themes": [],
+      "question_ids": [
+        "pilot_f51b50abaf2cc88e1f",
+        "pilot_eab7d389db0a7fbb5d"
+      ],
+      "formal_question_numbers": [
+        "16",
+        "17"
+      ],
+      "source_record_ids": [
+        "pilot:篇目分类:7"
+      ],
+      "text": null,
+      "body_status": "原卷正文可查，篇目正文未独立切片",
+      "source_path": "assets/pilot2026/2026-2027学年河北省石家庄市第四十中学七年级上学期期中语文试卷（含答案）.docx",
+      "source_anchor": null,
+      "exam_modes": [
+        "单书"
+      ],
+      "in_class": "整本书",
+      "warnings": [
+        "题16跨篇主题选择；题17弃医从文"
+      ],
+      "paired_ids": [],
+      "source": {
+        "path": "assets/pilot2026/2026秋期中三卷_考情逐题标签_供Codex导入.xlsx",
+        "sheet": "篇目分类",
+        "row": 7
+      },
+      "batch": "2026秋期中三卷",
+      "work_id": "work_9c8f079fb86830fc844e377d",
+      "raw_title": "《朝花夕拾》",
+      "author_source": "鲁迅",
+      "identity_basis": "鲁迅；整本书考查，与历史同书；不计正式阅读",
+      "reading_scope": "名著整本书考查，保留事实，排除481同口径"
+    },
+    "exam_items": [
+      {
+        "id": "pilot:逐题标签:31",
+        "paper_id": "七上|26-40-M",
+        "number": "17",
+        "number_key": "17",
+        "record_code": "pilot_eab7d389db0a7fbb5d",
+        "question_ids": [
+          "pilot_eab7d389db0a7fbb5d"
+        ],
+        "block": "名著阅读",
+        "type": null,
+        "ability": "情节内容",
+        "theme": null,
+        "genre": null,
+        "task": "鲁迅仙台弃医从文及其原因",
+        "question_text": "鲁迅仙台弃医从文及其原因",
+        "answer": null,
+        "score": 3,
+        "group_score": null,
+        "score_note": "明确",
+        "source": {
+          "path": "assets/pilot2026/2026秋期中三卷_考情逐题标签_供Codex导入.xlsx",
+          "sheet": "逐题标签",
+          "row": 31
+        },
+        "status": "待核",
+        "type_eligible": false,
+        "theme_eligible": false,
+        "exam_structure": null,
+        "batch": "2026秋期中三卷",
+        "ability_eligible": false,
+        "raw_primary_label": "情节内容",
+        "raw_secondary_label": "人物抉择",
+        "secondary_required": true,
+        "classification_status": "非空二级标签待ChatGPT审核",
+        "score_group_key": "17",
+        "score_scope_basis": "原卷题号与题组分值；父题只计一次"
+      }
+    ]
+  },
+  "after": {
+    "question_text": "17． 求学是成长的重要主题，我们一直在求学之路上不断前进。在《西游记》中，孙悟空也曾拜师求学，颇有收获。他的求学经历带给你怎样的启示？请结合具体内容说一说。（3分）",
+    "answer_text": "17．示例：①求学要目标坚定，不畏艰难。孙悟空为求学访道，离开花果山，漂洋过海、四处寻访，最终拜菩提祖师为师。②求学要勤奋踏实，持之以恒。他入门后多年学习言语礼貌、讲经论道，并做扫地、锄园等杂务。③求学要善于思考，用心领悟。他从祖师敲头三下、背手入内的举动中领悟暗示，三更从后门求教，学得真传。（结合具体情节，启示合理即可。）",
+    "work_title": "《西游记》",
+    "primary_label": "主旨与情感理解",
+    "secondary_label": "启示感悟",
+    "auxiliary_detection_points": [
+      "人物求学经历",
+      "情节证据"
+    ],
+    "source_kind": "用户确认采用的修订版本",
+    "source_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.docx",
+    "source_anchor": "bookmark:question17",
+    "answer_source_anchor": "bookmark:answer17"
+  },
+  "historical_luxun_version": {
+    "version_id": "history:40-7A-Q17:luxun",
+    "adopted": false,
+    "status": "未采用的历史版本",
+    "statistics_eligible": false,
+    "work_title": "《朝花夕拾》",
+    "primary_label": "情节内容",
+    "secondary_label": "人物抉择",
+    "question_text": "17．读《朝花夕拾》，我们可以追寻鲁迅先生思想变化的轨迹。请概括鲁迅先生在日本仙台学医时做出的人生抉择，并简述原因。（3分）",
+    "question_source": "当前可见PDF第4页，已视觉核验；原卷未附答案",
+    "answer_summary": "弃医从文；匿名信和看电影事件引发精神救国的认识",
+    "answer_source": "专业审核JSON中先前Word版答案要点；不是PDF原始参考答案",
+    "raw_question_snapshot": {
+      "id": "pilot_eab7d389db0a7fbb5d",
+      "paper_id": "七上|26-40-M",
+      "material_id": null,
+      "number": "17",
+      "number_key": "17",
+      "main_number": "17",
+      "text": "17． 求学是成长的重要主题，我们一直在求学之路上不断前进。在《西游记》中，孙悟空也曾拜师求学，颇有收获。他的求学经历带给你怎样的启示？请结合具体内容说一说。（3分）\n第三部分（18题　40分）",
+      "text_scope": "原题组全文，未冒充逐小问切片",
+      "instruction": null,
+      "reviewed_excerpt": "鲁迅仙台弃医从文及其原因",
+      "label_task": "鲁迅仙台弃医从文及其原因",
+      "types": [
+        "人物抉择"
+      ],
+      "abilities": [
+        "情节内容"
+      ],
+      "ability_eligible": false,
+      "blocks": [
+        "名著阅读"
+      ],
+      "themes": [],
+      "genres": [],
+      "score": 3,
+      "group_score": null,
+      "score_note": "明确",
+      "answer_id": "ans_pilot_eab7d389db0a7fbb5d",
+      "answer_status": "原题组参考答案",
+      "source_path": "assets/pilot2026/2026-2027学年河北省石家庄市第四十中学七年级上学期期中语文试卷（含答案）.docx",
+      "source_anchor": "docx:p00137",
+      "source_record_ids": [
+        "pilot:逐题标签:31"
+      ],
+      "history_chart_ids": [],
+      "warnings": [
+        "题型字典未精确匹配；保留ChatGPT原标签，待映射后再参加题型统计",
+        "原题编号需核对；不作为确定题型考查记录",
+        "审核状态：待核"
+      ],
+      "label_status": "待核",
+      "theme_eligible": false,
+      "type_eligible": false,
+      "source": {
+        "path": "assets/pilot2026/2026秋期中三卷_考情逐题标签_供Codex导入.xlsx",
+        "sheet": "逐题标签",
+        "row": 31
+      },
+      "batch": "2026秋期中三卷",
+      "raw_primary_label": "情节内容",
+      "raw_secondary_label": "人物抉择",
+      "classification_status": "非空二级标签待ChatGPT审核",
+      "secondary_required": true
+    }
+  },
+  "evidence_files": [
+    {
+      "path": "40中26-27七上期中_可见PDF_鲁迅版.pdf",
+      "sha256": "5dde8996b11b6dfce47f8e521539e067e13acf30599749265ae17ffcb57570bd"
+    },
+    {
+      "path": "RC2_21条题型标签专业审核_20261104.json",
+      "sha256": "e4cd6ecde22ba2c0cc148a075401b9f6ee8facc61724fa27d2cfc699c9345deb"
+    },
+    {
+      "path": "可见PDF_第4页.png",
+      "sha256": "5749cebf6e3334fef4aada6fc519d17e183b4b692e94f860d261bd1642cb2145"
+    },
+    {
+      "path": "用户最终版本确认_20261105.json",
+      "sha256": "f31bbb7d7458796d1a90f7a9cde58243abb035a1ed93a54829307b51a883ffff"
+    }
+  ],
+  "boundary_and_source_fix_20261105": {
+    "question_id": "pilot_eab7d389db0a7fbb5d",
+    "before": {
+      "question_text": "17． 求学是成长的重要主题，我们一直在求学之路上不断前进。在《西游记》中，孙悟空也曾拜师求学，颇有收获。他的求学经历带给你怎样的启示？请结合具体内容说一说。（3分）\n第三部分（18题　40分）",
+      "answer_text": "17．示例：①求学要目标坚定，不畏艰难。孙悟空为求学访道，离开花果山，漂洋过海、四处寻访，最终拜菩提祖师为师。②求学要勤奋踏实，持之以恒。他入门后多年学习言语礼貌、讲经论道，并做扫地、锄园等杂务。③求学要善于思考，用心领悟。他从祖师敲头三下、背手入内的举动中领悟暗示，三更从后门求教，学得真传。（结合具体情节，启示合理即可。）\n第三部分 作文",
+      "source_path": "assets/pilot2026/2026-2027学年河北省石家庄市第四十中学七年级上学期期中语文试卷（含答案）.docx"
+    },
+    "after": {
+      "question_text": "17． 求学是成长的重要主题，我们一直在求学之路上不断前进。在《西游记》中，孙悟空也曾拜师求学，颇有收获。他的求学经历带给你怎样的启示？请结合具体内容说一说。（3分）",
+      "answer_text": "17．示例：①求学要目标坚定，不畏艰难。孙悟空为求学访道，离开花果山，漂洋过海、四处寻访，最终拜菩提祖师为师。②求学要勤奋踏实，持之以恒。他入门后多年学习言语礼貌、讲经论道，并做扫地、锄园等杂务。③求学要善于思考，用心领悟。他从祖师敲头三下、背手入内的举动中领悟暗示，三更从后门求教，学得真传。（结合具体情节，启示合理即可。）",
+      "source_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.docx",
+      "question_anchor": "bookmark:question17",
+      "answer_anchor": "bookmark:answer17"
+    },
+    "removed_only": [
+      "\n第三部分（18题　40分）",
+      "\n第三部分 作文"
+    ],
+    "revision_document": {
+      "kind": "user_confirmed_revision",
+      "label": "用户确认采用的修订版本",
+      "docx_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.docx",
+      "docx_sha256": "50e62aa8b006332132d3d83ca1c14dbebdb8e522a84da860516c115f74e3cba1",
+      "html_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.html",
+      "question_anchor": "bookmark:question17",
+      "answer_anchor": "bookmark:answer17",
+      "adopted_at": "2026-11-05",
+      "not_the_visible_pdf_original": true
+    },
+    "original_evidence": {
+      "path": "assets/rc2-version-evidence/40中26-27七上期中_可见PDF_鲁迅版.pdf",
+      "sha256": "5dde8996b11b6dfce47f8e521539e067e13acf30599749265ae17ffcb57570bd",
+      "page": 4,
+      "version": "鲁迅弃医从文版",
+      "role": "旧版原卷证据，未采用的历史版本",
+      "statistics_eligible": false
+    },
+    "professional_labels_unchanged": true,
+    "statistics_payloads_unchanged": true
+  },
+  "history_before_boundary_cleanup": {
+    "question_text": "17． 求学是成长的重要主题，我们一直在求学之路上不断前进。在《西游记》中，孙悟空也曾拜师求学，颇有收获。他的求学经历带给你怎样的启示？请结合具体内容说一说。（3分）",
+    "answer_text": "17．示例：①求学要目标坚定，不畏艰难。孙悟空为求学访道，离开花果山，漂洋过海、四处寻访，最终拜菩提祖师为师。②求学要勤奋踏实，持之以恒。他入门后多年学习言语礼貌、讲经论道，并做扫地、锄园等杂务。③求学要善于思考，用心领悟。他从祖师敲头三下、背手入内的举动中领悟暗示，三更从后门求教，学得真传。（结合具体情节，启示合理即可。）",
+    "work_title": "《西游记》",
+    "primary_label": "主旨与情感理解",
+    "secondary_label": "启示感悟",
+    "auxiliary_detection_points": [
+      "人物求学经历",
+      "情节证据"
+    ],
+    "source_kind": "用户确认采用的修订版本",
+    "source_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.docx",
+    "source_anchor": "bookmark:question17",
+    "answer_source_anchor": "bookmark:answer17"
+  },
+  "revision_document": {
+    "kind": "user_confirmed_revision",
+    "label": "用户确认采用的修订版本",
+    "docx_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.docx",
+    "docx_sha256": "50e62aa8b006332132d3d83ca1c14dbebdb8e522a84da860516c115f74e3cba1",
+    "html_path": "assets/revisions/40中七上期中第17题_孙悟空求学_用户确认修订版_20261105.html",
+    "question_anchor": "bookmark:question17",
+    "answer_anchor": "bookmark:answer17",
+    "adopted_at": "2026-11-05",
+    "not_the_visible_pdf_original": true
+  }
+}
