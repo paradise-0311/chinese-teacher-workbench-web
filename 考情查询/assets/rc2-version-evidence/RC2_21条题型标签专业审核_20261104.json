@@ -1,0 +1,143 @@
+{
+  "批次": "2026秋期中三卷 / V0.2.0 RC2",
+  "审核人": "ChatGPT（专业标签审核）",
+  "审核日期": "2026-11-04",
+  "统计": {
+    "提交审核": 21,
+    "可按既有字典映射": 20,
+    "需确认原卷版本后再映射": 1,
+    "新建二级统计码": 0
+  },
+  "使用说明": [
+    "以question_id为主键；label_source_row只用于辅助定位原导入表。",
+    "review_decision=通过的approved_category均逐项核对过RC2 seed_facts.json的dictionary.types原有值，不得新造分类名称。",
+    "approved_category仅为历史考情二级题型统计映射，保留原始一级/二级标签、原题文字及具体检测任务用于追溯。",
+    "review_decision=暂缓的记录必须保留type_eligible=false，待原卷版本确认后再执行条件化映射。",
+    "不要将本文件直接替换已审核的题目正文、答案、素材身份或题库标签；由Codex按现有入库结构写入并做回归测试。"
+  ],
+  "需单独核验的源版本冲突": {
+    "question_id": "pilot_eab7d389db0a7fbb5d",
+    "paper_id": "七上|26-40-M",
+    "number": "17",
+    "label_source_row": 31,
+    "先前上传的Word卷": {
+      "题干要点": "读《朝花夕拾》，概括鲁迅在仙台学医时的人生抉择并说明原因",
+      "答案要点": "弃医从文；匿名信和看电影事件引发精神救国的认识",
+      "可用既有分类": "内容理解、概括、原因或表达分析"
+    },
+    "RC2数据版本": {
+      "题干要点": "《西游记》孙悟空拜师求学的经历给自己的启示，要求结合情节",
+      "答案要点": "求学目标、勤奋坚持、善于思考等",
+      "可用既有分类": "跨文本、跨情境或新概念应用"
+    },
+    "问题性质": "同一学校同一题号存在两个题干及对应答案版本，但RC2新题干沿用旧版任务标签；必须由用户确认作为正式考情的试卷版本。",
+    "处理要求": "原卷文件SHA、用户确认的最终版本、文本差异、替换记录必须留痕；确认前不参与题型频次统计。"
+  },
+  "labels": [
+    {
+      "question_id": "pilot_b264b6f7e7008c1a3e", "paper_id": "七上|26-40-M", "number": "3", "group": "基础", "label_source_row": 6,
+      "raw_primary": "文学文化常识", "raw_secondary": "辨析", "approved_category": "文学文化常识｜文学/文化常识辨析", "review_decision": "通过",
+      "reason": "四书组合与文学作品常识的正误辨析，归入原有文化常识辨析。"
+    },
+    {
+      "question_id": "pilot_b25427a6dee406f28a", "paper_id": "七上|26-40-M", "number": "4(2)", "group": "基础", "label_source_row": 8,
+      "raw_primary": "语言得体", "raw_secondary": "敬辞谦辞", "approved_category": "语言得体｜场合用语/敬辞谦辞", "review_decision": "通过",
+      "reason": "邀请函情境中选择莅临、高见。注意旧Word文件此处有〔缺字待核〕，RC2改成了正确两字；文本勘误须另记，不影响标签。"
+    },
+    {
+      "question_id": "pilot_127c3a14f710b8c18d", "paper_id": "七上|26-40-M", "number": "6", "group": "古诗", "label_source_row": 16,
+      "raw_primary": "内容理解", "raw_secondary": "综合理解辨析", "approved_category": "诗文综合内容理解选择", "review_decision": "通过",
+      "reason": "《闻王昌龄左迁龙标遥有此寄》《龙标野宴》双诗内容、时令和情境辨析选择题。"
+    },
+    {
+      "question_id": "pilot_13cc705c232b5a0a16", "paper_id": "七上|26-40-M", "number": "7", "group": "古诗", "label_source_row": 17,
+      "raw_primary": "思想感情", "raw_secondary": "情感态度理解", "approved_category": "情感比较", "review_decision": "通过",
+      "reason": "比较两诗共同意象及李白与王昌龄的愁情差异；意象识别保留在具体任务描述。"
+    },
+    {
+      "question_id": "pilot_f51b50abaf2cc88e1f", "paper_id": "七上|26-40-M", "number": "16", "group": "名著", "label_source_row": 30,
+      "raw_primary": "主题理解", "raw_secondary": "篇目匹配", "approved_category": "主题匹配", "review_decision": "通过",
+      "reason": "《朝花夕拾》选择童年、成长或父子主题并匹配篇目、说明理由。"
+    },
+    {
+      "question_id": "pilot_eab7d389db0a7fbb5d", "paper_id": "七上|26-40-M", "number": "17", "group": "名著", "label_source_row": 31,
+      "raw_primary": "情节内容", "raw_secondary": "人物抉择", "approved_category": null, "review_decision": "暂缓",
+      "reason": "标签说鲁迅弃医从文，RC2题干与答案却已替换成孙悟空求学；先确认最终试卷版本，再按上方条件分类。"
+    },
+    {
+      "question_id": "pilot_fdc3278e56bc3cce88", "paper_id": "八上|26-40-M", "number": "2(1)", "group": "基础", "label_source_row": 37,
+      "raw_primary": "综合性学习", "raw_secondary": "新闻标题", "approved_category": "新闻｜新闻标题拟写", "review_decision": "通过",
+      "reason": "为石家庄诚信主题新闻拟不超过15字的标题。"
+    },
+    {
+      "question_id": "pilot_0a1511fd83c4b754cf", "paper_id": "八上|26-40-M", "number": "2(2)", "group": "基础", "label_source_row": 38,
+      "raw_primary": "综合性学习", "raw_secondary": "活动设计", "approved_category": "综合性学习｜活动设计/材料探究", "review_decision": "通过",
+      "reason": "在征文比赛之外另拟两种诚信主题活动，属于活动设计。"
+    },
+    {
+      "question_id": "pilot_6bf027c707dea06686", "paper_id": "八上|26-40-M", "number": "4①", "group": "古诗", "label_source_row": 45,
+      "raw_primary": "文学常识", "raw_secondary": "文体识别", "approved_category": "文学常识/体裁", "review_decision": "通过",
+      "reason": "判断《黄鹤楼》《登金陵凤凰台》共同体裁为七言律诗。"
+    },
+    {
+      "question_id": "pilot_9da4cf4990502ec5f6", "paper_id": "八上|26-40-M", "number": "4②", "group": "古诗", "label_source_row": 46,
+      "raw_primary": "内容理解", "raw_secondary": "诗句关键词理解", "approved_category": "内容理解", "review_decision": "通过",
+      "reason": "根据两诗同用的空字及物是人非的语境填空；保留关键词定位描述，不另立细碎统计码。"
+    },
+    {
+      "question_id": "pilot_51225f20046410ebfe", "paper_id": "八上|26-40-M", "number": "5", "group": "古诗", "label_source_row": 47,
+      "raw_primary": "内容理解", "raw_secondary": "综合理解辨析", "approved_category": "诗文综合内容理解选择", "review_decision": "通过",
+      "reason": "两首登临怀古诗综合理解与情感辨析选择题。"
+    },
+    {
+      "question_id": "pilot_fedbba387d0911f649", "paper_id": "八上|26-40-M", "number": "6", "group": "古诗", "label_source_row": 48,
+      "raw_primary": "内容赏析", "raw_secondary": "语言文字赏析", "approved_category": "词语赏析", "review_decision": "通过",
+      "reason": "赏析历历、萋萋叠字的表达效果，重点在词语表达。"
+    },
+    {
+      "question_id": "pilot_9c7b319f4d1f606828", "paper_id": "八上|26-40-M", "number": "15(1)", "group": "名著", "label_source_row": 61,
+      "raw_primary": "情节内容", "raw_secondary": "人物识别与典型事件", "approved_category": "内容理解、概括、原因或表达分析", "review_decision": "通过",
+      "reason": "《红岩》结合片段识别许云峰并概括狱中挖通道的事件；单问同时含人名识记和事件概括，按综合主任务计一次，不拆成两道题。"
+    },
+    {
+      "question_id": "pilot_b151165dc1f2daf2ff", "paper_id": "八上|26-40-M", "number": "15(2)", "group": "名著", "label_source_row": 62,
+      "raw_primary": "情节内容", "raw_secondary": "人物及事件", "approved_category": "情节、篇目或顺序识记", "review_decision": "通过",
+      "reason": "《红岩》甫志高叛变、成岗被捕前预警的具体事件回忆。"
+    },
+    {
+      "question_id": "pilot_915011bbcf3f71ae6e", "paper_id": "八上|26-40-M", "number": "15(3)", "group": "名著", "label_source_row": 63,
+      "raw_primary": "迁移拓展", "raw_secondary": "精神理解与生活联系", "approved_category": "跨文本、跨情境或新概念应用", "review_decision": "通过",
+      "reason": "把红岩精神迁移到学生本人学习与生活情境，具有明确跨情境要求。"
+    },
+    {
+      "question_id": "pilot_3db6e9425dadbaf7fc", "paper_id": "七上|26-27-M", "number": "1(3)", "group": "基础", "label_source_row": 68,
+      "raw_primary": "字词基础", "raw_secondary": "工具书检字", "approved_category": "音序查字法", "review_decision": "通过",
+      "reason": "粗犷的犷字，音序G、音节guang，已有同名分类。"
+    },
+    {
+      "question_id": "pilot_ba3ea80563242bb87c", "paper_id": "七上|26-27-M", "number": "2", "group": "基础", "label_source_row": 70,
+      "raw_primary": "文学文化常识", "raw_secondary": "辨析", "approved_category": "文学文化常识｜文学/文化常识辨析", "review_decision": "通过",
+      "reason": "判断作家作品及令尊、令堂、家父、家母称谓表述正误。"
+    },
+    {
+      "question_id": "pilot_6c14541f56c8e63d4e", "paper_id": "七上|26-27-M", "number": "4", "group": "古诗", "label_source_row": 79,
+      "raw_primary": "内容理解", "raw_secondary": "综合理解辨析", "approved_category": "诗文综合内容理解选择", "review_decision": "通过",
+      "reason": "《天净沙·秋思》《秋词》双诗景物、手法和内容理解选择题。"
+    },
+    {
+      "question_id": "pilot_978798504a45516f00", "paper_id": "七上|26-27-M", "number": "5", "group": "古诗", "label_source_row": 80,
+      "raw_primary": "思想感情", "raw_secondary": "情感态度理解", "approved_category": "情感态度比较概括", "review_decision": "通过",
+      "reason": "结合《天净沙·秋思》与《秋词》的不同思想感情设计末句朗读语调；朗读操作保留在任务检索文本。"
+    },
+    {
+      "question_id": "pilot_2f176789a32441c88e", "paper_id": "七上|26-27-M", "number": "18", "group": "名著", "label_source_row": 99,
+      "raw_primary": "阅读方法", "raw_secondary": "篇目选择", "approved_category": "依据阅读目的判断或调用阅读方法", "review_decision": "通过",
+      "reason": "针对了解鲁迅童年的阅读目的，利用《朝花夕拾》目录浏览筛选篇目。"
+    },
+    {
+      "question_id": "pilot_644d0cbbdde3d4247c", "paper_id": "七上|26-27-M", "number": "19", "group": "名著", "label_source_row": 100,
+      "raw_primary": "人物形象", "raw_secondary": "人物档案", "approved_category": "人物形象/心理/关系理解", "review_decision": "通过",
+      "reason": "以身份、典型事件与作者印象制作阿长、范爱农或藤野先生人物档案。"
+    }
+  ]
+}
