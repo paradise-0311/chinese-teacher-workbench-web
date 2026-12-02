@@ -10,7 +10,7 @@ root.KQStageView={create:function({stageEngine,engine,view,h,btn,show,meta,evide
   return '<section class="stage-chart '+(material?'stage-chart-theme':'')+'" data-chart="'+c.id+'" data-unit="'+c.unit+'" data-denominator="'+c.denominator+'"><header><h3>'+h(c.title)+'</h3></header>'+
     (c.rows.length?'<ol class="stage-bar-list">'+c.rows.slice(0,5).map(bar).join('')+'</ol>':'<p class="stage-no-data">当前范围暂无可计入此图的记录。</p>')+
     (c.rows.length>5?'<details class="stage-chart-more"><summary>查看其余 '+(c.rows.length-5)+' 个类别</summary><ol class="stage-bar-list" start="6">'+c.rows.slice(5).map(bar).join('')+'</ol></details>':'')+
-    (links.length?'<p class="stage-chart-coverage">'+links.join(' · ')+'</p>':'')+'</section>';
+    (links.length?'<details class="stage-chart-more stage-chart-audit"><summary>数据核对</summary><div class="stage-chart-actions">'+links.join(' ')+'</div></details>':'')+'</section>';
  }
  function block(b){return '<section class="stage-chart-block" data-stage-block="'+b.id+'"><header class="stage-block-heading"><h2>'+btn(b.title,'stage-block',b.id,'text-button')+'</h2></header><div class="stage-chart-grid">'+b.charts.map(chart).join('')+'</div><p class="stage-block-evidence">'+btn(b.id===5?'查阅作文原题':'查阅本板块原题','stage-content',b.id)+'</p></section>';}
  function scopeLabel(f){

@@ -268,6 +268,9 @@ body[data-mobile-ui] .home-entries > a:first-child {
 body[data-mobile-ui] .home-entries > a:last-child {
   grid-column: 1 / -1;
 }
+body[data-mobile-ui] .home-entries > a:nth-child(4):last-child {
+  grid-column: auto;
+}
 body[data-mobile-ui] .m-bank-entry {
   display: flex;
   flex-direction: column;
