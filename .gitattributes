@@ -8,3 +8,5 @@
 考情查询/assets/updates/**/*.docx -text
 考情查询/assets/updates/**/*.pdf -text
 下载资源包/** -text
+工作台资源/原件下载.*.js -text
+考情查询/data/phase-3c/**/manifest.json -text

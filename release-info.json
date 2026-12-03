@@ -1,9 +1,9 @@
 {
-  "release": "v1.3.2-confirmed-reading-group",
-  "sourceCommit": "bbdeb2e2126ec45a36c74b53ef47a759122a2f54",
+  "release": "v1.4.0-classical-lexicon",
+  "sourceCommit": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
   "dataVersion": "bfbf4d0ef9376b4a5a59",
   "manifest": "考情查询/data/phase-3c/bfbf4d0ef9376b4a5a59/manifest.json",
-  "previousMain": "25fa88ffde293f65b67335e8d3266d8ce68bde6e",
+  "previousMain": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
   "bankVersion": "04baccaa7f589312e180",
@@ -38,5 +38,16 @@
     "deferred": [
       "R_原始Word与PDF_增量资源包_20261124_十七中.zip"
     ]
+  },
+  "classicalLexicon": {
+    "uiVersion": "lexicon-ui-4-20261202",
+    "dataVersion": "phase2-jyeoo-review-20261202",
+    "sourceDatabaseSha256": "2531c94e41eb2654e812d04e2e7e8b7db02ba5be178ea0a86b813f1c0ae43a66",
+    "effectiveWords": 250,
+    "directExams": 509,
+    "standardSenses": 304,
+    "formalExamPapers": 142,
+    "route": "topics/textbook",
+    "reviewedDataUnchanged": true
   }
 }
