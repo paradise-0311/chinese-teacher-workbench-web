@@ -1,8 +1,8 @@
 {
   "release": "v1.4.0-classical-lexicon",
   "sourceCommit": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
-  "dataVersion": "8ebe86b743ca98928015",
-  "manifest": "考情查询/data/phase-3c/8ebe86b743ca98928015/manifest.json",
+  "dataVersion": "1fb3f6cc1aff052e4453",
+  "manifest": "考情查询/data/phase-3c/1fb3f6cc1aff052e4453/manifest.json",
   "previousMain": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
@@ -20,7 +20,7 @@
     "version": "github-originals-20261203-43-midterm",
     "date": "2026-12-03",
     "files": 679,
-    "bytes": 426650380,
+    "bytes": 426647159,
     "incrementalPackages": [
       {
         "path": "下载资源包/R_原始Word与PDF_增量资源包_20261122.zip",
@@ -71,5 +71,20 @@
     "date": "2026-12-03",
     "lexiconDataVersion": "phase2-textbook-relations-20261203",
     "lexiconCorpusExpanded": false
+  },
+  "samePaperRevision": {
+    "parentCommit": "a6aa82230dfe002ff6de2ab22e5e8608e1fadcb5",
+    "previousDataVersion": "8ebe86b743ca98928015",
+    "paperId": "九上|26-43-S2",
+    "date": "2026-12-03",
+    "correctedEditorialAnswers": [
+      "Q2: C（伤痕累累lěi lěi）",
+      "Q8①: 蹴尔而与之"
+    ],
+    "formattedArtifactsUpdated": 4,
+    "paperCountUnchanged": 147,
+    "questionPositionsUnchanged": 31,
+    "studentTextAndScoresUnchanged": true,
+    "questionBankAndLexiconUnchanged": true
   }
 }
