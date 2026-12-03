@@ -1,6 +1,6 @@
 (function (root) {
   'use strict';
-  const version = 'phase2-jyeoo-review-20261202';
+  const version = 'phase2-textbook-relations-20261203';
   const uiVersion = 'lexicon-ui-4-20261202';
   const base = 'data/classical-lexicon/' + version + '/';
   const jobs = new Map(), cache = new Map();

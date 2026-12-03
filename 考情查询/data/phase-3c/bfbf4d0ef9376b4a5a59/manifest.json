@@ -5962,10 +5962,10 @@
     "stage": "期中"
   },
   "runtime": {
-    "url": "app/phase-3c-assets/runtime-24c5fc12eab3b98d92aa.js",
-    "sha256": "24c5fc12eab3b98d92aa53abdaf6d8477541748206d89c4b493826f3a86e22bb",
-    "bytes": 283004,
-    "gzipBytes": 56054
+    "url": "app/phase-3c-assets/runtime-87f3e642b5e5e097c1fd.js",
+    "sha256": "87f3e642b5e5e097c1fd9f88729858531f2d8a196628485021fc850eb2ca1095",
+    "bytes": 283018,
+    "gzipBytes": 56056
   },
   "reviewedThemeUpdate": {
     "date": "2026-11-25",

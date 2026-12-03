@@ -41,13 +41,24 @@
   },
   "classicalLexicon": {
     "uiVersion": "lexicon-ui-4-20261202",
-    "dataVersion": "phase2-jyeoo-review-20261202",
+    "dataVersion": "phase2-textbook-relations-20261203",
     "sourceDatabaseSha256": "2531c94e41eb2654e812d04e2e7e8b7db02ba5be178ea0a86b813f1c0ae43a66",
     "effectiveWords": 250,
     "directExams": 509,
     "standardSenses": 304,
     "formalExamPapers": 142,
     "route": "topics/textbook",
-    "reviewedDataUnchanged": true
+    "reviewedDataUnchanged": false,
+    "controllerRevision": "lexicon-textbook-relations-20261203",
+    "examDataUnchanged": true,
+    "textbookRelationReview": {
+      "batch": "textbook-relations-20261203",
+      "sourceDataVersion": "phase2-jyeoo-review-20261202",
+      "sameMeaningCorrections": 19,
+      "differentMeaningCorrections": 6,
+      "addedExamples": 2,
+      "examRecordsUnchanged": true,
+      "standardSensesUnchanged": true
+    }
   }
 }
