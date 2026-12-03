@@ -1,8 +1,8 @@
 {
   "release": "v1.4.0-classical-lexicon",
   "sourceCommit": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
-  "dataVersion": "bfbf4d0ef9376b4a5a59",
-  "manifest": "考情查询/data/phase-3c/bfbf4d0ef9376b4a5a59/manifest.json",
+  "dataVersion": "8ebe86b743ca98928015",
+  "manifest": "考情查询/data/phase-3c/8ebe86b743ca98928015/manifest.json",
   "previousMain": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
@@ -17,10 +17,10 @@
     "sourceSha256": "0b36934fbc62de411f173de9a76afc6aca3e11eea43a8180b2466adb31703cd1"
   },
   "originalDownloads": {
-    "version": "github-originals-20261201",
-    "date": "2026-12-01",
-    "files": 675,
-    "bytes": 425313680,
+    "version": "github-originals-20261203-43-midterm",
+    "date": "2026-12-03",
+    "files": 679,
+    "bytes": 426650380,
     "incrementalPackages": [
       {
         "path": "下载资源包/R_原始Word与PDF_增量资源包_20261122.zip",
@@ -60,5 +60,16 @@
       "examRecordsUnchanged": true,
       "standardSensesUnchanged": true
     }
+  },
+  "examIncrementalIntake": {
+    "batch": "20261203_43中九上二阶",
+    "baselineCommit": "7439601a969c15ddbfae546577ab5c5a0cc91e91",
+    "previousDataVersion": "bfbf4d0ef9376b4a5a59",
+    "papers": 149,
+    "mainPapers": 147,
+    "paperId": "九上|26-43-S2",
+    "date": "2026-12-03",
+    "lexiconDataVersion": "phase2-textbook-relations-20261203",
+    "lexiconCorpusExpanded": false
   }
 }
