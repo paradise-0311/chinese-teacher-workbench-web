@@ -1,8 +1,8 @@
 {
   "release": "v1.4.0-classical-lexicon",
   "sourceCommit": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
-  "dataVersion": "1fb3f6cc1aff052e4453",
-  "manifest": "考情查询/data/phase-3c/1fb3f6cc1aff052e4453/manifest.json",
+  "dataVersion": "ea478aa0c09db46c2aae",
+  "manifest": "考情查询/data/phase-3c/ea478aa0c09db46c2aae/manifest.json",
   "previousMain": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
@@ -41,16 +41,16 @@
   },
   "classicalLexicon": {
     "uiVersion": "lexicon-ui-4-20261202",
-    "dataVersion": "phase2-textbook-relations-20261203",
+    "dataVersion": "fullsync-43-midterm-20261204",
     "sourceDatabaseSha256": "2531c94e41eb2654e812d04e2e7e8b7db02ba5be178ea0a86b813f1c0ae43a66",
-    "effectiveWords": 250,
-    "directExams": 509,
-    "standardSenses": 304,
-    "formalExamPapers": 142,
+    "effectiveWords": 251,
+    "directExams": 511,
+    "standardSenses": 305,
+    "formalExamPapers": 143,
     "route": "topics/textbook",
     "reviewedDataUnchanged": false,
-    "controllerRevision": "lexicon-textbook-relations-20261203",
-    "examDataUnchanged": true,
+    "controllerRevision": "fullsync-43-20261204",
+    "examDataUnchanged": false,
     "textbookRelationReview": {
       "batch": "textbook-relations-20261203",
       "sourceDataVersion": "phase2-jyeoo-review-20261202",
@@ -86,5 +86,31 @@
     "questionPositionsUnchanged": 31,
     "studentTextAndScoresUnchanged": true,
     "questionBankAndLexiconUnchanged": true
+  },
+  "fullModuleSync": {
+    "batch": "20261204_43中全模块同步",
+    "paperId": "九上|26-43-S2",
+    "date": "2026-12-04",
+    "baselineCommit": "cfc6e283cc4f8164b23d1f80093eb10d27348f5f",
+    "maintenanceTarget": "web-only",
+    "status": "validated",
+    "mainPapersUnchanged": 147,
+    "questionPositionsUnchanged": 31,
+    "essayForm": "材料",
+    "essayTheme": "成长主题",
+    "readingTheme": {
+      "main": "人物风范",
+      "secondary": "亲情家庭"
+    },
+    "addedLexiconWords": 1,
+    "addedLexiconExams": 2,
+    "addedTextbookRelations": 1,
+    "addedImplicitRecords": 6,
+    "questionBankUnchanged": true
+  },
+  "maintenancePolicy": {
+    "target": "web-only",
+    "effectiveDate": "2026-12-04",
+    "offlineEditionUpdated": false
   }
 }
