@@ -1,8 +1,9 @@
 (function (root) {
   'use strict';
   const version = 'function-words-phase4-20261204';
-  const uiVersion = 'function-words-phase4-20261204';
+  const uiVersion = 'textbook-scope-ui-20261204';
   const base = 'data/function-words/' + version + '/';
+  const textbookScopeSpec={"path":"data/textbook-scope/scope-6ca12bd5b20db9bf.json","bytes":63409,"sha256":"6ca12bd5b20db9bf3427e1de3a512821d064e2241758f10abc6dd2530f278f23"};
   const jobs = new Map(), cache = new Map();
   let manifest, index, ready, sharedReady;
   const anchorBindings = new WeakMap();
@@ -124,15 +125,17 @@
   async function ensure() {
     if (!ready) ready = (async () => {
       loadStyle();
-      await RC4StaticLoader.loadScript('app/classical-lexicon-engine.js?v=textbook-coverage-20261204', {sha256:'add095b2ac6d2c35e8162ba2bdd3a4ab0d168f767acefcceb343bd5728dddecd',verify:()=>!!root.KQLexiconEngine});
+      await RC4StaticLoader.loadScript('app/classical-lexicon-engine.js?v=textbook-scope-ui-20261204', {sha256:'e5792b7b516ae40265802e7f45e81ebed9928fd6fde05d475686229889932f81',verify:()=>!!root.KQLexiconEngine});
       await Promise.all([
-        RC4StaticLoader.loadScript('app/function-words-engine.js?v=' + version, {sha256:'d495b60ddc9811ae433c7e9074ca7ae41aac729673707f9aeb89ce5f66c9c5cf',verify: () => !!root.KQFunctionWordsEngine}),
-        RC4StaticLoader.loadScript('app/function-words-view.js?v=' + uiVersion, {sha256:'97045fd19f2c5ecd5fd83ed78ff08c51a84af058af53258e17f84b22cfd7f7db',verify: () => !!root.KQFunctionWordsView}),
+        RC4StaticLoader.loadScript('app/function-words-engine.js?v=' + uiVersion, {sha256:'0f48c418743bbd92290e4c4291039e57b2e0e73036aba7078a46af00452cecb8',verify: () => !!root.KQFunctionWordsEngine}),
+        RC4StaticLoader.loadScript('app/function-words-view.js?v=' + uiVersion, {sha256:'2b4d7122ed99197298ca690d485ef6785bb06243752b96488f922d12929a9df4',verify: () => !!root.KQFunctionWordsView}),
         (async () => { manifest = await jsonFile('manifest.json'); })()
       ]);
       if (manifest.schema !== 'kq-function-word-manifest-1') throw Error('虚词清单格式不正确。');
       index = await jsonFile(manifest.index, manifest.files.find(x => x.path === manifest.index));
       if (index.schema !== 'kq-function-words-1') throw Error('虚词索引格式不正确。');
+      await RC4StaticLoader.loadScript('app/lexicon-textbook-scope.js?v=textbook-scope-ui-20261204', {sha256:'abc867debb1cbc1a7f5966d3a672ac674303641c242dc82f8d9dcba163248cb7',verify:()=>root.KQTextbookScope?.version==='textbook-scope-1'});
+      await root.KQTextbookScope.attach(index,textbookScopeSpec);
       return index;
     })().catch(error => { ready = null; throw error; });
     return ready;
@@ -195,7 +198,7 @@
     }
     function render(f) {
       const result = query(f);
-      context.summary.textContent = result.totalWords + ' 个虚词 · ' + result.totalExams + ' 次考查 · ' + result.totalPapers + ' 份试卷';
+      context.summary.textContent = (result.textbookScope ? KQFunctionWordsEngine.textbookScopeLabel(result.textbookScope,'用法')+'：' : '') + result.totalWords + ' 个虚词 · ' + result.totalExams + ' 次考查 · ' + result.totalPapers + ' 份试卷';
       context.setExport(['虚词', '考查次数', '覆盖试卷数', '已考用法数'], result.rows.map(w => [w.term, w.directExams, w.paperCount, w.senseCount]));
       return context.paginate(result.rows, rows => view.renderList(rows), 30);
     }

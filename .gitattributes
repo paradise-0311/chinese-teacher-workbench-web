@@ -16,3 +16,7 @@
 考情查询/app/dynamic-app.js text eol=lf
 考情查询/data/function-words/** text eol=lf
 维护工具/function-words/** text eol=lf
+
+考情查询/app/classical-lexicon-*.js text eol=lf
+考情查询/app/lexicon-textbook-scope.js text eol=lf
+考情查询/data/textbook-scope/** text eol=lf

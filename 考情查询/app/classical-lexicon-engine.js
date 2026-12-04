@@ -37,6 +37,18 @@
       intersects(f.sourceGroup, [paper.sourceGroup].concat(paper.filterSourceIds || []));
   }
   function contains(text, tokens) { var haystack = normalized(text); return tokens.every(function (token) { return haystack.indexOf(token) >= 0; }); }
+  function textbookScope(index, filters) {
+    var query=normalizeFilters(filters).query, map=index.textbookScope;
+    if(!query||!map||(index.words||[]).some(w=>[w.term].concat(w.aliases||[]).some(v=>normalized(v)===query)))return null;
+    var titleKey=v=>normalized(v).replace(/[《》〈〉\s，,]/g,''),key=titleKey(query);
+    if(!key)return null;
+    var workIds=Object.keys(map.works).filter(id=>key.length===1?titleKey(map.works[id])===key:titleKey(map.works[id]).includes(key));
+    if(!workIds.length)return null;
+    var chosen=new Set(workIds),senses=new Map();
+    for(var [wordId,rows]of Object.entries(map.words)){var ids=unique(rows.filter(([id])=>chosen.has(id)).flatMap(([,ids])=>ids));if(ids.length)senses.set(wordId,new Set(ids));}
+    return {workIds, titles:unique(workIds.map(id=>map.works[id])), senses};
+  }
+  function textbookScopeLabel(scope,noun){return scope?scope.titles.map(t=>'《'+t.replace(/[《》]/g,'')+'》').join('、')+'相关'+(noun||'用法'):'';}
   function filterRecords(index, filters) {
     var f = normalizeFilters(filters), papers = new Map((index.papers || []).map(function (p) { return [p.id, p]; }));
     var words = new Map((index.words || []).map(function (w) { return [w.id, w]; }));
@@ -45,6 +57,8 @@
       if (seen.has(r.id) || !matchesPaper(papers.get(r.paperId), f)) return false;
       seen.add(r.id); return true;
     });
+    var book=textbookScope(index,filters);
+    if(book)return scoped.flatMap(function(r){var allowed=book.senses.get(r.wordId);if(!allowed)return[];var senseIds=(r.senseIds||[]).filter(id=>allowed.has(id));return senseIds.length?[Object.assign({},r,{senseIds:senseIds,usageIds:(r.usageIds||senseIds).filter(id=>allowed.has(id))})]:[];});
     if (!f.query) return scoped;
     var exact = new Set((index.words || []).filter(function (w) { return [w.term].concat(w.aliases || []).some(function (v) { return normalized(v) === f.query; }); }).map(function (w) { return w.id; }));
     if (exact.size) return scoped.filter(function (r) { return exact.has(r.wordId); });
@@ -79,13 +93,13 @@
     });
     var stats = summarize(records);
     return { rows: rows, records: records, recordIds: stats.recordIds, paperIds: stats.paperIds,
-      totalWords: rows.length, totalExams: stats.directExams, totalPapers: stats.paperCount, filters: normalizeFilters(filters) };
+      totalWords: rows.length, totalExams: stats.directExams, totalPapers: stats.paperCount, textbookScope: textbookScope(index,filters), filters: normalizeFilters(filters) };
   }
   function scopeDetail(detail, index, filters) {
     var selected = filterRecords(index, filters).filter(function (r) { return r.wordId === detail.word.id; });
     var stats = summarize(selected), recordIds = new Set(stats.recordIds), senseIds = new Set(stats.senseIds);
-    var papers = new Map((index.papers || []).map(function (p) { return [p.id, p]; }));
-    var records = (detail.records || []).filter(function (r) { return recordIds.has(r.id); }).map(function (r) { return Object.assign({}, r, { paper: papers.get(r.paperId) || null }); });
+    var papers = new Map((index.papers || []).map(function (p) { return [p.id, p]; })),book=textbookScope(index,filters),scopedIds=new Map(selected.map(r=>[r.id,new Set(r.senseIds)]));
+    var records = (detail.records || []).filter(function (r) { return recordIds.has(r.id); }).map(function (r) { return Object.assign({}, r, { paper: papers.get(r.paperId) || null, eligibleSides:book?(r.eligibleSides||[]).filter(k=>scopedIds.get(r.id).has(r[k]?.senseId)):r.eligibleSides }); });
     var senses = (detail.senses || []).filter(function (s) { return senseIds.has(s.id); }).map(function (s) {
       var ids = new Set(), contexts = [];
       records.forEach(function (r) { (r.eligibleSides || []).forEach(function (side) {
@@ -96,13 +110,14 @@
     });
     var seenRelations = new Set();
     var textbookRelations = (detail.textbookRelations || []).filter(function (r) {
+      if (book&&!book.workIds.includes(r.workId))return false;
       if (!senseIds.has(r.senseId) || r.effective === false || !/^已核（教研/.test(r.status || '') || r.type === '仅字形相同' || seenRelations.has(r.id)) return false;
       seenRelations.add(r.id); return true;
     });
     stats.textbookRelationCount = textbookRelations.length;
     stats.strictSameMeaningRelations = textbookRelations.filter(function (r) { return r.semanticRelation === '同词同义'; }).length;
     stats.strictSameMeaningWorks = new Set(textbookRelations.filter(function (r) { return r.semanticRelation === '同词同义'; }).map(function (r) { return r.workId; })).size;
-    return { word: detail.word, senses: senses, textbookRelations: textbookRelations, records: records, stats: stats };
+    return { textbookScope:book, word: detail.word, senses: senses, textbookRelations: textbookRelations, records: records, stats: stats };
   }
-  return { normalizeFilters: normalizeFilters, matchesPaper: matchesPaper, filterRecords: filterRecords, summarize: summarize, query: query, scopeDetail: scopeDetail };
+  return { textbookScope:textbookScope, textbookScopeLabel:textbookScopeLabel, normalizeFilters: normalizeFilters, matchesPaper: matchesPaper, filterRecords: filterRecords, summarize: summarize, query: query, scopeDetail: scopeDetail };
 });

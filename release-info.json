@@ -147,5 +147,16 @@
     "directExams": 150,
     "papers": 71,
     "sameUsageLinks": 929
+  },
+  "lexiconTextbookScope": {
+    "uiVersion": "textbook-scope-ui-20261204",
+    "date": "2026-12-04",
+    "baselineCommit": "f8ac98712f4a885e87ce28bfa43be22b221d7f41",
+    "modules": [
+      "实词",
+      "虚词"
+    ],
+    "textbookCount": 39,
+    "reviewedDataUnchanged": true
   }
 }

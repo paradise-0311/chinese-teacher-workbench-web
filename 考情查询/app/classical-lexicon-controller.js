@@ -1,8 +1,9 @@
 (function (root) {
   'use strict';
   const version = 'textbook-coverage-20261204';
-  const uiVersion = 'lexicon-ui-4-20261202';
+  const uiVersion = 'textbook-scope-ui-20261204';
   const base = 'data/classical-lexicon/' + version + '/';
+  const textbookScopeSpec={"path":"data/textbook-scope/scope-6ca12bd5b20db9bf.json","bytes":63409,"sha256":"6ca12bd5b20db9bf3427e1de3a512821d064e2241758f10abc6dd2530f278f23"};
   const jobs = new Map(), cache = new Map();
   let manifest, index, ready;
   const anchorBindings = new WeakMap();
@@ -125,13 +126,15 @@
     if (!ready) ready = (async () => {
       loadStyle();
       await Promise.all([
-        RC4StaticLoader.loadScript('app/classical-lexicon-engine.js?v=' + version, {verify: () => !!root.KQLexiconEngine}),
-        RC4StaticLoader.loadScript('app/classical-lexicon-view.js?v=' + uiVersion, {verify: () => !!root.KQLexiconView}),
+        RC4StaticLoader.loadScript('app/classical-lexicon-engine.js?v=' + uiVersion, {sha256:'e5792b7b516ae40265802e7f45e81ebed9928fd6fde05d475686229889932f81',verify: () => !!root.KQLexiconEngine}),
+        RC4StaticLoader.loadScript('app/classical-lexicon-view.js?v=' + uiVersion, {sha256:'72fecd6b1e1454cdbbdc18fbd79f72219438488ef86ef7dc0080a532d37c9e9b',verify: () => !!root.KQLexiconView}),
         (async () => { manifest = await jsonFile('manifest.json'); })()
       ]);
       if (manifest.schema !== 'kq-classical-lexicon-manifest-1') throw Error('实词清单格式不正确。');
       index = await jsonFile(manifest.index, manifest.files.find(x => x.path === manifest.index));
       if (index.schema !== 'kq-classical-lexicon-1') throw Error('实词索引格式不正确。');
+      await RC4StaticLoader.loadScript('app/lexicon-textbook-scope.js?v=textbook-scope-ui-20261204', {sha256:'abc867debb1cbc1a7f5966d3a672ac674303641c242dc82f8d9dcba163248cb7',verify:()=>root.KQTextbookScope?.version==='textbook-scope-1'});
+      await root.KQTextbookScope.attach(index,textbookScopeSpec);
       return index;
     })().catch(error => { ready = null; throw error; });
     return ready;
@@ -191,7 +194,7 @@
     }
     function render(f) {
       const result = query(f);
-      context.summary.textContent = result.totalWords + ' 个实词 · ' + result.totalExams + ' 次考查 · ' + result.totalPapers + ' 份试卷';
+      context.summary.textContent = (result.textbookScope ? KQLexiconEngine.textbookScopeLabel(result.textbookScope,'义项')+'：' : '') + result.totalWords + ' 个实词 · ' + result.totalExams + ' 次考查 · ' + result.totalPapers + ' 份试卷';
       context.setExport(['实词', '考查次数', '覆盖试卷数', '已考义项数'], result.rows.map(w => [w.term, w.directExams, w.paperCount, w.senseCount]));
       return context.paginate(result.rows, rows => view.renderList(rows), 30);
     }

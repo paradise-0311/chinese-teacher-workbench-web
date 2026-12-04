@@ -4,6 +4,13 @@ from build_data import R,W,O,SITE,VERSION,read,dump,sha
 from business_versions import resolve
 import argparse
 parser=argparse.ArgumentParser();parser.add_argument('--site',type=Path,default=SITE);parser.add_argument('--out',type=Path,default=O);parser.add_argument('--version',required=True);parser.add_argument('--baseline',type=Path,required=True);args=parser.parse_args();SITE=args.site;O=args.out;VERSION=args.version
+# Current published UI: refresh both lexical scope descriptors and runtime references.
+if 'const textbookScopeSpec=' in (SITE/'考情查询/app/function-words-controller.js').read_text('utf-8'):
+ from refresh_scope_ui import refresh
+ for name in ['function-words-engine.js','function-words-view.js']:
+  source=R/name
+  if source.is_file():(SITE/'考情查询/app'/name).write_bytes(source.read_bytes())
+ print(json.dumps(refresh(SITE,O/'checks',VERSION),ensure_ascii=False));raise SystemExit(0)
 A=SITE/'考情查询/app';BASE=args.baseline/'考情查询';sourceVersions=resolve(args.baseline);targetVersions=resolve(SITE)
 if any(sourceVersions[k]!=targetVersions[k]for k in ['examVersion','lexiconVersion']):raise ValueError('基线和候选业务版本不同，须先对齐基线；禁止旧快照覆盖新业务')
 lv=sourceVersions['lexiconVersion']
