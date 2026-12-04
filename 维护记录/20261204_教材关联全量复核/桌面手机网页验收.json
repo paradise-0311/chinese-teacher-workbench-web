@@ -1,0 +1,73 @@
+{
+  "base": "http://127.0.0.1:55901/chinese-teacher-workbench-web/",
+  "checks": [
+    "1366px new integrity-checked version and unchanged exam totals",
+    "1366px 97 changed words: example counts, additions and layout",
+    "1366px different-meaning exclusions and previous special-use repairs",
+    "1366px 43中 filtered counts and exact original-question drilldown",
+    "390px new integrity-checked version and unchanged exam totals",
+    "390px 9 changed words: example counts, additions and layout",
+    "390px different-meaning exclusions and previous special-use repairs",
+    "390px 43中 filtered counts and exact original-question drilldown",
+    "320px new integrity-checked version and unchanged exam totals",
+    "320px 9 changed words: example counts, additions and layout",
+    "320px different-meaning exclusions and previous special-use repairs",
+    "320px 43中 filtered counts and exact original-question drilldown",
+    "Existing 12-paper stage scope and 3 material-composition members preserved"
+  ],
+  "errors": [],
+  "evidence": {
+    "filteredBei": "考查 1 次\n覆盖 1 份试卷\n已考 1 个义项",
+    "stage": {
+      "papers": 12,
+      "material": 3
+    },
+    "release": {
+      "uiVersion": "lexicon-ui-4-20261202",
+      "dataVersion": "textbook-coverage-20261204",
+      "sourceDatabaseSha256": "2531c94e41eb2654e812d04e2e7e8b7db02ba5be178ea0a86b813f1c0ae43a66",
+      "effectiveWords": 251,
+      "directExams": 511,
+      "standardSenses": 305,
+      "formalExamPapers": 143,
+      "route": "topics/textbook",
+      "reviewedDataUnchanged": false,
+      "controllerRevision": "textbook-coverage-20261204",
+      "examDataUnchanged": true,
+      "textbookRelationReview": {
+        "batch": "textbook-relations-20261203",
+        "sourceDataVersion": "phase2-jyeoo-review-20261202",
+        "sameMeaningCorrections": 19,
+        "differentMeaningCorrections": 6,
+        "addedExamples": 2,
+        "examRecordsUnchanged": true,
+        "standardSensesUnchanged": true
+      },
+      "textbookCoverageReview": {
+        "batch": "textbook-coverage-20261204",
+        "baselineCommit": "b2e09ea499465874a8268ab6dfb9a02621808472",
+        "sourceDataVersion": "fullsync-43-midterm-20261204",
+        "reviewedWords": 251,
+        "reviewedWorks": 39,
+        "sourceCorpusCharacters": 10868,
+        "literalCandidates": 1140,
+        "oldRelations": 1123,
+        "addedExamples": 278,
+        "sameMeaningAdded": 271,
+        "differentMeaningAdded": 7,
+        "correctedRelations": 0,
+        "affectedWords": 100,
+        "affectedWorks": 36,
+        "examRecordsUnchanged": true,
+        "standardSensesUnchanged": true,
+        "note": "全量字面扫描后人工筛选补充明确同义例句，保留异义与既有审核记录；不宣称所有字形出现都对应已考义项。",
+        "newRelations": 1401,
+        "semanticTotals": {
+          "同词同义": 726,
+          "同词异义": 674,
+          "特殊用法关联": 1
+        }
+      }
+    }
+  }
+}

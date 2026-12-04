@@ -1,6 +1,6 @@
 (function (root) {
   'use strict';
-  const version = 'fullsync-43-midterm-20261204';
+  const version = 'textbook-coverage-20261204';
   const uiVersion = 'lexicon-ui-4-20261202';
   const base = 'data/classical-lexicon/' + version + '/';
   const jobs = new Map(), cache = new Map();

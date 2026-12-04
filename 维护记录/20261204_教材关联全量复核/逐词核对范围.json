@@ -1,0 +1,5636 @@
+[
+  {
+    "term": "上",
+    "wordId": "word_07db025acbafbc6194b0623c",
+    "senses": [
+      {
+        "id": "sense_c9ada5668616e15df08822a0",
+        "meaning": "向上攀登"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-7",
+      "textbook-10",
+      "textbook-12",
+      "textbook-16",
+      "textbook-21",
+      "textbook-23",
+      "textbook-24",
+      "textbook-25",
+      "textbook-26",
+      "textbook-30",
+      "textbook-31",
+      "textbook-32",
+      "textbook-34",
+      "textbook-35",
+      "textbook-38"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 7,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "与",
+    "wordId": "word_9810597591a88b140ad2bb54",
+    "senses": [
+      {
+        "id": "sense_4185e365aac7a15e3fd25a8b",
+        "meaning": "欣赏、领悟"
+      },
+      {
+        "id": "sense_719816a8f05ad8001710e198",
+        "meaning": "给、给予"
+      },
+      {
+        "id": "sense_c3277ef91914f04dd352e383",
+        "meaning": "推举"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-2",
+      "textbook-3",
+      "textbook-4",
+      "textbook-8",
+      "textbook-12",
+      "textbook-14",
+      "textbook-15",
+      "textbook-18",
+      "textbook-20",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-26",
+      "textbook-28",
+      "textbook-29",
+      "textbook-30",
+      "textbook-31",
+      "textbook-32",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 54,
+    "afterRelations": 56,
+    "addedRelations": 2,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "且",
+    "wordId": "word_97c6ee7ff862637c5321cf46",
+    "senses": [
+      {
+        "id": "sense_84e9bde3ac7b85e9a1d3f827",
+        "meaning": "将要"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-20",
+      "textbook-21",
+      "textbook-29",
+      "textbook-35",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 5,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "临",
+    "wordId": "word_96955da43e26fe0a12a43dd5",
+    "senses": [
+      {
+        "id": "sense_cc4722709b5a0a9079b45eee",
+        "meaning": "面对、遇到"
+      }
+    ],
+    "literalWorks": [
+      "textbook-29",
+      "textbook-30",
+      "textbook-31",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "为",
+    "wordId": "word_f00e0395737cef59f0bd82fa",
+    "senses": [
+      {
+        "id": "sense_23aa681dabc88683fdeb2785",
+        "meaning": "担任"
+      },
+      {
+        "id": "sense_4ec49fae8680f87f943646b4",
+        "meaning": "制作（此指雕刻）"
+      },
+      {
+        "id": "sense_7c249d51e5fc78cf89fbf7de",
+        "meaning": "作为"
+      },
+      {
+        "id": "sense_aec94a11b9636379d7b78a47",
+        "meaning": "做、施行"
+      },
+      {
+        "id": "sense_bd2b21d1084d7c7e1365db0f",
+        "meaning": "成为、形成"
+      },
+      {
+        "id": "sense_cba36a200361595b862c23b9",
+        "meaning": "是"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-8",
+      "textbook-12",
+      "textbook-15",
+      "textbook-18",
+      "textbook-19",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-25",
+      "textbook-28",
+      "textbook-30",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 120,
+    "afterRelations": 135,
+    "addedRelations": 15,
+    "beforeDisplayed": 15,
+    "afterDisplayed": 30
+  },
+  {
+    "term": "乃",
+    "wordId": "word_f4725ecad27fdd481b4d8fcb",
+    "senses": [
+      {
+        "id": "sense_90ed4cd9a55761a1670e7166",
+        "meaning": "是"
+      },
+      {
+        "id": "sense_f60c6fa9ceb1c8999ed520bc",
+        "meaning": "才"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-5",
+      "textbook-8",
+      "textbook-9",
+      "textbook-12",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-30",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 22,
+    "afterRelations": 23,
+    "addedRelations": 1,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "义",
+    "wordId": "word_11dbb75a52ca8c697d1939d1",
+    "senses": [
+      {
+        "id": "sense_594e728866b6300a64271a9f",
+        "meaning": "道义、情义"
+      },
+      {
+        "id": "sense_dc7341d842b6b74a1381afb2",
+        "meaning": "认为……仁义"
+      },
+      {
+        "id": "sense_e935dcab73f0799ba4445575",
+        "meaning": "义理（文章的道理）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-3",
+      "textbook-36",
+      "textbook-37"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 7,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "乐",
+    "wordId": "word_f4ed9809401bc4b309544453",
+    "senses": [
+      {
+        "id": "sense_206f82287fcc98f40ac04840",
+        "meaning": "快乐，乐趣"
+      },
+      {
+        "id": "sense_3271531c5f176586ca9df122",
+        "meaning": "以……为乐"
+      },
+      {
+        "id": "sense_a2cfe5fd3baca265c08b7b3d",
+        "meaning": "喜爱，欣赏"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-3",
+      "textbook-14",
+      "textbook-15",
+      "textbook-19",
+      "textbook-22",
+      "textbook-23",
+      "textbook-26",
+      "textbook-29",
+      "textbook-30",
+      "textbook-31",
+      "textbook-39"
+    ],
+    "beforeRelations": 33,
+    "afterRelations": 38,
+    "addedRelations": 5,
+    "beforeDisplayed": 10,
+    "afterDisplayed": 14
+  },
+  {
+    "term": "书",
+    "wordId": "word_26c0f8bda18543e1eef78f47",
+    "senses": [
+      {
+        "id": "sense_5f8879a6ede0d14170dd82d4",
+        "meaning": "书信"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-12",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 5,
+    "addedRelations": 2,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "乱",
+    "wordId": "word_54e41a71d488e7e2d505bdec",
+    "senses": [
+      {
+        "id": "sense_64b9d94441a7989a4cb1225d",
+        "meaning": "使……受到扰乱"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10",
+      "textbook-14",
+      "textbook-19",
+      "textbook-22",
+      "textbook-28",
+      "textbook-31",
+      "textbook-33",
+      "textbook-36"
+    ],
+    "beforeRelations": 5,
+    "afterRelations": 5,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "了了",
+    "wordId": "word_eb3bae53ec7b8851f8b85283",
+    "senses": [
+      {
+        "id": "sense_39d8a00d3167e737f40c7760",
+        "meaning": "清楚，明白"
+      }
+    ],
+    "literalWorks": [
+      "textbook-24"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 1,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "争",
+    "wordId": "word_74aa802397853ddf2ec8c288",
+    "senses": [
+      {
+        "id": "sense_f6ad485619a8822d5a2d1fce",
+        "meaning": "争着、争相"
+      }
+    ],
+    "literalWorks": [
+      "textbook-16"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "事",
+    "wordId": "word_42612f74162a1559640844c0",
+    "senses": [
+      {
+        "id": "sense_be36b1d289af89932d2c49df",
+        "meaning": "侍奉"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "亡",
+    "wordId": "word_c271122526a1470a275c205d",
+    "senses": [
+      {
+        "id": "sense_3ade9b8a2a19c80ad90d3891",
+        "meaning": "逃跑、逃亡"
+      },
+      {
+        "id": "sense_4bd13cc23dcdbadcfb6ab220",
+        "meaning": "丢失"
+      }
+    ],
+    "literalWorks": [
+      "textbook-7",
+      "textbook-19",
+      "textbook-20",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38"
+    ],
+    "beforeRelations": 10,
+    "afterRelations": 11,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "亦",
+    "wordId": "word_10f3e9cdce9223ebd44c205c",
+    "senses": [
+      {
+        "id": "sense_d6ce34d6f794bb2755fac304",
+        "meaning": "也"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-5",
+      "textbook-7",
+      "textbook-9",
+      "textbook-15",
+      "textbook-24",
+      "textbook-25",
+      "textbook-30",
+      "textbook-31",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 13,
+    "afterRelations": 24,
+    "addedRelations": 11,
+    "beforeDisplayed": 11,
+    "afterDisplayed": 22
+  },
+  {
+    "term": "从",
+    "wordId": "word_21a8c62d9ceb6871b745baf2",
+    "senses": [
+      {
+        "id": "sense_015a394a05ec4c800859bc53",
+        "meaning": "跟随"
+      },
+      {
+        "id": "sense_5dfcec6dbef2147b8246f076",
+        "meaning": "听从"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-5",
+      "textbook-12",
+      "textbook-16",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-26",
+      "textbook-31",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 12,
+    "afterRelations": 19,
+    "addedRelations": 7,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 9
+  },
+  {
+    "term": "以为",
+    "wordId": "word_3240fe7fe763887b469cd611",
+    "senses": [
+      {
+        "id": "sense_78976a9baa85f07b9b46a6db",
+        "meaning": "认为"
+      },
+      {
+        "id": "sense_d1b4f23099cddd2f838993f3",
+        "meaning": "把……用作（任用为）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-8",
+      "textbook-23",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 9,
+    "addedRelations": 7,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 8
+  },
+  {
+    "term": "仿佛",
+    "wordId": "word_907ca6d3b28c071b12b6c09d",
+    "senses": [
+      {
+        "id": "sense_f66160b15d63825ddbbfa664",
+        "meaning": "隐隐约约，形容看不真切"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "伏",
+    "wordId": "word_07897873bdb2df3be3315349",
+    "senses": [
+      {
+        "id": "sense_2a64baaaaa34b33acdceb671",
+        "meaning": "埋伏"
+      }
+    ],
+    "literalWorks": [
+      "textbook-33",
+      "textbook-38"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "传",
+    "wordId": "word_5eee29075d64ae391b7fb6a3",
+    "senses": [
+      {
+        "id": "sense_ce2a852694add988ff00379c",
+        "meaning": "老师传授的知识"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-6",
+      "textbook-13",
+      "textbook-21"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "似",
+    "wordId": "word_7991df494fea71e54e379813",
+    "senses": [
+      {
+        "id": "sense_3df7a954fbc43e22c5405ef3",
+        "meaning": "像"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-5",
+      "textbook-23",
+      "textbook-32"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 4,
+    "addedRelations": 2,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "但",
+    "wordId": "word_f3b2ba7f0ee31ddabf73feb3",
+    "senses": [
+      {
+        "id": "sense_151b696df76a3e815e5de870",
+        "meaning": "只，只是"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-9",
+      "textbook-15"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "余",
+    "wordId": "word_c107141c4286243468873dae",
+    "senses": [
+      {
+        "id": "sense_b75eae63b3ce3ec51645143e",
+        "meaning": "我"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-20",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-32",
+      "textbook-34",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 8,
+    "afterRelations": 11,
+    "addedRelations": 3,
+    "beforeDisplayed": 8,
+    "afterDisplayed": 11
+  },
+  {
+    "term": "作",
+    "wordId": "word_f156553f07af8162a38ecbab",
+    "senses": [
+      {
+        "id": "sense_65f182c6c92ec4804626281b",
+        "meaning": "产生、兴起"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-16",
+      "textbook-19",
+      "textbook-22",
+      "textbook-28",
+      "textbook-30",
+      "textbook-31",
+      "textbook-33",
+      "textbook-36"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "使",
+    "wordId": "word_ab5e061a7dbb0fc6bdef3879",
+    "senses": [
+      {
+        "id": "sense_5b8d6dfc966832b883a5e5f6",
+        "meaning": "让、命令"
+      }
+    ],
+    "literalWorks": [
+      "textbook-6",
+      "textbook-7",
+      "textbook-21",
+      "textbook-28",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38"
+    ],
+    "beforeRelations": 5,
+    "afterRelations": 9,
+    "addedRelations": 4,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "俄而",
+    "wordId": "word_a167cfed4c0893804be8bda5",
+    "senses": [
+      {
+        "id": "sense_8069ee5b528138c5719ffde9",
+        "meaning": "不久，一会儿"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "俟",
+    "wordId": "word_895cbefb74bc0b64e33045ab",
+    "senses": [
+      {
+        "id": "sense_23cb65fd4617c523fa66a168",
+        "meaning": "等待"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "信",
+    "wordId": "word_3ab912db0c4e6545fdddf8b9",
+    "senses": [
+      {
+        "id": "sense_39cb024eabfdbee2c53cec15",
+        "meaning": "诚实，讲信用"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-3",
+      "textbook-28",
+      "textbook-33",
+      "textbook-34",
+      "textbook-36"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "修",
+    "wordId": "word_b0e5af947dd582d0b59ea58e",
+    "senses": [
+      {
+        "id": "sense_7a993bc05171596d5a74f4d0",
+        "meaning": "长、修长"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-24",
+      "textbook-28",
+      "textbook-30",
+      "textbook-31",
+      "textbook-34"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 4,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "俱",
+    "wordId": "word_416868b4b775cc70af1879fa",
+    "senses": [
+      {
+        "id": "sense_78ca39b4e8f374971bd3adbe",
+        "meaning": "都、一同"
+      }
+    ],
+    "literalWorks": [
+      "textbook-14",
+      "textbook-16",
+      "textbook-32",
+      "textbook-36"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 4,
+    "addedRelations": 1,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "值",
+    "wordId": "word_ff218e83793007ec411d5d09",
+    "senses": [
+      {
+        "id": "sense_060ae223aa101f7f718f89b2",
+        "meaning": "遇到，正赶上"
+      }
+    ],
+    "literalWorks": [
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "偕",
+    "wordId": "word_1251d139c4788e434c68502d",
+    "senses": [
+      {
+        "id": "sense_87bae4373679dca9724289b9",
+        "meaning": "一起、一同"
+      }
+    ],
+    "literalWorks": [
+      "textbook-30"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "儿女",
+    "wordId": "word_b95dc8e8339749477635ee44",
+    "senses": [
+      {
+        "id": "sense_366c504efcb4cbe81397c3d6",
+        "meaning": "家里的小辈，包括侄儿侄女"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "先",
+    "wordId": "word_02ea7282e4c9b1f120bc0e14",
+    "senses": [
+      {
+        "id": "sense_a2666e0efe8f49925ed776b0",
+        "meaning": "在……之前"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-19",
+      "textbook-21",
+      "textbook-22",
+      "textbook-30",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "具",
+    "wordId": "word_5c8e9a005a255a6047201343",
+    "senses": [
+      {
+        "id": "sense_c94034725f5bf8ebd19eaf17",
+        "meaning": "详细"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-22",
+      "textbook-24",
+      "textbook-30"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 6,
+    "addedRelations": 2,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "再",
+    "wordId": "word_8d064b6741f3a71c73cd4113",
+    "senses": [
+      {
+        "id": "sense_1ab8c44dcb7add7969af1241",
+        "meaning": "第二次"
+      },
+      {
+        "id": "sense_ed7575fa3dd355e1e945b1ed",
+        "meaning": "又一次，重新"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-33",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 6,
+    "addedRelations": 2,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "冒",
+    "wordId": "word_21c85755b89d2222dc3e24b7",
+    "senses": [
+      {
+        "id": "sense_6811e8676f173702210a5fe8",
+        "meaning": "覆盖"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "凄",
+    "wordId": "word_2b85a958982c08436b4c959a",
+    "senses": [
+      {
+        "id": "sense_27a383d0a5ee60d5cae608b3",
+        "meaning": "使……感到凄凉"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-23"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "励",
+    "wordId": "word_618872157959f86cee3c0067",
+    "senses": [
+      {
+        "id": "sense_b58d81c884936d0b415871a3",
+        "meaning": "振奋"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "劳",
+    "wordId": "word_5b38454cd42b8639e17fd0b7",
+    "senses": [
+      {
+        "id": "sense_6cc0a7a77fb76cd7062b556e",
+        "meaning": "使……劳累"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10",
+      "textbook-19",
+      "textbook-21",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "卒",
+    "wordId": "word_6ca8e3eab7d010f49d369626",
+    "senses": [
+      {
+        "id": "sense_1b270de2bdac88b1eacffa04",
+        "meaning": "最终、终于"
+      }
+    ],
+    "literalWorks": [
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "去",
+    "wordId": "word_20ac0245618b166b439d58cc",
+    "senses": [
+      {
+        "id": "sense_075c4bee674b53b908276ecf",
+        "meaning": "相距"
+      },
+      {
+        "id": "sense_32225947d0d3740ffcc1e472",
+        "meaning": "放弃（所学）"
+      },
+      {
+        "id": "sense_328dd37dd9c75ecef1fd4f7b",
+        "meaning": "除去"
+      },
+      {
+        "id": "sense_6c9e60c9d14fe459c0043cc6",
+        "meaning": "失去"
+      },
+      {
+        "id": "sense_9e7be228494bb68cdb503af1",
+        "meaning": "离开"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-4",
+      "textbook-5",
+      "textbook-9",
+      "textbook-17",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-25",
+      "textbook-30",
+      "textbook-31"
+    ],
+    "beforeRelations": 35,
+    "afterRelations": 39,
+    "addedRelations": 4,
+    "beforeDisplayed": 6,
+    "afterDisplayed": 10
+  },
+  {
+    "term": "及",
+    "wordId": "word_36f1bfef294cea4dd655d073",
+    "senses": [
+      {
+        "id": "sense_2dbdd4ff52ddcf5200b8bab5",
+        "meaning": "到、等到（某一时间）"
+      },
+      {
+        "id": "sense_9c8fa2037fdbb81a05878539",
+        "meaning": "到达（这里）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-6",
+      "textbook-8",
+      "textbook-21",
+      "textbook-22",
+      "textbook-32",
+      "textbook-34",
+      "textbook-36"
+    ],
+    "beforeRelations": 8,
+    "afterRelations": 9,
+    "addedRelations": 1,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "反",
+    "wordId": "word_60f41cefbfc60b6a39187d69",
+    "senses": [
+      {
+        "id": "sense_afee210782493b42701a0d73",
+        "meaning": "返回"
+      }
+    ],
+    "literalWorks": [
+      "textbook-16",
+      "textbook-20",
+      "textbook-27"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "发",
+    "wordId": "word_2f44723a11c8e6333b5a3d07",
+    "senses": [
+      {
+        "id": "sense_71ddccd435e47f36740d7848",
+        "meaning": "兴起，被任用"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9",
+      "textbook-13",
+      "textbook-19",
+      "textbook-22",
+      "textbook-31",
+      "textbook-35",
+      "textbook-38"
+    ],
+    "beforeRelations": 5,
+    "afterRelations": 5,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "可",
+    "wordId": "word_f3a57bb6cd6d46e69b342e21",
+    "senses": [
+      {
+        "id": "sense_4ecc930415402ef2737f86bc",
+        "meaning": "可以、能够"
+      },
+      {
+        "id": "sense_bb85f062c1ba313147423b75",
+        "meaning": "大约"
+      },
+      {
+        "id": "sense_c13d2be84cbc852e93893ddf",
+        "meaning": "值得、堪"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-3",
+      "textbook-8",
+      "textbook-10",
+      "textbook-11",
+      "textbook-12",
+      "textbook-20",
+      "textbook-21",
+      "textbook-23",
+      "textbook-24",
+      "textbook-29",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 51,
+    "afterRelations": 59,
+    "addedRelations": 8,
+    "beforeDisplayed": 22,
+    "afterDisplayed": 30
+  },
+  {
+    "term": "名",
+    "wordId": "word_f4caa0c694dac86cfdeb5c9a",
+    "senses": [
+      {
+        "id": "sense_d9a765a5cab533d280419f63",
+        "meaning": "命名、取名"
+      },
+      {
+        "id": "sense_e41ba92d0162b3762bb1e9cd",
+        "meaning": "出名、有名"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10",
+      "textbook-24",
+      "textbook-25",
+      "textbook-29",
+      "textbook-31",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 7,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "启",
+    "wordId": "word_09a8cfb5f1dee9043bfc258c",
+    "senses": [
+      {
+        "id": "sense_7b571c38bb78897da68f32b7",
+        "meaning": "打开"
+      }
+    ],
+    "literalWorks": [
+      "textbook-24"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "吾",
+    "wordId": "word_5b3d327f712f7ffaf65562e9",
+    "senses": [
+      {
+        "id": "sense_0991e1ac73f4dd6a2bde2859",
+        "meaning": "我"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-6",
+      "textbook-9",
+      "textbook-10",
+      "textbook-15",
+      "textbook-19",
+      "textbook-20",
+      "textbook-21",
+      "textbook-26",
+      "textbook-30",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-38"
+    ],
+    "beforeRelations": 11,
+    "afterRelations": 15,
+    "addedRelations": 4,
+    "beforeDisplayed": 11,
+    "afterDisplayed": 15
+  },
+  {
+    "term": "响",
+    "wordId": "word_64cffff9b23837994a2d138f",
+    "senses": [
+      {
+        "id": "sense_a6b0788aa967d5013ea2e0d1",
+        "meaning": "回声"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-16"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "唯",
+    "wordId": "word_e7d7d82b7bd03ca0e69f83f2",
+    "senses": [
+      {
+        "id": "sense_7b04691a2e267f991480fd7f",
+        "meaning": "只，只有"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "善",
+    "wordId": "word_5d0cf801a6b885ac123151d4",
+    "senses": [
+      {
+        "id": "sense_0ec248c828651ddc2b4ccf4c",
+        "meaning": "好"
+      },
+      {
+        "id": "sense_be740566120bd350dcb2b197",
+        "meaning": "擅长、善于"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-9",
+      "textbook-21",
+      "textbook-27",
+      "textbook-34",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 8,
+    "afterRelations": 12,
+    "addedRelations": 4,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 8
+  },
+  {
+    "term": "善者",
+    "wordId": "word_d504b8731a94065db3bb4324",
+    "senses": [
+      {
+        "id": "sense_1c16040c7b5607b923c4e183",
+        "meaning": "好的方面，优点"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-21",
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "喻",
+    "wordId": "word_c0cbb24c64acb08534e09a19",
+    "senses": [
+      {
+        "id": "sense_6e089f28f5b96eeede9c6815",
+        "meaning": "了解、明白"
+      }
+    ],
+    "literalWorks": [
+      "textbook-19",
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "嗜",
+    "wordId": "word_36dd302a7b4ce83105d7412e",
+    "senses": [
+      {
+        "id": "sense_83cf943d1129ea8610ee0c43",
+        "meaning": "嗜好、特别的爱好"
+      },
+      {
+        "id": "sense_969b0c33df70366701cc7b3f",
+        "meaning": "特别爱好"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "堪",
+    "wordId": "word_5474b15ede97668684e2e5c2",
+    "senses": [
+      {
+        "id": "sense_0d08f6768007061d6bc17143",
+        "meaning": "能忍受"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "壁",
+    "wordId": "word_852b2c9c58f31971b825e7b7",
+    "senses": [
+      {
+        "id": "sense_ee3ce1f7269b4f9dfb1eed52",
+        "meaning": "营垒"
+      }
+    ],
+    "literalWorks": [
+      "textbook-14",
+      "textbook-21",
+      "textbook-24"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "复",
+    "wordId": "word_9feb902112dff5b17a037b0b",
+    "senses": [
+      {
+        "id": "sense_0c780061b73804ff1b33db35",
+        "meaning": "又，再"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-5",
+      "textbook-8",
+      "textbook-12",
+      "textbook-14",
+      "textbook-22",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 9,
+    "addedRelations": 3,
+    "beforeDisplayed": 5,
+    "afterDisplayed": 8
+  },
+  {
+    "term": "大风",
+    "wordId": "word_39397346ddddb2b748f173f1",
+    "senses": [
+      {
+        "id": "sense_344061b738269ac53efa04ff",
+        "meaning": "刮大风"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "夺",
+    "wordId": "word_f599939816592f8873fc332b",
+    "senses": [
+      {
+        "id": "sense_9b50eb9a732e4bc8954417b5",
+        "meaning": "改变、更换"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "奇",
+    "wordId": "word_50296a5e4b6a0da33898e780",
+    "senses": [
+      {
+        "id": "sense_ef453e4a87d9b2ae5e0225de",
+        "meaning": "认为……奇异"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-14",
+      "textbook-16",
+      "textbook-24"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "奉",
+    "wordId": "word_a2e357ae00205eddef9867ba",
+    "senses": [
+      {
+        "id": "sense_f0d3a2fdbeb7cf8c2e6c5f06",
+        "meaning": "报答（以效忠来报恩）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-23",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "好",
+    "wordId": "word_411f2510695b1983f126c225",
+    "senses": [
+      {
+        "id": "sense_ab4f8969e9b8395139568665",
+        "meaning": "喜爱、爱好"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-16"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "如",
+    "wordId": "word_e06f5c55f525285ad1812fac",
+    "senses": [
+      {
+        "id": "sense_25816377831296be29cf01f0",
+        "meaning": "好像、如同"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-5",
+      "textbook-12",
+      "textbook-15",
+      "textbook-17",
+      "textbook-20",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-34",
+      "textbook-37"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 11,
+    "addedRelations": 4,
+    "beforeDisplayed": 6,
+    "afterDisplayed": 10
+  },
+  {
+    "term": "委",
+    "wordId": "word_07872162bbb7f634529cce2f",
+    "senses": [
+      {
+        "id": "sense_ac13c6848471ead82ad197bb",
+        "meaning": "舍弃、丢下"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-17"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "子",
+    "wordId": "word_50835dc8b7bfb5b7c593b4fd",
+    "senses": [
+      {
+        "id": "sense_98df9f9c6198684dea418728",
+        "meaning": "儿子"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-2",
+      "textbook-3",
+      "textbook-4",
+      "textbook-10",
+      "textbook-11",
+      "textbook-17",
+      "textbook-18",
+      "textbook-20",
+      "textbook-21",
+      "textbook-22",
+      "textbook-24",
+      "textbook-26",
+      "textbook-28",
+      "textbook-30",
+      "textbook-32",
+      "textbook-35",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 5,
+    "afterRelations": 8,
+    "addedRelations": 3,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "学",
+    "wordId": "word_47cc3c10fcadd0954ec15cb9",
+    "senses": [
+      {
+        "id": "sense_049c501d2b3cac7a58dbf901",
+        "meaning": "学习"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-4",
+      "textbook-8",
+      "textbook-18",
+      "textbook-27",
+      "textbook-39"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 11,
+    "addedRelations": 4,
+    "beforeDisplayed": 7,
+    "afterDisplayed": 11
+  },
+  {
+    "term": "官",
+    "wordId": "word_4bb61d2b107462f7e0c2fba1",
+    "senses": [
+      {
+        "id": "sense_5c968a6a30cd049f034cf7e3",
+        "meaning": "做官、任官"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "宜",
+    "wordId": "word_6c2a79a5a187852c81a5de89",
+    "senses": [
+      {
+        "id": "sense_5eb3cd72ac36b7086811c792",
+        "meaning": "适宜、合适"
+      }
+    ],
+    "literalWorks": [
+      "textbook-11",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "宴",
+    "wordId": "word_9de556bf5e623f4c992cc8fd",
+    "senses": [
+      {
+        "id": "sense_dc7dfa9c2014dce11532c510",
+        "meaning": "设宴，以酒食待客"
+      }
+    ],
+    "literalWorks": [
+      "textbook-31"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "寝",
+    "wordId": "word_0894db9c4ea282ce3f7302d6",
+    "senses": [
+      {
+        "id": "sense_598cbfafa126851d2c707286",
+        "meaning": "睡觉"
+      }
+    ],
+    "literalWorks": [
+      "textbook-7",
+      "textbook-15",
+      "textbook-34"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "对",
+    "wordId": "word_6b264196560fe917dd2fcdb1",
+    "senses": [
+      {
+        "id": "sense_d8dd53c451cea0f8084004cf",
+        "meaning": "回答"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-6",
+      "textbook-24",
+      "textbook-32",
+      "textbook-33",
+      "textbook-38"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 4,
+    "addedRelations": 2,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "寻",
+    "wordId": "word_e30ee686493d54f9202d4975",
+    "senses": [
+      {
+        "id": "sense_2a7351b3b2cf0a186451c5df",
+        "meaning": "不久，随即"
+      },
+      {
+        "id": "sense_95a789139d16529aac3b0095",
+        "meaning": "寻找"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-15",
+      "textbook-22"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 5,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "将",
+    "wordId": "word_684766893db952d24a05b599",
+    "senses": [
+      {
+        "id": "sense_c78e55ffd2ca0f9be4f485a1",
+        "meaning": "带领、率领"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-4",
+      "textbook-5",
+      "textbook-14",
+      "textbook-19",
+      "textbook-21",
+      "textbook-25",
+      "textbook-33",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 6,
+    "addedRelations": 2,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "少时",
+    "wordId": "word_50e2c8e3bd549641d7e0ed36",
+    "senses": [
+      {
+        "id": "sense_9489c429132f95738e6acf97",
+        "meaning": "一会儿"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "尔",
+    "wordId": "word_2d1b2a3d5505b4ca76096a17",
+    "senses": [
+      {
+        "id": "sense_f2d4a6fc74ee9ca85ced61df",
+        "meaning": "你"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9",
+      "textbook-23",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "尝",
+    "wordId": "word_141453a061b15f642af242f4",
+    "senses": [
+      {
+        "id": "sense_30509177fa08e8c12dc2e79f",
+        "meaning": "曾经"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9",
+      "textbook-24",
+      "textbook-30",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 7,
+    "addedRelations": 5,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 7
+  },
+  {
+    "term": "尤",
+    "wordId": "word_0244b0c4799e72520d900e93",
+    "senses": [
+      {
+        "id": "sense_a62b789fb2db63344259d8b0",
+        "meaning": "格外、尤其"
+      }
+    ],
+    "literalWorks": [
+      "textbook-23",
+      "textbook-31"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "就",
+    "wordId": "word_78cbd3a2dcbdcc265c599b07",
+    "senses": [
+      {
+        "id": "sense_9f165fdd18007cbd8e6942fb",
+        "meaning": "靠近"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-12"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "居",
+    "wordId": "word_8f525da30c3a6e7a478b39f8",
+    "senses": [
+      {
+        "id": "sense_422677f18681208007f54862",
+        "meaning": "经过、过了（时间）"
+      },
+      {
+        "id": "sense_5c67bb776aa1e05433df2e29",
+        "meaning": "居住"
+      }
+    ],
+    "literalWorks": [
+      "textbook-6",
+      "textbook-18",
+      "textbook-20",
+      "textbook-21",
+      "textbook-23",
+      "textbook-24",
+      "textbook-30"
+    ],
+    "beforeRelations": 10,
+    "afterRelations": 12,
+    "addedRelations": 2,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "屈",
+    "wordId": "word_aa347d16a98a30ca37a41a13",
+    "senses": [
+      {
+        "id": "sense_507cfd6b631e710f003fa9c3",
+        "meaning": "使……屈服"
+      }
+    ],
+    "literalWorks": [
+      "textbook-7",
+      "textbook-18",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "属",
+    "wordId": "word_d360f4bcbde00d71bf4e6941",
+    "senses": [
+      {
+        "id": "sense_bfce5087b3312b049ed98c52",
+        "meaning": "类别"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-21",
+      "textbook-22",
+      "textbook-24",
+      "textbook-30",
+      "textbook-33",
+      "textbook-35"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "岁",
+    "wordId": "word_9f52c545a2b56ef555825891",
+    "senses": [
+      {
+        "id": "sense_7b3bbba278a91cef94d82e70",
+        "meaning": "年"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-39"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 1,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "差",
+    "wordId": "word_a7f71c3d46f050ac50931917",
+    "senses": [
+      {
+        "id": "sense_ec576e0df776150ea10e5fe0",
+        "meaning": "大体、差不多"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-23"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "已",
+    "wordId": "word_3e44bd1c479f3227662f5ee4",
+    "senses": [
+      {
+        "id": "sense_2a183b8202d6fd31ccc85f24",
+        "meaning": "停止"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-5",
+      "textbook-12",
+      "textbook-20",
+      "textbook-21",
+      "textbook-25",
+      "textbook-26",
+      "textbook-31",
+      "textbook-32",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 5,
+    "afterRelations": 6,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "已而",
+    "wordId": "word_2e8b8ea98d7ac0eaf96dbc1d",
+    "senses": [
+      {
+        "id": "sense_bd516cc96ec32ab52d70a652",
+        "meaning": "不久"
+      }
+    ],
+    "literalWorks": [
+      "textbook-21",
+      "textbook-31"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "市",
+    "wordId": "word_46fa4d3ab85353c8d4946ffd",
+    "senses": [
+      {
+        "id": "sense_029f1af310745df39aa9f9b1",
+        "meaning": "买"
+      },
+      {
+        "id": "sense_e25faa8edd9d7a40311a923f",
+        "meaning": "集市"
+      }
+    ],
+    "literalWorks": [
+      "textbook-19",
+      "textbook-34"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 4,
+    "addedRelations": 2,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "并",
+    "wordId": "word_23e405cfed306d57ddb436be",
+    "senses": [
+      {
+        "id": "sense_00a12611bf3663e4d51e12c8",
+        "meaning": "一同、一并"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-22",
+      "textbook-24",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 3,
+    "addedRelations": 2,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "广",
+    "wordId": "word_59918c9ed7bff5cf4037eb0d",
+    "senses": [
+      {
+        "id": "sense_d3c9d572feb8fe121071234d",
+        "meaning": "增长、扩大"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-18",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 4,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "延",
+    "wordId": "word_9f64c4f69ddc668a5c8221d9",
+    "senses": [
+      {
+        "id": "sense_bebd4ec08de117712237af16",
+        "meaning": "邀请"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "引",
+    "wordId": "word_f925efc623c0651b7edd7f10",
+    "senses": [
+      {
+        "id": "sense_3aad7b430c43499e1dbb75ec",
+        "meaning": "拉"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-13",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "弗",
+    "wordId": "word_c30866ed93f9a5279d98d0dc",
+    "senses": [
+      {
+        "id": "sense_d156ece2303ecf33ad696eaa",
+        "meaning": "不"
+      }
+    ],
+    "literalWorks": [
+      "textbook-27",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 9,
+    "addedRelations": 5,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 9
+  },
+  {
+    "term": "归",
+    "wordId": "word_1910413668a765393db19334",
+    "senses": [
+      {
+        "id": "sense_0f5dc987c404f7c554125d3d",
+        "meaning": "返回、回去"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-28",
+      "textbook-30",
+      "textbook-31",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 5,
+    "addedRelations": 3,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "徐",
+    "wordId": "word_1163230a0f750a6bd668921c",
+    "senses": [
+      {
+        "id": "sense_61e1b19366dfb3872809b000",
+        "meaning": "慢慢地"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9",
+      "textbook-21",
+      "textbook-24",
+      "textbook-34"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "徒",
+    "wordId": "word_45b78dbd074b69a4be0eae05",
+    "senses": [
+      {
+        "id": "sense_5c64fd01bbc260096a0f8211",
+        "meaning": "只、仅仅"
+      }
+    ],
+    "literalWorks": [
+      "textbook-35",
+      "textbook-38"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "必",
+    "wordId": "word_961df684ac3d5411d7cc8928",
+    "senses": [
+      {
+        "id": "sense_91f9ad8b360c339e9e840923",
+        "meaning": "一定"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-17",
+      "textbook-18",
+      "textbook-19",
+      "textbook-28",
+      "textbook-30",
+      "textbook-33",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 9,
+    "addedRelations": 5,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 9
+  },
+  {
+    "term": "志",
+    "wordId": "word_7d14b2318f780e6ba8b0ba72",
+    "senses": [
+      {
+        "id": "sense_2ef6e1a9744300355548ef90",
+        "meaning": "记载"
+      },
+      {
+        "id": "sense_30a3be3a4598a66f4b796ae4",
+        "meaning": "志向"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-4",
+      "textbook-18",
+      "textbook-19",
+      "textbook-22",
+      "textbook-25",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 16,
+    "afterRelations": 18,
+    "addedRelations": 2,
+    "beforeDisplayed": 6,
+    "afterDisplayed": 8
+  },
+  {
+    "term": "忠",
+    "wordId": "word_90a32dc30a1a1513ad57eb76",
+    "senses": [
+      {
+        "id": "sense_9e9ea9161b03bd020b426d28",
+        "meaning": "尽心尽力"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-33",
+      "textbook-36"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "念",
+    "wordId": "word_2d3da465cb98af8e75e91247",
+    "senses": [
+      {
+        "id": "sense_120d0b365802fea62e4c1b07",
+        "meaning": "考虑、想到"
+      }
+    ],
+    "literalWorks": [
+      "textbook-15",
+      "textbook-24",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "怀",
+    "wordId": "word_892b3ffe9caf63516f388818",
+    "senses": [
+      {
+        "id": "sense_8e505cbc3f62792fccc3fc3a",
+        "meaning": "藏在怀里"
+      }
+    ],
+    "literalWorks": [
+      "textbook-15",
+      "textbook-30",
+      "textbook-38"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "怒",
+    "wordId": "word_185f123a7da677ee0b2c7034",
+    "senses": [
+      {
+        "id": "sense_24693ba00db32a64b65dac08",
+        "meaning": "奋发，这里指奋力鼓动翅膀"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-18",
+      "textbook-25",
+      "textbook-30",
+      "textbook-35",
+      "textbook-38"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "恨",
+    "wordId": "word_f9d9c9a5538211fe32a28384",
+    "senses": [
+      {
+        "id": "sense_5f9732212f42f52130ad11fa",
+        "meaning": "遗憾"
+      }
+    ],
+    "literalWorks": [
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "息",
+    "wordId": "word_8500734572b30f11d03179c3",
+    "senses": [
+      {
+        "id": "sense_13bd065fbedbc64c5c41cd8a",
+        "meaning": "停止"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-16",
+      "textbook-20",
+      "textbook-25",
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "悉",
+    "wordId": "word_b9cfbf7a0c31d383a56ce103",
+    "senses": [
+      {
+        "id": "sense_1fbf6a00d38fbd2d535123c4",
+        "meaning": "全、都"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22",
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "患",
+    "wordId": "word_127e190fc83be121791f160e",
+    "senses": [
+      {
+        "id": "sense_a3f0e6d24ed02cb0f1fa664d",
+        "meaning": "担忧、忧虑"
+      }
+    ],
+    "literalWorks": [
+      "textbook-19",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "悦",
+    "wordId": "word_58c39cd0dde7c9eba44a58bf",
+    "senses": [
+      {
+        "id": "sense_4857b9c93fc64d6b0591428a",
+        "meaning": "使……愉悦"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "惟",
+    "wordId": "word_b5ef505e4eaf408c0efd9b92",
+    "senses": [
+      {
+        "id": "sense_6686e9f233687039182c3ba3",
+        "meaning": "只，只有"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9",
+      "textbook-10",
+      "textbook-32"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "惧",
+    "wordId": "word_76454dc15414b0b8375d5b48",
+    "senses": [
+      {
+        "id": "sense_c3c45ce5062747a12aa28245",
+        "meaning": "害怕、恐惧"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-18",
+      "textbook-20",
+      "textbook-33"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "惭",
+    "wordId": "word_005ee8dc8daad9313f185185",
+    "senses": [
+      {
+        "id": "sense_85d5223e518fd98b08615273",
+        "meaning": "感到惭愧"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "愠",
+    "wordId": "word_782c46494e0672fa36454a53",
+    "senses": [
+      {
+        "id": "sense_c54819a3dedb3f23f0edbc21",
+        "meaning": "生气，恼怒"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "慕",
+    "wordId": "word_bf71476426f8355927fe06db",
+    "senses": [
+      {
+        "id": "sense_6d5a3cb27e8a68eb5343458c",
+        "meaning": "仰慕、羡慕"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "或",
+    "wordId": "word_3e3c4722ac6f21888e1d3f7f",
+    "senses": [
+      {
+        "id": "sense_6140f51f3b0d78621d118023",
+        "meaning": "有时"
+      },
+      {
+        "id": "sense_8ac4f400d560c5a603cf1384",
+        "meaning": "有人、有的人"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-29",
+      "textbook-30",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 6,
+    "addedRelations": 4,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "户",
+    "wordId": "word_69f19228469be572a0fb471b",
+    "senses": [
+      {
+        "id": "sense_e303e65d91b744535be0acdc",
+        "meaning": "门"
+      }
+    ],
+    "literalWorks": [
+      "textbook-15",
+      "textbook-28"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "抟",
+    "wordId": "word_014e49fc3bf128f2427ccbe4",
+    "senses": [
+      {
+        "id": "sense_7eaa57ef5690c088c3637c3c",
+        "meaning": "盘旋飞翔"
+      }
+    ],
+    "literalWorks": [
+      "textbook-25"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "拂",
+    "wordId": "word_b135c02bb184994341e568f7",
+    "senses": [
+      {
+        "id": "sense_6dad3852fe4202abcd1a27c9",
+        "meaning": "违背"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-19",
+      "textbook-23"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "招",
+    "wordId": "word_3b6e4bb1275804548259231c",
+    "senses": [
+      {
+        "id": "sense_3d0d557f0dcbd2de5b264a4a",
+        "meaning": "招抚"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "拟",
+    "wordId": "word_e9e7cd6bd3e2ea864c5ec1f2",
+    "senses": [
+      {
+        "id": "sense_70fc4c11300d8d136c0ab33a",
+        "meaning": "相比"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "择",
+    "wordId": "word_dde8d4a42fea29cf78b0ca66",
+    "senses": [
+      {
+        "id": "sense_80deae7a1d4b19ca2cddad35",
+        "meaning": "选择、挑选"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "损",
+    "wordId": "word_e05794b7f386d1af70ec7236",
+    "senses": [
+      {
+        "id": "sense_e226e215cd6f76a8793c4776",
+        "meaning": "削减"
+      }
+    ],
+    "literalWorks": [
+      "textbook-20",
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "故",
+    "wordId": "word_5704bb103a66a4727a2a2946",
+    "senses": [
+      {
+        "id": "sense_9631d628df1eca9dbd47ddee",
+        "meaning": "缘故、原因"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-5",
+      "textbook-13",
+      "textbook-17",
+      "textbook-19",
+      "textbook-27",
+      "textbook-28",
+      "textbook-29",
+      "textbook-31",
+      "textbook-33",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 13,
+    "afterRelations": 15,
+    "addedRelations": 2,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "数",
+    "wordId": "word_c899458e9e51354bedc54fd4",
+    "senses": [
+      {
+        "id": "sense_299cf444bd1f1f814d16f38d",
+        "meaning": "屡次"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-12",
+      "textbook-22",
+      "textbook-24",
+      "textbook-34",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 5,
+    "addedRelations": 3,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "文义",
+    "wordId": "word_ac142c467e6e1fe10976a652",
+    "senses": [
+      {
+        "id": "sense_c47ad5f9f42ba0804e751366",
+        "meaning": "文章的义理"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "斗",
+    "wordId": "word_b3d910070001e25818dcf16f",
+    "senses": [
+      {
+        "id": "sense_2121a10adb3e967076590bba",
+        "meaning": "像北斗星那样"
+      }
+    ],
+    "literalWorks": [
+      "textbook-23"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "斯",
+    "wordId": "word_a44d7ec1cce2bea60d575cd9",
+    "senses": [
+      {
+        "id": "sense_043916affbb74fa6bb7e6145",
+        "meaning": "这、这样"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-10",
+      "textbook-30"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 4,
+    "addedRelations": 1,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "既",
+    "wordId": "word_1a1fb2cf5a8523895284ee82",
+    "senses": [
+      {
+        "id": "sense_38ef150eccc970182839336a",
+        "meaning": "已经"
+      }
+    ],
+    "literalWorks": [
+      "textbook-21",
+      "textbook-22",
+      "textbook-26",
+      "textbook-33",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 5,
+    "addedRelations": 4,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "既而",
+    "wordId": "word_7f1813c18f6b5494d6fd9a1a",
+    "senses": [
+      {
+        "id": "sense_ddaacab4185ec207abbaf74e",
+        "meaning": "不久，随后"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "日",
+    "wordId": "word_5aee980a2795d715466cd09c",
+    "senses": [
+      {
+        "id": "sense_05c6a46f12622f8f20430123",
+        "meaning": "每天"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-2",
+      "textbook-3",
+      "textbook-4",
+      "textbook-7",
+      "textbook-8",
+      "textbook-13",
+      "textbook-14",
+      "textbook-15",
+      "textbook-16",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-30",
+      "textbook-31",
+      "textbook-32",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 9,
+    "addedRelations": 2,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "旨",
+    "wordId": "word_7a68a19519b4c46323d700c1",
+    "senses": [
+      {
+        "id": "sense_58f836404bbc55eabd9b7f70",
+        "meaning": "味美、甘美"
+      }
+    ],
+    "literalWorks": [
+      "textbook-27"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "时",
+    "wordId": "word_68b3b9a25384103db20b799a",
+    "senses": [
+      {
+        "id": "sense_5e4788de43e92654cd69db00",
+        "meaning": "按时"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-3",
+      "textbook-4",
+      "textbook-5",
+      "textbook-13",
+      "textbook-14",
+      "textbook-16",
+      "textbook-17",
+      "textbook-22",
+      "textbook-30",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "明年",
+    "wordId": "word_25ac083b82efdcd533dbf078",
+    "senses": [
+      {
+        "id": "sense_f118b1c12d1757a986479f7c",
+        "meaning": "第二年"
+      }
+    ],
+    "literalWorks": [
+      "textbook-30"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "明日",
+    "wordId": "word_0c6bfdc97af1c508f697ecc7",
+    "senses": [
+      {
+        "id": "sense_7117b358ab44dc94b4047057",
+        "meaning": "第二天"
+      }
+    ],
+    "literalWorks": [
+      "textbook-34"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 1,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "易",
+    "wordId": "word_54d65c49c9f04a638e46dfeb",
+    "senses": [
+      {
+        "id": "sense_3c43edf15d97e1a4b66c2bbd",
+        "meaning": "更替"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-20",
+      "textbook-38"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "是",
+    "wordId": "word_e696eccf0cac2fbb0617a789",
+    "senses": [
+      {
+        "id": "sense_9f3f6e7bce6647d12622323a",
+        "meaning": "这、这样"
+      },
+      {
+        "id": "sense_e27608bc06cc74e3def9b074",
+        "meaning": "正确、对"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-10",
+      "textbook-14",
+      "textbook-17",
+      "textbook-18",
+      "textbook-19",
+      "textbook-21",
+      "textbook-22",
+      "textbook-25",
+      "textbook-26",
+      "textbook-27",
+      "textbook-28",
+      "textbook-29",
+      "textbook-30",
+      "textbook-32",
+      "textbook-34",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 30,
+    "afterRelations": 41,
+    "addedRelations": 11,
+    "beforeDisplayed": 12,
+    "afterDisplayed": 23
+  },
+  {
+    "term": "昼",
+    "wordId": "word_c0bcc8183c82259a65bc590b",
+    "senses": [
+      {
+        "id": "sense_2463aa173f7ae3462126531b",
+        "meaning": "白天"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-16"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "暴",
+    "wordId": "word_28e133d935e8653ba6abe5d2",
+    "senses": [
+      {
+        "id": "sense_47f6aadd3190aa968fe84eec",
+        "meaning": "突然，急骤地"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "更",
+    "wordId": "word_80d9390c06209e5a879c0bb7",
+    "senses": [
+      {
+        "id": "sense_8acacb2a7c2e306893fd303d",
+        "meaning": "再、又"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-12",
+      "textbook-32"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "曾",
+    "wordId": "word_180413faa6b6daee38d830b8",
+    "senses": [
+      {
+        "id": "sense_32431035f9d59147134a04e4",
+        "meaning": "增加"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-19",
+      "textbook-20",
+      "textbook-24"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 6,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "期",
+    "wordId": "word_7f0075be26d3cf4bd71aa29e",
+    "senses": [
+      {
+        "id": "sense_a471b09a04159fc8260d7ed2",
+        "meaning": "约定"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-34",
+      "textbook-35"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "未若",
+    "wordId": "word_20a11199f29ca06a66cb638c",
+    "senses": [
+      {
+        "id": "sense_4041c7af5f2b5792898de237",
+        "meaning": "不如"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "案牍",
+    "wordId": "word_5c687af84d6238f1c189aa23",
+    "senses": [
+      {
+        "id": "sense_7c56fc6298c60518204dc87a",
+        "meaning": "官府的公文"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "欣然",
+    "wordId": "word_a986c1be55a945b27d1fdd4a",
+    "senses": [
+      {
+        "id": "sense_9b5ee2c40da26e9d6fe24e9e",
+        "meaning": "高兴的样子"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-15",
+      "textbook-22"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "欲",
+    "wordId": "word_58af7b6cbbf66a226c5ea982",
+    "senses": [
+      {
+        "id": "sense_b90da8203de87e4c7366dcbf",
+        "meaning": "将要"
+      },
+      {
+        "id": "sense_f4a9ba0b35b458f0428a4f97",
+        "meaning": "想要"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-5",
+      "textbook-8",
+      "textbook-12",
+      "textbook-14",
+      "textbook-15",
+      "textbook-21",
+      "textbook-22",
+      "textbook-29",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38"
+    ],
+    "beforeRelations": 18,
+    "afterRelations": 24,
+    "addedRelations": 6,
+    "beforeDisplayed": 9,
+    "afterDisplayed": 15
+  },
+  {
+    "term": "步",
+    "wordId": "word_1f866c1e02e4c85077ca3162",
+    "senses": [
+      {
+        "id": "sense_399f240f89d5ea8a8741c864",
+        "meaning": "步行、行走"
+      }
+    ],
+    "literalWorks": [
+      "textbook-7",
+      "textbook-15",
+      "textbook-22",
+      "textbook-23",
+      "textbook-38"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "殆",
+    "wordId": "word_0be49f374366e47b2be1575f",
+    "senses": [
+      {
+        "id": "sense_fdedf0d7d2771b79796b4858",
+        "meaning": "疑惑"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "比",
+    "wordId": "word_f1cc009b6ad875f4181807a7",
+    "senses": [
+      {
+        "id": "sense_d408826f6ab7e18b920c624b",
+        "meaning": "靠近"
+      }
+    ],
+    "literalWorks": [
+      "textbook-24",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "毕",
+    "wordId": "word_fbc93f0dec4b20f7ed64450f",
+    "senses": [
+      {
+        "id": "sense_bb7c3df14d23132b232f2480",
+        "meaning": "完毕、结束"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-20",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "毛",
+    "wordId": "word_72a13ab64a9243f8ac7114a3",
+    "senses": [
+      {
+        "id": "sense_c347e3350f0c0f267522e0bf",
+        "meaning": "生长草木"
+      }
+    ],
+    "literalWorks": [
+      "textbook-20",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "汤",
+    "wordId": "word_d023737f0c1f16a0607277d1",
+    "senses": [
+      {
+        "id": "sense_a1f65251b7a4f50278e52f54",
+        "meaning": "热水"
+      }
+    ],
+    "literalWorks": [
+      "textbook-30",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "治",
+    "wordId": "word_e717aaf211c2cbb5a64e181a",
+    "senses": [
+      {
+        "id": "sense_9e9784c383b1ae1d880cad5f",
+        "meaning": "修养"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-8",
+      "textbook-36"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "法",
+    "wordId": "word_117d13fd50824a2e131084d9",
+    "senses": [
+      {
+        "id": "sense_f8a858fc879b6db862a913d8",
+        "meaning": "方法"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-19",
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 1,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "涕",
+    "wordId": "word_901e109b30ebdb2e3aad1292",
+    "senses": [
+      {
+        "id": "sense_48058c608221b6cb78c7d669",
+        "meaning": "眼泪"
+      }
+    ],
+    "literalWorks": [
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "淫",
+    "wordId": "word_a1d834fe2cdac92cf77a37c1",
+    "senses": [
+      {
+        "id": "sense_b6aaf70b87c8cad6a3755bcf",
+        "meaning": "使……迷惑"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-18"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "清",
+    "wordId": "word_4051f0e9f4037cc3076086f3",
+    "senses": [
+      {
+        "id": "sense_ec189f6da36c983e0a3b9c9c",
+        "meaning": "凄清、冷清"
+      }
+    ],
+    "literalWorks": [
+      "textbook-11",
+      "textbook-13",
+      "textbook-14",
+      "textbook-23",
+      "textbook-24"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 7,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "湍",
+    "wordId": "word_90e9bf731885d2dd5cf2626b",
+    "senses": [
+      {
+        "id": "sense_4078259e0a0aa8b3fd413086",
+        "meaning": "急流"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-16"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "溯",
+    "wordId": "word_3a079c376a142e49f291023d",
+    "senses": [
+      {
+        "id": "sense_3da34b587b1320465db998cf",
+        "meaning": "逆流而上"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "澈",
+    "wordId": "word_cd7dc66f9f1167830dcd4b02",
+    "senses": [
+      {
+        "id": "sense_1ac1891de224e60e4982b841",
+        "meaning": "穿透"
+      }
+    ],
+    "literalWorks": [
+      "textbook-23"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "濯",
+    "wordId": "word_253d010d605f52e6de6c260a",
+    "senses": [
+      {
+        "id": "sense_b9a97ea57479ec2207d1b38a",
+        "meaning": "洗"
+      }
+    ],
+    "literalWorks": [
+      "textbook-11"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "然",
+    "wordId": "word_55ae54949fb5bf8d06b75429",
+    "senses": [
+      {
+        "id": "sense_5b59cb99d386c5bceac9581c",
+        "meaning": "对，正确"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-7",
+      "textbook-9",
+      "textbook-15",
+      "textbook-17",
+      "textbook-19",
+      "textbook-20",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-27",
+      "textbook-29",
+      "textbook-30",
+      "textbook-31",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 7,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "犹",
+    "wordId": "word_578c74fb318b62abe55efdf2",
+    "senses": [
+      {
+        "id": "sense_29f2029b1b6fce1eae19777d",
+        "meaning": "还、仍然"
+      },
+      {
+        "id": "sense_3ea57eb2efbcc352fbd447e4",
+        "meaning": "如同、像"
+      }
+    ],
+    "literalWorks": [
+      "textbook-16",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "独",
+    "wordId": "word_aaf7884d1f1af1ed7a8597a7",
+    "senses": [
+      {
+        "id": "sense_b69ad18cd6002d189bc784ef",
+        "meaning": "只，只有"
+      }
+    ],
+    "literalWorks": [
+      "textbook-11",
+      "textbook-16",
+      "textbook-18",
+      "textbook-28",
+      "textbook-32",
+      "textbook-35",
+      "textbook-37"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 6,
+    "addedRelations": 2,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "甚",
+    "wordId": "word_4976df227a6348941b5a58c5",
+    "senses": [
+      {
+        "id": "sense_39127d70663df8f9f72c7b1b",
+        "meaning": "严重，厉害"
+      },
+      {
+        "id": "sense_cf2c061ffbb8ef8567957d82",
+        "meaning": "很，非常"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-11",
+      "textbook-16",
+      "textbook-20",
+      "textbook-22",
+      "textbook-34",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 12,
+    "afterRelations": 17,
+    "addedRelations": 5,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 9
+  },
+  {
+    "term": "由",
+    "wordId": "word_76b57f7bfb3259b19829174e",
+    "senses": [
+      {
+        "id": "sense_e8bd79cb9bfd3c975e65baed",
+        "meaning": "遵从"
+      }
+    ],
+    "literalWorks": [
+      "textbook-18",
+      "textbook-34",
+      "textbook-36",
+      "textbook-37"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "略无",
+    "wordId": "word_cb98efb4277482de1ca45529",
+    "senses": [
+      {
+        "id": "sense_77ac8964ced54c68ed0a4efd",
+        "meaning": "毫无、一点也没有"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "疏",
+    "wordId": "word_73b032bad4654db721ee74d2",
+    "senses": [
+      {
+        "id": "sense_f2b0359b5318ec58a2c74c6e",
+        "meaning": "疏远"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-12",
+      "textbook-16"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "疑",
+    "wordId": "word_85f87d99cf8d31f83c3e2980",
+    "senses": [
+      {
+        "id": "sense_e0a04e9c7d85cc87cd04447f",
+        "meaning": "怀疑"
+      }
+    ],
+    "literalWorks": [
+      "textbook-20",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "白",
+    "wordId": "word_364625de11a8858b7327941c",
+    "senses": [
+      {
+        "id": "sense_6e2b35e1f5e03f62a4f2f5f1",
+        "meaning": "明白、清楚"
+      },
+      {
+        "id": "sense_7acccb2c776ccf67a40b1b7f",
+        "meaning": "白色"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-10",
+      "textbook-13",
+      "textbook-31",
+      "textbook-32",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 8,
+    "afterRelations": 9,
+    "addedRelations": 1,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "皆",
+    "wordId": "word_55d909edde67128e57c30d18",
+    "senses": [
+      {
+        "id": "sense_de23e612d6f992662d42dc7a",
+        "meaning": "全，都"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-16",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-28",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 14,
+    "addedRelations": 11,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 14
+  },
+  {
+    "term": "盈",
+    "wordId": "word_10e41e1868691431c82f9ab0",
+    "senses": [
+      {
+        "id": "sense_756f4aff7f05142971277351",
+        "meaning": "充满"
+      }
+    ],
+    "literalWorks": [
+      "textbook-24",
+      "textbook-33"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "益",
+    "wordId": "word_296c53b70758a5bb2f6e6b6c",
+    "senses": [
+      {
+        "id": "sense_190189a62bd44c42ab2f654e",
+        "meaning": "更加"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-11",
+      "textbook-19",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "盖",
+    "wordId": "word_9c46868154d129e38a72a548",
+    "senses": [
+      {
+        "id": "sense_d3d5ce0889d6817f7278b0ac",
+        "meaning": "大概"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5",
+      "textbook-15",
+      "textbook-24",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 3,
+    "addedRelations": 2,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "相与",
+    "wordId": "word_44ae8a84421fc32cf22b7739",
+    "senses": [
+      {
+        "id": "sense_0d81a92ec51eb551cf9e75e3",
+        "meaning": "共同、一起"
+      }
+    ],
+    "literalWorks": [
+      "textbook-15"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "省",
+    "wordId": "word_3f60146223978f036247be5e",
+    "senses": [
+      {
+        "id": "sense_ff600a20fbacbde17e6b4429",
+        "meaning": "反省"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "砥",
+    "wordId": "word_05ad371788bb5e1687cc9832",
+    "senses": [
+      {
+        "id": "sense_4f394e6174f91f3afa905dfb",
+        "meaning": "磨刀石"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "硕",
+    "wordId": "word_96263051ce6356eaabc5a3bd",
+    "senses": [
+      {
+        "id": "sense_8f945be3ca44ece9d9dbc3f2",
+        "meaning": "大"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "礼",
+    "wordId": "word_b459e0a48ab150910182b3bd",
+    "senses": [
+      {
+        "id": "sense_c24897f9f36e2b2843d026ad",
+        "meaning": "礼遇，尊敬"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-18",
+      "textbook-21",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "穷",
+    "wordId": "word_67822e56bde17d1f6a82ad4d",
+    "senses": [
+      {
+        "id": "sense_17150d14bea581927c140886",
+        "meaning": "处境困厄，穷困"
+      },
+      {
+        "id": "sense_650691e4f3ff490fb387d21b",
+        "meaning": "穷尽"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-16",
+      "textbook-20",
+      "textbook-22",
+      "textbook-31",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 8,
+    "afterRelations": 10,
+    "addedRelations": 2,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 5
+  },
+  {
+    "term": "窘",
+    "wordId": "word_ac4d68b12ac2572f0ef9112f",
+    "senses": [
+      {
+        "id": "sense_c04295d6fca3a03817e77c06",
+        "meaning": "困窘、为难"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "竭",
+    "wordId": "word_d13da6f6e50629dd5f1c839d",
+    "senses": [
+      {
+        "id": "sense_202df2aa0e1e5358a6c40630",
+        "meaning": "尽、耗尽"
+      }
+    ],
+    "literalWorks": [
+      "textbook-33",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "笃",
+    "wordId": "word_4c6f06170812813eb4bc1655",
+    "senses": [
+      {
+        "id": "sense_20635b80598a147deb647120",
+        "meaning": "坚定"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "策",
+    "wordId": "word_e71004f9cd73e9e9ed2f3d01",
+    "senses": [
+      {
+        "id": "sense_705c7a91a1d2671ded9d7390",
+        "meaning": "用马鞭驱赶"
+      }
+    ],
+    "literalWorks": [
+      "textbook-29"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "素",
+    "wordId": "word_57e0c9ec55d06cdb094cb998",
+    "senses": [
+      {
+        "id": "sense_77bc2accd30b7762c690cb99",
+        "meaning": "向来、一向"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10",
+      "textbook-12",
+      "textbook-13",
+      "textbook-35",
+      "textbook-38"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 5,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "终",
+    "wordId": "word_89f3812015b762454a3b0cdf",
+    "senses": [
+      {
+        "id": "sense_1f16bb6f5dc08315f89544f2",
+        "meaning": "最终、终究"
+      }
+    ],
+    "literalWorks": [
+      "textbook-7",
+      "textbook-22",
+      "textbook-28",
+      "textbook-38"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "绝",
+    "wordId": "word_ce47a410e4444e5af3607480",
+    "senses": [
+      {
+        "id": "sense_083dccccfdb65377cf9daae2",
+        "meaning": "停止、消失"
+      },
+      {
+        "id": "sense_40b65da762c3bf7ce3c37679",
+        "meaning": "隔断、阻断"
+      },
+      {
+        "id": "sense_a3db7c06844ef57f9f59ead6",
+        "meaning": "极、非常"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-16",
+      "textbook-22",
+      "textbook-24",
+      "textbook-31",
+      "textbook-32"
+    ],
+    "beforeRelations": 18,
+    "afterRelations": 20,
+    "addedRelations": 2,
+    "beforeDisplayed": 6,
+    "afterDisplayed": 8
+  },
+  {
+    "term": "缘",
+    "wordId": "word_96ae93854d1f455ebbcaa39f",
+    "senses": [
+      {
+        "id": "sense_9add15f37694c60c574edb45",
+        "meaning": "沿着，顺着"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "罔",
+    "wordId": "word_e103323299642bedf51f01dc",
+    "senses": [
+      {
+        "id": "sense_52601f3ff170b9a51515d113",
+        "meaning": "迷惑而无所得"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-24"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "罪",
+    "wordId": "word_3d905fa36d31dd58ec9fdb22",
+    "senses": [
+      {
+        "id": "sense_5a1fee98d0da16d48e05f8dd",
+        "meaning": "加罪、定罪"
+      }
+    ],
+    "literalWorks": [
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "聚",
+    "wordId": "word_552416aa00a7717749a520f3",
+    "senses": [
+      {
+        "id": "sense_43e1a304f85791d761481c54",
+        "meaning": "聚集"
+      }
+    ],
+    "literalWorks": [
+      "textbook-20"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "肖",
+    "wordId": "word_5dcbfe16c602b69398e2c9f8",
+    "senses": [
+      {
+        "id": "sense_777a29264e8521c55256f36b",
+        "meaning": "像、相似"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "胜",
+    "wordId": "word_7e63fbc16daf82efdeb4bf8c",
+    "senses": [
+      {
+        "id": "sense_8d5c3fac1db1372a558bbea3",
+        "meaning": "承受、忍受"
+      }
+    ],
+    "literalWorks": [
+      "textbook-17",
+      "textbook-30",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "能",
+    "wordId": "word_8a9dd41153ce26460e5db6f9",
+    "senses": [
+      {
+        "id": "sense_fa021adf4fd903390485db75",
+        "meaning": "才能"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-7",
+      "textbook-14",
+      "textbook-18",
+      "textbook-19",
+      "textbook-20",
+      "textbook-24",
+      "textbook-27",
+      "textbook-28",
+      "textbook-29",
+      "textbook-31",
+      "textbook-33",
+      "textbook-34",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 5,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "腰",
+    "wordId": "word_7751c3b5386a73507452e2d0",
+    "senses": [
+      {
+        "id": "sense_0436e151003b32f27ce6c360",
+        "meaning": "在腰间佩戴"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "腴",
+    "wordId": "word_27ee55ff248dcaed6e8db2cb",
+    "senses": [
+      {
+        "id": "sense_84a6c96f1f18612c27ecbc81",
+        "meaning": "肥美的鱼"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "自",
+    "wordId": "word_081712caf7b78e8a16d23751",
+    "senses": [
+      {
+        "id": "sense_5145023ea1ce10992adebac5",
+        "meaning": "自己"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-5",
+      "textbook-8",
+      "textbook-9",
+      "textbook-11",
+      "textbook-12",
+      "textbook-13",
+      "textbook-14",
+      "textbook-16",
+      "textbook-20",
+      "textbook-21",
+      "textbook-22",
+      "textbook-27",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 9,
+    "afterRelations": 15,
+    "addedRelations": 6,
+    "beforeDisplayed": 4,
+    "afterDisplayed": 10
+  },
+  {
+    "term": "至",
+    "wordId": "word_d2287fcb26153892cd4f28bd",
+    "senses": [
+      {
+        "id": "sense_7337f21195df061694d66172",
+        "meaning": "到、到达"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-5",
+      "textbook-12",
+      "textbook-13",
+      "textbook-15",
+      "textbook-16",
+      "textbook-17",
+      "textbook-21",
+      "textbook-22",
+      "textbook-24",
+      "textbook-25",
+      "textbook-27",
+      "textbook-30",
+      "textbook-31",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 14,
+    "addedRelations": 8,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 11
+  },
+  {
+    "term": "致",
+    "wordId": "word_2a4e93528201b24c431b51fe",
+    "senses": [
+      {
+        "id": "sense_223d9e34a6c51e0c132c3b29",
+        "meaning": "达到"
+      },
+      {
+        "id": "sense_65b938ed1ec46f8250bd3410",
+        "meaning": "招来"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "舍",
+    "wordId": "word_96a5f4453ccbccf83b3eac21",
+    "senses": [
+      {
+        "id": "sense_d75d3b4a1324a9d5eb6c3f47",
+        "meaning": "舍弃、放下"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-3",
+      "textbook-7",
+      "textbook-22",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 8,
+    "addedRelations": 2,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "芳",
+    "wordId": "word_78875c2738e3f0ba2e739ed2",
+    "senses": [
+      {
+        "id": "sense_b8b6fb24c66c9191610627db",
+        "meaning": "花草、花"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22",
+      "textbook-31"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "若",
+    "wordId": "word_5398f3742f3305323c4b3a5c",
+    "senses": [
+      {
+        "id": "sense_1edaea4b126b9c2802fcd881",
+        "meaning": "像"
+      },
+      {
+        "id": "sense_a4b83c61edebba4570eeb4d5",
+        "meaning": "你"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1",
+      "textbook-6",
+      "textbook-7",
+      "textbook-8",
+      "textbook-12",
+      "textbook-16",
+      "textbook-20",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-24",
+      "textbook-25",
+      "textbook-30",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 30,
+    "afterRelations": 38,
+    "addedRelations": 8,
+    "beforeDisplayed": 8,
+    "afterDisplayed": 16
+  },
+  {
+    "term": "苦",
+    "wordId": "word_e5f40c85cea1f1bb088a86fb",
+    "senses": [
+      {
+        "id": "sense_7bacfa7007b49b1462b3cc4b",
+        "meaning": "使……痛苦"
+      },
+      {
+        "id": "sense_db4ac81bc23f794a72c65c84",
+        "meaning": "劳苦、苦活"
+      }
+    ],
+    "literalWorks": [
+      "textbook-19",
+      "textbook-20",
+      "textbook-35"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 6,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "著",
+    "wordId": "word_9136287c162e1935bac41666",
+    "senses": [
+      {
+        "id": "sense_763622d3f0215fa74733ef8e",
+        "meaning": "显著，显现"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "蔚然",
+    "wordId": "word_179f236ebb49c4dacc1967e4",
+    "senses": [
+      {
+        "id": "sense_72c8c42a13d840af61e14e8e",
+        "meaning": "茂盛的样子"
+      }
+    ],
+    "literalWorks": [
+      "textbook-31"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "薄",
+    "wordId": "word_9847a7ad5257faadebba9340",
+    "senses": [
+      {
+        "id": "sense_1efd7c4b3178c240df2e513b",
+        "meaning": "迫近、接近"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-30",
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "薪",
+    "wordId": "word_ac007913ee13c938f283e93b",
+    "senses": [
+      {
+        "id": "sense_d6ed7cc045c5ed963ac6a94f",
+        "meaning": "把……当作柴火烧"
+      },
+      {
+        "id": "sense_fe7352584d8aa508cdc7f4d0",
+        "meaning": "柴火"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 1,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "蛇",
+    "wordId": "word_9c9930314c42bc47875615fe",
+    "senses": [
+      {
+        "id": "sense_bc6c302dad5868370ee44215",
+        "meaning": "像蛇一样"
+      }
+    ],
+    "literalWorks": [
+      "textbook-20",
+      "textbook-23"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "行",
+    "wordId": "word_422d8f9b8559369f6c62936c",
+    "senses": [
+      {
+        "id": "sense_91a4119eea4cc9b729fc0ffd",
+        "meaning": "行走"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-3",
+      "textbook-4",
+      "textbook-5",
+      "textbook-7",
+      "textbook-15",
+      "textbook-18",
+      "textbook-19",
+      "textbook-20",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-28",
+      "textbook-30",
+      "textbook-31",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 14,
+    "afterRelations": 18,
+    "addedRelations": 4,
+    "beforeDisplayed": 8,
+    "afterDisplayed": 12
+  },
+  {
+    "term": "衣",
+    "wordId": "word_85a800f6f4b8e83b4aba714d",
+    "senses": [
+      {
+        "id": "sense_10c2b7462733a45a5c1c5c5d",
+        "meaning": "穿"
+      }
+    ],
+    "literalWorks": [
+      "textbook-12",
+      "textbook-15",
+      "textbook-22",
+      "textbook-24",
+      "textbook-32",
+      "textbook-33",
+      "textbook-34",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 4,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "被",
+    "wordId": "word_1f25d4ab0081b9820b76c52f",
+    "senses": [
+      {
+        "id": "sense_3b5e6ec9b36d6b047791caf0",
+        "meaning": "穿着、披着"
+      }
+    ],
+    "literalWorks": [
+      "textbook-21",
+      "textbook-35",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "许",
+    "wordId": "word_9b3b018dd0a3a0777eca61e9",
+    "senses": [
+      {
+        "id": "sense_0579db9c49f166e73e49e0bc",
+        "meaning": "表示约数，左右"
+      }
+    ],
+    "literalWorks": [
+      "textbook-16",
+      "textbook-20",
+      "textbook-23",
+      "textbook-24",
+      "textbook-36",
+      "textbook-38"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 4,
+    "addedRelations": 1,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 3
+  },
+  {
+    "term": "诚",
+    "wordId": "word_7d7abe1f87924eb8d6d71f9a",
+    "senses": [
+      {
+        "id": "sense_2152405b6c48fd1a9564ea5c",
+        "meaning": "确实，实在"
+      }
+    ],
+    "literalWorks": [
+      "textbook-18",
+      "textbook-20",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 5,
+    "addedRelations": 2,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "诣",
+    "wordId": "word_0ec5b9da334ba9d8f6d08d1b",
+    "senses": [
+      {
+        "id": "sense_103142c37a37b1ab3b27b662",
+        "meaning": "到、往（拜访）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "语",
+    "wordId": "word_f5f6dd8bcd2679baebc02683",
+    "senses": [
+      {
+        "id": "sense_6a90f4a43a2049b12a40e288",
+        "meaning": "告诉、对……说"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22",
+      "textbook-24",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "说",
+    "wordId": "word_f29f2ec3fb353088080db624",
+    "senses": [
+      {
+        "id": "sense_32f52e249c5184f464cafb19",
+        "meaning": "高兴、愉快"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-19",
+      "textbook-22",
+      "textbook-32",
+      "textbook-38"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "调",
+    "wordId": "word_8a77f234f10e2d042957c813",
+    "senses": [
+      {
+        "id": "sense_7bed38150480c5f9ae94c76e",
+        "meaning": "调弄，弹奏"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "谒",
+    "wordId": "word_f29d4d0e1f1afc8a26a110ad",
+    "senses": [
+      {
+        "id": "sense_9223b93a93e0873a513b1318",
+        "meaning": "拜访、拜谒"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "谓",
+    "wordId": "word_2e3dc1467f117c17f2074c0c",
+    "senses": [
+      {
+        "id": "sense_1e1f333360e3ef46b0519262",
+        "meaning": "认为"
+      },
+      {
+        "id": "sense_2979966c7f82a909fefe7113",
+        "meaning": "称为，称作"
+      },
+      {
+        "id": "sense_b64b5e0b0cf6c207e4483a15",
+        "meaning": "对……说"
+      },
+      {
+        "id": "sense_e36b6b08d667aec5152660a0",
+        "meaning": "命名"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-11",
+      "textbook-18",
+      "textbook-21",
+      "textbook-27",
+      "textbook-28",
+      "textbook-31",
+      "textbook-34",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 20,
+    "afterRelations": 27,
+    "addedRelations": 7,
+    "beforeDisplayed": 5,
+    "afterDisplayed": 12
+  },
+  {
+    "term": "谪",
+    "wordId": "word_da5bf4ea2126ec288a85eebe",
+    "senses": [
+      {
+        "id": "sense_ec45145a1663d811f377437e",
+        "meaning": "贬官、流放"
+      }
+    ],
+    "literalWorks": [
+      "textbook-30"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "负",
+    "wordId": "word_5f61ebe8590d8497e7a2645c",
+    "senses": [
+      {
+        "id": "sense_e397b233575236b2ac2681a7",
+        "meaning": "背负（这里指覆盖着）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-16",
+      "textbook-20",
+      "textbook-31",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "走",
+    "wordId": "word_0e008a3e3418f08f335045e0",
+    "senses": [
+      {
+        "id": "sense_e80f734ad2b6aa1db348a583",
+        "meaning": "逃跑"
+      }
+    ],
+    "literalWorks": [
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "身",
+    "wordId": "word_8ccac27a3d37aee572fe7d1b",
+    "senses": [
+      {
+        "id": "sense_d92bd7b454ccbda8deba4e73",
+        "meaning": "亲自"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-4",
+      "textbook-5",
+      "textbook-7",
+      "textbook-19",
+      "textbook-28",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 5,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "载",
+    "wordId": "word_2f6829fed9b4ebf19dfb7cfc",
+    "senses": [
+      {
+        "id": "sense_b7c53fa7b35d825f6f33ee73",
+        "meaning": "用车运载"
+      }
+    ],
+    "literalWorks": [],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "辄",
+    "wordId": "word_e286a244cc79b9bd8847cb88",
+    "senses": [
+      {
+        "id": "sense_ca8e0f88dc76a631d30e8a51",
+        "meaning": "总是，就（每次便）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-31"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "辍",
+    "wordId": "word_0f96c67e727c1c5876a9c842",
+    "senses": [
+      {
+        "id": "sense_7c1a7021b58027498f0af8a5",
+        "meaning": "停止"
+      }
+    ],
+    "literalWorks": [
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "辞",
+    "wordId": "word_bb36070877ceca0ecfc9c545",
+    "senses": [
+      {
+        "id": "sense_4ee86c7a003c7e769869686c",
+        "meaning": "辞去（官职）"
+      },
+      {
+        "id": "sense_f9b25d5543123f1b3c188e70",
+        "meaning": "推辞，推托"
+      }
+    ],
+    "literalWorks": [
+      "textbook-8",
+      "textbook-22",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "辟",
+    "wordId": "word_95bed34cafef6c440a7e679d",
+    "senses": [
+      {
+        "id": "sense_4d21d046d236601911f3f499",
+        "meaning": "躲避"
+      }
+    ],
+    "literalWorks": [
+      "textbook-37"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "过",
+    "wordId": "word_b75befbeeea5d3f22f13336f",
+    "senses": [
+      {
+        "id": "sense_520cf3d782296b311c275263",
+        "meaning": "经过"
+      },
+      {
+        "id": "sense_a20b5859f75bef66900a43f7",
+        "meaning": "犯过错"
+      },
+      {
+        "id": "sense_d59a6cb2ca8ded9564114355",
+        "meaning": "到访、游览"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-8",
+      "textbook-19",
+      "textbook-23",
+      "textbook-34",
+      "textbook-39"
+    ],
+    "beforeRelations": 12,
+    "afterRelations": 12,
+    "addedRelations": 0,
+    "beforeDisplayed": 2,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "退",
+    "wordId": "word_76c41778e92df952daec89c9",
+    "senses": [
+      {
+        "id": "sense_071a30b083a00a88007fa2fc",
+        "meaning": "退去，离开"
+      }
+    ],
+    "literalWorks": [
+      "textbook-30"
+    ],
+    "beforeRelations": 0,
+    "afterRelations": 0,
+    "addedRelations": 0,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 0
+  },
+  {
+    "term": "逢",
+    "wordId": "word_b7436939db7e65289a8a40f1",
+    "senses": [
+      {
+        "id": "sense_c625c5fc109d11303de87946",
+        "meaning": "遇到"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "逾",
+    "wordId": "word_e6f025eea57ce3703b53b808",
+    "senses": [
+      {
+        "id": "sense_4ccebf6f482a1ac11ff4bb7c",
+        "meaning": "越过、超过"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "遂",
+    "wordId": "word_e5331bf7c3ee2be8f1634596",
+    "senses": [
+      {
+        "id": "sense_23f789c982be2a89b9a9e4dd",
+        "meaning": "终于"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-8",
+      "textbook-15",
+      "textbook-20",
+      "textbook-22",
+      "textbook-33",
+      "textbook-36"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "道",
+    "wordId": "word_a19c9c1fac51df2dc8a7e3b6",
+    "senses": [
+      {
+        "id": "sense_362c7326899010150702e0cf",
+        "meaning": "道理"
+      },
+      {
+        "id": "sense_51d83b9577e2bbae7acc2afd",
+        "meaning": "道义"
+      }
+    ],
+    "literalWorks": [
+      "textbook-6",
+      "textbook-17",
+      "textbook-18",
+      "textbook-22",
+      "textbook-23",
+      "textbook-27",
+      "textbook-28",
+      "textbook-29",
+      "textbook-35",
+      "textbook-36",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 14,
+    "afterRelations": 15,
+    "addedRelations": 1,
+    "beforeDisplayed": 3,
+    "afterDisplayed": 4
+  },
+  {
+    "term": "遣",
+    "wordId": "word_7e919991bb764519b58a64a1",
+    "senses": [
+      {
+        "id": "sense_fa21549c3a29aa0eabeda6ac",
+        "meaning": "派、打发"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9",
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "酣",
+    "wordId": "word_6639faa42bab14a7b74f9140",
+    "senses": [
+      {
+        "id": "sense_eb42836badb45b3c3bb56ccd",
+        "meaning": "酒喝得畅快、尽兴"
+      }
+    ],
+    "literalWorks": [
+      "textbook-31"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "释",
+    "wordId": "word_3c7af6a09d76ec0d581f4457",
+    "senses": [
+      {
+        "id": "sense_6fe0f0dce218666a7196bb24",
+        "meaning": "放下"
+      }
+    ],
+    "literalWorks": [
+      "textbook-9"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "闲人",
+    "wordId": "word_8915a9e7ffb3c84c84314989",
+    "senses": [
+      {
+        "id": "sense_0122fb842312b0c1850330b1",
+        "meaning": "空闲无事的人"
+      },
+      {
+        "id": "sense_aea035b4b0a5e90bb98a1dd6",
+        "meaning": "有闲情雅趣的人"
+      }
+    ],
+    "literalWorks": [
+      "textbook-15"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "间",
+    "wordId": "word_cd8665ac53a7a642576d07ae",
+    "senses": [
+      {
+        "id": "sense_464b7a24b69b3aecfc5e7e7d",
+        "meaning": "参与"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-19",
+      "textbook-22",
+      "textbook-29",
+      "textbook-31",
+      "textbook-33",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 6,
+    "afterRelations": 6,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "闻",
+    "wordId": "word_32287b8e65e7b39106f15f26",
+    "senses": [
+      {
+        "id": "sense_856c9fcf4c48f8fc7644011d",
+        "meaning": "消息、传闻"
+      },
+      {
+        "id": "sense_d9fb7d8209b317170c30eb00",
+        "meaning": "听到、听说"
+      }
+    ],
+    "literalWorks": [
+      "textbook-6",
+      "textbook-11",
+      "textbook-20",
+      "textbook-21",
+      "textbook-22",
+      "textbook-23",
+      "textbook-31",
+      "textbook-34",
+      "textbook-35",
+      "textbook-36",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 20,
+    "afterRelations": 26,
+    "addedRelations": 6,
+    "beforeDisplayed": 7,
+    "afterDisplayed": 13
+  },
+  {
+    "term": "阙",
+    "wordId": "word_6f937c2b84e1550812979f92",
+    "senses": [
+      {
+        "id": "sense_21ad043948344cb350d02464",
+        "meaning": "空缺、缺口"
+      },
+      {
+        "id": "sense_7c7f7ed0b7af504ce484716f",
+        "meaning": "缺少"
+      }
+    ],
+    "literalWorks": [
+      "textbook-13",
+      "textbook-36"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 4,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "阴",
+    "wordId": "word_f877ea001929b6f703a301ac",
+    "senses": [
+      {
+        "id": "sense_076362c15f4c5c7a34f1f52f",
+        "meaning": "水的南岸"
+      }
+    ],
+    "literalWorks": [
+      "textbook-20",
+      "textbook-30",
+      "textbook-31"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 2,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "际",
+    "wordId": "word_e5f2d254bbdc9b6978bb10e0",
+    "senses": [
+      {
+        "id": "sense_d2b6744bbdce102db2cd72c2",
+        "meaning": "边际，边上"
+      }
+    ],
+    "literalWorks": [
+      "textbook-30",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 2,
+    "addedRelations": 1,
+    "beforeDisplayed": 0,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "非",
+    "wordId": "word_9b2229fa5c3cb85a126fd888",
+    "senses": [
+      {
+        "id": "sense_842882d73678cca238f955c1",
+        "meaning": "不是"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-4",
+      "textbook-6",
+      "textbook-8",
+      "textbook-13",
+      "textbook-17",
+      "textbook-26",
+      "textbook-31",
+      "textbook-37",
+      "textbook-38",
+      "textbook-39"
+    ],
+    "beforeRelations": 7,
+    "afterRelations": 11,
+    "addedRelations": 4,
+    "beforeDisplayed": 6,
+    "afterDisplayed": 10
+  },
+  {
+    "term": "靡",
+    "wordId": "word_9be50613e33cfc387bf0b448",
+    "senses": [
+      {
+        "id": "sense_f5450e42b2e072368eb7f160",
+        "meaning": "倒下"
+      }
+    ],
+    "literalWorks": [
+      "textbook-33"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "顷刻",
+    "wordId": "word_9ffd60541da04dfc597bdc0a",
+    "senses": [
+      {
+        "id": "sense_698ffa4fb3437f5fb61fcdb6",
+        "meaning": "短时间，片刻"
+      }
+    ],
+    "literalWorks": [
+      "textbook-5"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "顾",
+    "wordId": "word_40a04e5bae1c17fde5002854",
+    "senses": [
+      {
+        "id": "sense_272db1fcb35114dd7cec0cf6",
+        "meaning": "回头看"
+      }
+    ],
+    "literalWorks": [
+      "textbook-2",
+      "textbook-5",
+      "textbook-36",
+      "textbook-39"
+    ],
+    "beforeRelations": 2,
+    "afterRelations": 3,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "饭",
+    "wordId": "word_48391af8f7e156788a44a353",
+    "senses": [
+      {
+        "id": "sense_108cc69bbe698e3957475ef0",
+        "meaning": "吃饭"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "驰",
+    "wordId": "word_6efabb7d406e85898aa26e8a",
+    "senses": [
+      {
+        "id": "sense_0c67096dc97df7f66870b727",
+        "meaning": "驱车追赶"
+      },
+      {
+        "id": "sense_4cc229f5ab6d29958227a66a",
+        "meaning": "疾行（此指迅速逝去）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-4",
+      "textbook-21",
+      "textbook-33",
+      "textbook-36"
+    ],
+    "beforeRelations": 4,
+    "afterRelations": 5,
+    "addedRelations": 1,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 2
+  },
+  {
+    "term": "驽",
+    "wordId": "word_e63096b30e66f30ce808ab63",
+    "senses": [
+      {
+        "id": "sense_e825eb19d94b70c1346b32ce",
+        "meaning": "低劣（此处指才能平庸）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-36"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "骤",
+    "wordId": "word_b9efd49455c558b8dc9a143a",
+    "senses": [
+      {
+        "id": "sense_392539ba220456f58524f593",
+        "meaning": "急、紧（雪下得急）"
+      }
+    ],
+    "literalWorks": [
+      "textbook-1"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "鲜",
+    "wordId": "word_f66cefe3183373b424f16096",
+    "senses": [
+      {
+        "id": "sense_9fb2c7122d7cfea431ecaade",
+        "meaning": "少"
+      }
+    ],
+    "literalWorks": [
+      "textbook-11",
+      "textbook-22",
+      "textbook-39"
+    ],
+    "beforeRelations": 3,
+    "afterRelations": 3,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "鲜美",
+    "wordId": "word_d9fbbeba8ad4386eb22db37e",
+    "senses": [
+      {
+        "id": "sense_8e6f0773a3a6ff9db6c581e9",
+        "meaning": "鲜艳美丽"
+      }
+    ],
+    "literalWorks": [
+      "textbook-22"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "鸿",
+    "wordId": "word_3ec238e65b71e83464b91d86",
+    "senses": [
+      {
+        "id": "sense_483e809fd00cdcfd0a8a0035",
+        "meaning": "大"
+      }
+    ],
+    "literalWorks": [
+      "textbook-10",
+      "textbook-35"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 1,
+    "addedRelations": 0,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 1
+  },
+  {
+    "term": "食",
+    "wordId": "word_0fbe868d1df356ca9df7ebff",
+    "senses": [
+      {
+        "id": "sense_2b8ac176015af64f4f0e80e7",
+        "meaning": "给……吃；供养"
+      }
+    ],
+    "literalWorks": [
+      "textbook-3",
+      "textbook-7",
+      "textbook-22",
+      "textbook-27",
+      "textbook-29",
+      "textbook-33",
+      "textbook-35",
+      "textbook-37",
+      "textbook-39"
+    ],
+    "beforeRelations": 1,
+    "afterRelations": 3,
+    "addedRelations": 2,
+    "beforeDisplayed": 1,
+    "afterDisplayed": 3
+  }
+]

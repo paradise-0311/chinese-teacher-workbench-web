@@ -1,0 +1,34 @@
+{
+  "mode": "build",
+  "baseCommit": "2289b6de72de1a0457cdad151de3fc48fbe035a2",
+  "lexiconDataVersion": "textbook-coverage-20261204",
+  "controllerQuery": "textbook-coverage-20261204",
+  "runtime": {
+    "url": "app/phase-3c-assets/runtime-a4e448bf370c7ca527a3.js",
+    "sha256": "a4e448bf370c7ca527a31a08626262b67336be91500ccab0048bf42223e45691",
+    "bytes": 284501,
+    "gzipBytes": 56338
+  },
+  "boot": {
+    "url": "app/phase-3c-assets/boot-60d53a419ec164a64bbb.js",
+    "sha256": "60d53a419ec164a64bbbf50060a9b93c72b4de2c34a7119d2f1f5791f439d1db",
+    "bytes": 19741
+  },
+  "phaseManifest": {
+    "path": "考情查询/data/phase-3c/ea478aa0c09db46c2aae/manifest.json",
+    "urlFromBoot": "data/phase-3c/ea478aa0c09db46c2aae/manifest.json?ui=a4e448bf370c",
+    "sha256": "ef1b8e2fc2c0664c1f5dc11d632f7cff2dae842148adbefb52b79cdfb31cba26",
+    "bytes": 179448
+  },
+  "changedFiles": [
+    "考情查询/app/classical-lexicon-controller.js",
+    "考情查询/app/dynamic-app.js",
+    "考情查询/app/phase-3c-assets/runtime-a4e448bf370c7ca527a3.js",
+    "考情查询/data/phase-3c/ea478aa0c09db46c2aae/manifest.json",
+    "考情查询/app/phase-3c-assets/boot-60d53a419ec164a64bbb.js",
+    "考情查询/打开考情查询.html"
+  ],
+  "preservedRuntimePrefixBytes": 226422,
+  "oldImmutableAssetsPreserved": true,
+  "examShardsUnchanged": true
+}
