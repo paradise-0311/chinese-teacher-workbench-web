@@ -6,7 +6,7 @@ import math
 
 MODULES = (
     'sources', 'questions_answers', 'paper_scope', 'stage_school', 'types',
-    'reading_texts', 'reading_themes', 'novels', 'essays', 'classical_lexicon',
+    'reading_texts', 'reading_themes', 'novels', 'essays', 'classical_lexicon', 'classical_function_words',
     'textbook_research', 'other_research', 'search_release',
 )
 COMPLETE = {'updated', 'no_change', 'not_applicable'}
@@ -42,6 +42,15 @@ def fingerprint(root, hashes=None):
 
 
 def read_papers(app):
+    # Current layered web candidates use the exact active common/manifest pair.
+    # Retain the legacy path only for auditing older candidates without this adapter.
+    adapter = Path(app) / '维护工具/function-words/business_versions.py'
+    if adapter.is_file():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('kq_business_versions', adapter)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module.formal_papers(app)
     source = (Path(app) / '考情查询/data/facts.js').read_text(encoding='utf-8-sig')
     facts = json.JSONDecoder().raw_decode(source[source.index('{'):])[0]
     return facts['papers']

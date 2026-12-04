@@ -10,3 +10,9 @@
 下载资源包/** -text
 工作台资源/原件下载.*.js -text
 考情查询/data/phase-3c/**/manifest.json -text
+
+# Function-word release resources must match declared SHA bytes.
+考情查询/app/function-words*.js text eol=lf
+考情查询/app/dynamic-app.js text eol=lf
+考情查询/data/function-words/** text eol=lf
+维护工具/function-words/** text eol=lf

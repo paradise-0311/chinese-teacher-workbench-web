@@ -137,5 +137,15 @@
     "target": "web-only",
     "effectiveDate": "2026-12-04",
     "offlineEditionUpdated": false
+  },
+  "functionWordsRelease": {
+    "dataVersion": "function-words-phase4-20261204",
+    "date": "2026-12-04",
+    "baselineMain": "a7e33324cffa918ddfef81fa50a8f62891279e41",
+    "scope": "web-only",
+    "words": 26,
+    "directExams": 150,
+    "papers": 71,
+    "sameUsageLinks": 929
   }
 }
