@@ -1,0 +1,606 @@
+{
+  "checks": [
+    "251 words / 305 standard senses / 511 records / 143 papers and all record identities preserved",
+    "All 251 detail views and every sense filter: 271 new same-meaning relations render as 270 additional example rows",
+    "7 new different-meaning relations remain excluded from same-meaning textbook migration",
+    "被 now 3; 具/书/了了/能/薄 restored; 衣/走 stay empty; prior 曾/毛/宴 fixes preserved",
+    "All 504 old/new data resources: hashes, byte lengths, versions and manifests verified",
+    "Exam shards, statistics, original downloads and curated question bank unchanged"
+  ],
+  "changedWords": [
+    {
+      "term": "与",
+      "wordId": "word_9810597591a88b140ad2bb54",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "term": "临",
+      "wordId": "word_96955da43e26fe0a12a43dd5",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "为",
+      "wordId": "word_f00e0395737cef59f0bd82fa",
+      "before": 15,
+      "after": 30
+    },
+    {
+      "term": "乃",
+      "wordId": "word_f4725ecad27fdd481b4d8fcb",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "term": "乐",
+      "wordId": "word_f4ed9809401bc4b309544453",
+      "before": 10,
+      "after": 14
+    },
+    {
+      "term": "书",
+      "wordId": "word_26c0f8bda18543e1eef78f47",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "了了",
+      "wordId": "word_eb3bae53ec7b8851f8b85283",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "亡",
+      "wordId": "word_c271122526a1470a275c205d",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "亦",
+      "wordId": "word_10f3e9cdce9223ebd44c205c",
+      "before": 11,
+      "after": 22
+    },
+    {
+      "term": "从",
+      "wordId": "word_21a8c62d9ceb6871b745baf2",
+      "before": 2,
+      "after": 9
+    },
+    {
+      "term": "以为",
+      "wordId": "word_3240fe7fe763887b469cd611",
+      "before": 1,
+      "after": 8
+    },
+    {
+      "term": "似",
+      "wordId": "word_7991df494fea71e54e379813",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "term": "余",
+      "wordId": "word_c107141c4286243468873dae",
+      "before": 8,
+      "after": 11
+    },
+    {
+      "term": "使",
+      "wordId": "word_ab5e061a7dbb0fc6bdef3879",
+      "before": 0,
+      "after": 3
+    },
+    {
+      "term": "修",
+      "wordId": "word_b0e5af947dd582d0b59ea58e",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "俱",
+      "wordId": "word_416868b4b775cc70af1879fa",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "term": "具",
+      "wordId": "word_5c8e9a005a255a6047201343",
+      "before": 0,
+      "after": 2
+    },
+    {
+      "term": "去",
+      "wordId": "word_20ac0245618b166b439d58cc",
+      "before": 6,
+      "after": 10
+    },
+    {
+      "term": "及",
+      "wordId": "word_36f1bfef294cea4dd655d073",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "term": "可",
+      "wordId": "word_f3a57bb6cd6d46e69b342e21",
+      "before": 22,
+      "after": 30
+    },
+    {
+      "term": "名",
+      "wordId": "word_f4caa0c694dac86cfdeb5c9a",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "吾",
+      "wordId": "word_5b3d327f712f7ffaf65562e9",
+      "before": 11,
+      "after": 15
+    },
+    {
+      "term": "善",
+      "wordId": "word_5d0cf801a6b885ac123151d4",
+      "before": 4,
+      "after": 8
+    },
+    {
+      "term": "复",
+      "wordId": "word_9feb902112dff5b17a037b0b",
+      "before": 5,
+      "after": 8
+    },
+    {
+      "term": "如",
+      "wordId": "word_e06f5c55f525285ad1812fac",
+      "before": 6,
+      "after": 10
+    },
+    {
+      "term": "子",
+      "wordId": "word_50835dc8b7bfb5b7c593b4fd",
+      "before": 2,
+      "after": 5
+    },
+    {
+      "term": "学",
+      "wordId": "word_47cc3c10fcadd0954ec15cb9",
+      "before": 7,
+      "after": 11
+    },
+    {
+      "term": "寝",
+      "wordId": "word_0894db9c4ea282ce3f7302d6",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "对",
+      "wordId": "word_6b264196560fe917dd2fcdb1",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "term": "寻",
+      "wordId": "word_e30ee686493d54f9202d4975",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "将",
+      "wordId": "word_684766893db952d24a05b599",
+      "before": 0,
+      "after": 2
+    },
+    {
+      "term": "尝",
+      "wordId": "word_141453a061b15f642af242f4",
+      "before": 2,
+      "after": 7
+    },
+    {
+      "term": "尤",
+      "wordId": "word_0244b0c4799e72520d900e93",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "居",
+      "wordId": "word_8f525da30c3a6e7a478b39f8",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "term": "岁",
+      "wordId": "word_9f52c545a2b56ef555825891",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "已",
+      "wordId": "word_3e44bd1c479f3227662f5ee4",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "已而",
+      "wordId": "word_2e8b8ea98d7ac0eaf96dbc1d",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "市",
+      "wordId": "word_46fa4d3ab85353c8d4946ffd",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "term": "并",
+      "wordId": "word_23e405cfed306d57ddb436be",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "term": "广",
+      "wordId": "word_59918c9ed7bff5cf4037eb0d",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "弗",
+      "wordId": "word_c30866ed93f9a5279d98d0dc",
+      "before": 4,
+      "after": 9
+    },
+    {
+      "term": "归",
+      "wordId": "word_1910413668a765393db19334",
+      "before": 0,
+      "after": 3
+    },
+    {
+      "term": "徐",
+      "wordId": "word_1163230a0f750a6bd668921c",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "徒",
+      "wordId": "word_45b78dbd074b69a4be0eae05",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "必",
+      "wordId": "word_961df684ac3d5411d7cc8928",
+      "before": 4,
+      "after": 9
+    },
+    {
+      "term": "志",
+      "wordId": "word_7d14b2318f780e6ba8b0ba72",
+      "before": 6,
+      "after": 8
+    },
+    {
+      "term": "念",
+      "wordId": "word_2d3da465cb98af8e75e91247",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "悉",
+      "wordId": "word_b9cfbf7a0c31d383a56ce103",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "慕",
+      "wordId": "word_bf71476426f8355927fe06db",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "或",
+      "wordId": "word_3e3c4722ac6f21888e1d3f7f",
+      "before": 1,
+      "after": 5
+    },
+    {
+      "term": "故",
+      "wordId": "word_5704bb103a66a4727a2a2946",
+      "before": 0,
+      "after": 2
+    },
+    {
+      "term": "数",
+      "wordId": "word_c899458e9e51354bedc54fd4",
+      "before": 0,
+      "after": 3
+    },
+    {
+      "term": "斯",
+      "wordId": "word_a44d7ec1cce2bea60d575cd9",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "term": "既",
+      "wordId": "word_1a1fb2cf5a8523895284ee82",
+      "before": 1,
+      "after": 5
+    },
+    {
+      "term": "日",
+      "wordId": "word_5aee980a2795d715466cd09c",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "term": "明日",
+      "wordId": "word_0c6bfdc97af1c508f697ecc7",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "是",
+      "wordId": "word_e696eccf0cac2fbb0617a789",
+      "before": 12,
+      "after": 23
+    },
+    {
+      "term": "欣然",
+      "wordId": "word_a986c1be55a945b27d1fdd4a",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "欲",
+      "wordId": "word_58af7b6cbbf66a226c5ea982",
+      "before": 9,
+      "after": 15
+    },
+    {
+      "term": "法",
+      "wordId": "word_117d13fd50824a2e131084d9",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "然",
+      "wordId": "word_55ae54949fb5bf8d06b75429",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "犹",
+      "wordId": "word_578c74fb318b62abe55efdf2",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "独",
+      "wordId": "word_aaf7884d1f1af1ed7a8597a7",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "term": "甚",
+      "wordId": "word_4976df227a6348941b5a58c5",
+      "before": 4,
+      "after": 9
+    },
+    {
+      "term": "白",
+      "wordId": "word_364625de11a8858b7327941c",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "term": "皆",
+      "wordId": "word_55d909edde67128e57c30d18",
+      "before": 3,
+      "after": 14
+    },
+    {
+      "term": "盈",
+      "wordId": "word_10e41e1868691431c82f9ab0",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "盖",
+      "wordId": "word_9c46868154d129e38a72a548",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "穷",
+      "wordId": "word_67822e56bde17d1f6a82ad4d",
+      "before": 3,
+      "after": 5
+    },
+    {
+      "term": "竭",
+      "wordId": "word_d13da6f6e50629dd5f1c839d",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "素",
+      "wordId": "word_57e0c9ec55d06cdb094cb998",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "绝",
+      "wordId": "word_ce47a410e4444e5af3607480",
+      "before": 6,
+      "after": 8
+    },
+    {
+      "term": "胜",
+      "wordId": "word_7e63fbc16daf82efdeb4bf8c",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "能",
+      "wordId": "word_8a9dd41153ce26460e5db6f9",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "自",
+      "wordId": "word_081712caf7b78e8a16d23751",
+      "before": 4,
+      "after": 10
+    },
+    {
+      "term": "至",
+      "wordId": "word_d2287fcb26153892cd4f28bd",
+      "before": 3,
+      "after": 11
+    },
+    {
+      "term": "舍",
+      "wordId": "word_96a5f4453ccbccf83b3eac21",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "term": "若",
+      "wordId": "word_5398f3742f3305323c4b3a5c",
+      "before": 8,
+      "after": 16
+    },
+    {
+      "term": "薄",
+      "wordId": "word_9847a7ad5257faadebba9340",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "薪",
+      "wordId": "word_ac007913ee13c938f283e93b",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "行",
+      "wordId": "word_422d8f9b8559369f6c62936c",
+      "before": 8,
+      "after": 12
+    },
+    {
+      "term": "被",
+      "wordId": "word_1f25d4ab0081b9820b76c52f",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "许",
+      "wordId": "word_9b3b018dd0a3a0777eca61e9",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "term": "诚",
+      "wordId": "word_7d7abe1f87924eb8d6d71f9a",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "term": "说",
+      "wordId": "word_f29f2ec3fb353088080db624",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "谓",
+      "wordId": "word_2e3dc1467f117c17f2074c0c",
+      "before": 5,
+      "after": 12
+    },
+    {
+      "term": "身",
+      "wordId": "word_8ccac27a3d37aee572fe7d1b",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "辟",
+      "wordId": "word_95bed34cafef6c440a7e679d",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "逾",
+      "wordId": "word_e6f025eea57ce3703b53b808",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "道",
+      "wordId": "word_a19c9c1fac51df2dc8a7e3b6",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "term": "遣",
+      "wordId": "word_7e919991bb764519b58a64a1",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "闻",
+      "wordId": "word_32287b8e65e7b39106f15f26",
+      "before": 7,
+      "after": 13
+    },
+    {
+      "term": "际",
+      "wordId": "word_e5f2d254bbdc9b6978bb10e0",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "term": "非",
+      "wordId": "word_9b2229fa5c3cb85a126fd888",
+      "before": 6,
+      "after": 10
+    },
+    {
+      "term": "顾",
+      "wordId": "word_40a04e5bae1c17fde5002854",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "驰",
+      "wordId": "word_6efabb7d406e85898aa26e8a",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "term": "食",
+      "wordId": "word_0fbe868d1df356ca9df7ebff",
+      "before": 1,
+      "after": 3
+    }
+  ],
+  "oldDisplayedExamples": 450,
+  "newDisplayedExamples": 720,
+  "gainedExamples": 270,
+  "oldRelations": 1123,
+  "newRelations": 1401,
+  "examTotals": {
+    "words": 251,
+    "senses": 305,
+    "records": 511,
+    "papers": 143
+  },
+  "errors": []
+}

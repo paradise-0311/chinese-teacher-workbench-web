@@ -6618,10 +6618,10 @@
     "stage": "期中"
   },
   "runtime": {
-    "url": "app/phase-3c-assets/runtime-49dd067120ade7c708f3.js",
-    "sha256": "49dd067120ade7c708f302e4bcb5302f9d900c441b62beba41d1e9fe0edf33ad",
-    "bytes": 284495,
-    "gzipBytes": 56577
+    "url": "app/phase-3c-assets/runtime-a4e448bf370c7ca527a3.js",
+    "sha256": "a4e448bf370c7ca527a31a08626262b67336be91500ccab0048bf42223e45691",
+    "bytes": 284501,
+    "gzipBytes": 56338
   },
   "reviewedThemeUpdate": {
     "date": "2026-11-25",
