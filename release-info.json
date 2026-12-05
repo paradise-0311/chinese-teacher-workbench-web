@@ -6,7 +6,7 @@
   "previousMain": "f81ed8a999a0f48998b97bc6815215333dd12d4c",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
-  "bankVersion": "04baccaa7f589312e180",
+  "bankVersion": "bank-dedup-shijiang-20261205",
   "confirmedReadingGroup": {
     "date": "2026-11-25",
     "paperId": "七上|25-23-SEP",
@@ -158,5 +158,21 @@
     ],
     "textbookCount": 39,
     "reviewedDataUnchanged": true
+  },
+  "bankDeduplicationRelease": {
+    "date": "2026-12-05",
+    "instruction": "重复收录留一篇就行吧",
+    "retainedGroup": "J9S-SUP-20261029-006",
+    "aliasGroup": "B8D-N01",
+    "questionMapping": {
+      "B8D-N01#01": "J9S-SUP-20261029-006#01",
+      "B8D-N01#02": "J9S-SUP-20261029-006#02",
+      "B8D-N01#03": "J9S-SUP-20261029-006#03",
+      "B8D-N01#04": "J9S-SUP-20261029-006#04"
+    },
+    "basis": "同篇同一组四项作答任务；保留含完整流程图的九上版本，八下原题措辞、提示和来源保留在别名原件中。",
+    "reviewedContentChanged": false,
+    "scope": "web-only",
+    "baselineCommit": "d6dd10fc18d23c77f8588a069c494b4b51a3c4c0"
   }
 }

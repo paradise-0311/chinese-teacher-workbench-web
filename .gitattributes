@@ -20,3 +20,7 @@
 考情查询/app/classical-lexicon-*.js text eol=lf
 考情查询/app/lexicon-textbook-scope.js text eol=lf
 考情查询/data/textbook-scope/** text eol=lf
+
+# Keep immutable bank release bytes identical to integrity metadata.
+精品题库/运行资源/分层数据/bank-dedup-shijiang-20261205/** -text
+精品题库/打开题库.html -text

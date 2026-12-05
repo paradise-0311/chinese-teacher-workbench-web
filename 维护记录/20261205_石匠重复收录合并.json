@@ -1,0 +1,238 @@
+{
+  "version": "bank-dedup-shijiang-20261205",
+  "baselineCommit": "d6dd10fc18d23c77f8588a069c494b4b51a3c4c0",
+  "decision": {
+    "date": "2026-12-05",
+    "instruction": "重复收录留一篇就行吧",
+    "retainedGroup": "J9S-SUP-20261029-006",
+    "aliasGroup": "B8D-N01",
+    "questionMapping": {
+      "B8D-N01#01": "J9S-SUP-20261029-006#01",
+      "B8D-N01#02": "J9S-SUP-20261029-006#02",
+      "B8D-N01#03": "J9S-SUP-20261029-006#03",
+      "B8D-N01#04": "J9S-SUP-20261029-006#04"
+    },
+    "basis": "同篇同一组四项作答任务；保留含完整流程图的九上版本，八下原题措辞、提示和来源保留在别名原件中。",
+    "reviewedContentChanged": false,
+    "scope": "web-only",
+    "baselineCommit": "d6dd10fc18d23c77f8588a069c494b4b51a3c4c0"
+  },
+  "before": {
+    "groups": 694,
+    "questions": 3086,
+    "masterGroups": 690,
+    "masterQuestions": 3047,
+    "duplicateGroups": 4,
+    "duplicateQuestions": 39,
+    "reviewRequired": 170,
+    "missingAnswers": 4,
+    "sourceDocuments": 194,
+    "mediaFiles": 134,
+    "textAnchorMatches": 2786,
+    "numberAnchorMatches": 2,
+    "groupAndNumberLocators": 0,
+    "answerGroups": 690,
+    "newLinkedAnswerGroups": 322,
+    "curatedAnswerGroups": 322,
+    "downloadedAnswerGroups": 0,
+    "answerCandidateGroups": 0,
+    "additionalAnswerGroups": 84,
+    "completedPreviouslyLinkedGroups": 3,
+    "originalRegisteredQuestions": 2788,
+    "addedQuestions": 7,
+    "originalReviewFlags": 417,
+    "newQuestionBatchGroups": 32,
+    "newQuestionBatchQuestions": 123,
+    "newQuestionBatchReviewFlags": 123,
+    "missingAnswerQuestions": 16,
+    "answerQualityCounts": {
+      "教研校订答案已核对": 1485,
+      "答案待补": 16,
+      "答案有争议": 2,
+      "来源答案挂接已核（内容待人工）": 1450,
+      "混合来源答案待人工复核": 10,
+      "来源解析已核对": 123
+    },
+    "reviewRequiredMaster": 169
+  },
+  "after": {
+    "groups": 694,
+    "questions": 3086,
+    "masterGroups": 689,
+    "masterQuestions": 3043,
+    "duplicateGroups": 5,
+    "duplicateQuestions": 43,
+    "reviewRequired": 170,
+    "missingAnswers": 4,
+    "sourceDocuments": 194,
+    "mediaFiles": 134,
+    "textAnchorMatches": 2786,
+    "numberAnchorMatches": 2,
+    "groupAndNumberLocators": 0,
+    "answerGroups": 690,
+    "newLinkedAnswerGroups": 322,
+    "curatedAnswerGroups": 322,
+    "downloadedAnswerGroups": 0,
+    "answerCandidateGroups": 0,
+    "additionalAnswerGroups": 84,
+    "completedPreviouslyLinkedGroups": 3,
+    "originalRegisteredQuestions": 2788,
+    "addedQuestions": 7,
+    "originalReviewFlags": 417,
+    "newQuestionBatchGroups": 32,
+    "newQuestionBatchQuestions": 123,
+    "newQuestionBatchReviewFlags": 123,
+    "missingAnswerQuestions": 16,
+    "answerQualityCounts": {
+      "教研校订答案已核对": 1485,
+      "答案待补": 16,
+      "答案有争议": 2,
+      "来源答案挂接已核（内容待人工）": 1450,
+      "混合来源答案待人工复核": 10,
+      "来源解析已核对": 123
+    },
+    "reviewRequiredMaster": 169
+  },
+  "boot": "精品题库/运行资源/分层数据/bank-dedup-shijiang-20261205/启动.0cdbef2fd613ff56.js",
+  "app": "精品题库/运行资源/分层数据/bank-dedup-shijiang-20261205/题库应用.2f1feb4d681fb617.js",
+  "controller": "精品题库/运行资源/分层数据/bank-dedup-shijiang-20261205/数据层.56b248d82dae9489.js",
+  "validation": {
+    "passed": true,
+    "version": "bank-dedup-shijiang-20261205",
+    "baselineCommit": "d6dd10fc18d23c77f8588a069c494b4b51a3c4c0",
+    "checks": {
+      "allHistoricalIdsPreserved": [
+        694,
+        3086
+      ],
+      "otherGroupsAndQuestionsUnchanged": true,
+      "activeCounts": {
+        "masterGroups": 689,
+        "masterQuestions": 3043,
+        "duplicateGroups": 5,
+        "duplicateQuestions": 43
+      },
+      "allQuestionAnswerHtmlImagesAndPromptsUnchanged": true,
+      "aliasMappingAndRestrictionRemoval": true,
+      "manifestFilesVerified": 722,
+      "bootAndSRI": true,
+      "examAndOtherTrackedFilesUnchanged": true,
+      "scope": "本次仅维护精品题库去重；sync-plan/sync-check面向试卷录入且禁止改题库，本次无新增或修订试卷，不伪填paper_id。"
+    }
+  },
+  "browser": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "默认仅一个题组，四问可选，旧编号可检索",
+        "passed": true,
+        "value": {
+          "version": "bank-dedup-shijiang-20261205",
+          "groups": [
+            "J9S-SUP-20261029-006"
+          ],
+          "questions": 4,
+          "states": [
+            "ready",
+            "ready",
+            "ready",
+            "ready"
+          ],
+          "oldId": [
+            "J9S-SUP-20261029-006"
+          ],
+          "stats": {
+            "groups": 694,
+            "questions": 3086,
+            "masterGroups": 689,
+            "masterQuestions": 3043,
+            "duplicateGroups": 5,
+            "duplicateQuestions": 43,
+            "reviewRequired": 170,
+            "missingAnswers": 4,
+            "sourceDocuments": 194,
+            "mediaFiles": 134,
+            "textAnchorMatches": 2786,
+            "numberAnchorMatches": 2,
+            "groupAndNumberLocators": 0,
+            "answerGroups": 690,
+            "newLinkedAnswerGroups": 322,
+            "curatedAnswerGroups": 322,
+            "downloadedAnswerGroups": 0,
+            "answerCandidateGroups": 0,
+            "additionalAnswerGroups": 84,
+            "completedPreviouslyLinkedGroups": 3,
+            "originalRegisteredQuestions": 2788,
+            "addedQuestions": 7,
+            "originalReviewFlags": 417,
+            "newQuestionBatchGroups": 32,
+            "newQuestionBatchQuestions": 123,
+            "newQuestionBatchReviewFlags": 123,
+            "missingAnswerQuestions": 16,
+            "answerQualityCounts": {
+              "教研校订答案已核对": 1485,
+              "答案待补": 16,
+              "答案有争议": 2,
+              "来源答案挂接已核（内容待人工）": 1450,
+              "混合来源答案待人工复核": 10,
+              "来源解析已核对": 123
+            },
+            "reviewRequiredMaster": 169
+          }
+        }
+      },
+      {
+        "name": "流程图及四问参考答案完整",
+        "passed": true,
+        "value": {
+          "answers": 4,
+          "imageLoaded": true
+        }
+      },
+      {
+        "name": "四问及对应答案实际导出Word",
+        "passed": true,
+        "value": {
+          "filename": "初中语文_所选小问_含答案_2026-12-05.docx",
+          "bytes": 145885
+        }
+      },
+      {
+        "name": "旧选题篮去重、使用记录、个人标签和复核限制延续",
+        "passed": true,
+        "value": {
+          "basket": [
+            "J9S-SUP-20261029-006#01",
+            "J9S-SUP-20261029-006#02"
+          ],
+          "used": 4,
+          "tagged": 1,
+          "postReview": "paused",
+          "loaded": [
+            "J9S-SUP-20261029-006",
+            "B8D-N01"
+          ]
+        }
+      },
+      {
+        "name": "手机题图、选题及页面宽度",
+        "passed": true,
+        "value": {
+          "width": 390,
+          "selectable": true
+        }
+      }
+    ],
+    "errors": []
+  },
+  "wordExport": {
+    "passed": true,
+    "images": [
+      "sources/s62/word/imported/part_5.png"
+    ],
+    "characters": 4141,
+    "source": "九上原题四问及对应答案"
+  },
+  "activeManifest": "精品题库/运行资源/分层数据/bank-dedup-shijiang-20261205/manifest.json",
+  "legacyPolicy": "旧分层目录及未启用的检索数据.js保留历史字节。今后维护以打开题库.html指向的manifest/core为基线；保留694组3086问历史ID，默认展示689个主存题组3043个主存小问。"
+}
