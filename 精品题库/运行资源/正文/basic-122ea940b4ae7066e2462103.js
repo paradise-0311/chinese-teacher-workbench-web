@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-122ea940b4ae7066e2462103"]={"question": "<p data-source-paragraph=\"11\">4.初一某班同学们，正在开展“有朋自远方来”的专题活动，请你一起来加入。（7 分）</p><p data-source-paragraph=\"12\">（1）【明交友礼仪】朋友相交，古人特别注重礼貌用语，请对下面的谦称和敬称进行分类。（只填序号）（2 分）①令尊 ②久仰 ③家君 ④高见 ⑤愚兄 ⑥拙作</p><p data-source-paragraph=\"13\">敬辞类：＿＿＿＿＿＿＿＿ 谦辞类：＿＿＿＿＿＿＿＿</p>", "answer": "<p>（1）敬辞类 ①②④　谦辞类 ③⑤⑥</p>"};

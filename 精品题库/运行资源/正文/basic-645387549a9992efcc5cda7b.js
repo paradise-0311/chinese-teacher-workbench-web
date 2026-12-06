@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-645387549a9992efcc5cda7b"]={"question": "<p data-source-paragraph=\"26\"><strong>6．</strong>曹操登临沧海，写下“<span style=\"text-decoration:underline;text-decoration-style:solid\">　　　</span>，山岛竦峙”；</p>", "answer": "<p>水何澹澹</p>"};

@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-aada9a49428d8eaa56299f72"]={"question": "<p data-source-paragraph=\"8\"><strong>2．</strong>下列词语书写全都正确的一项是（　　）（2分）</p><p data-source-paragraph=\"9\">A．郎润　喉咙　健壮　鸦雀无声　　　B．安适　稀蔬　慈善　花团锦簇</p><p data-source-paragraph=\"10\">C．决别　待弄　憔悴　喜出忘外　　　D．祷告　姊妹　徘徊　搜索枯肠</p>", "answer": "<p>D。A项“郎润”应为“朗润”，B项“稀蔬”应为“稀疏”，C项“决别”“待弄”“喜出忘外”应为“诀别”“侍弄”“喜出望外”。</p>"};

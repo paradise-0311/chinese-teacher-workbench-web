@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-c6e830de32582d6638ba0822"]={"question": "<p data-source-paragraph=\"28\"><strong>8．</strong>马致远秋日羁旅，目睹“<span style=\"text-decoration:underline;text-decoration-style:solid\">　　　　</span>，小桥流水人家，古道西风瘦马”；</p>", "answer": "<p>枯藤老树昏鸦</p>"};

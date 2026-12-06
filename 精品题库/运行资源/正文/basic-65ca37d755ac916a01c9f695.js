@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-65ca37d755ac916a01c9f695"]={"question": "<p data-source-paragraph=\"27\"><strong>7．</strong>李白闻友人遭贬，吟出“杨花落尽子规啼，<span style=\"text-decoration:underline;text-decoration-style:solid\">　　　　</span>”；</p>", "answer": "<p>闻道龙标过五溪</p>"};

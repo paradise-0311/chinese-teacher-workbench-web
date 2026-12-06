@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-c80c4567ec9d18340a27b3bd"]={"question": "<p data-source-paragraph=\"29\"><strong>9．</strong>李白舟行蜀地，一路月影相随：“峨眉山月半轮秋，<span style=\"text-decoration:underline;text-decoration-style:solid\">　　　　</span>。夜发清溪向三峡，<span style=\"text-decoration:underline;text-decoration-style:solid\">　　　　</span>”。</p>", "answer": "<p>影入平羌江水流　思君不见下渝州</p>"};

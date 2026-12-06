@@ -1,0 +1,1 @@
+window.RC4_BANK.content["basic-7d60a55f8337257a1554781d"]={"question": "<p data-source-paragraph=\"32\">7. 班级开展“以和为贵”专题学习活动，请你完成下列任务。</p><p data-source-paragraph=\"40\">（3）为营造活动气氛，请你创作一条宣传标语，体现“以和为贵”理念。</p>", "answer": "<p>（3）示例：崇尚以和为贵，共建和睦校园</p>"};
