@@ -59,3 +59,36 @@
 .query-more-menu button{width:100%;min-height:44px;padding:9px 12px;text-align:left;font-size:14px;font-weight:500;border:0;border-radius:6px}
 .query-more-menu button:hover{background:var(--mist)}
 @media(max-width:760px){.query-more{font-size:13px}.query-more-menu{min-width:210px;max-width:calc(100vw - 34px)}}
+
+/* Keep the shared query heading aligned with the filters below it. */
+.heading{justify-content:flex-start;align-items:center;gap:12px}
+.heading>div{min-width:0}
+.heading #pageTitle{font-size:26px;color:var(--ink);overflow-wrap:anywhere}
+.heading>#queryBack{
+  display:inline-flex;
+  align-items:center;
+  flex:none;
+  gap:6px;
+  min-height:44px;
+  padding:8px 0;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+  color:var(--muted);
+  font-size:14px;
+  font-weight:500;
+}
+.heading>#queryBack svg{flex:none;width:16px;height:16px}
+.heading>#queryBack:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.heading>.heading-separator{display:none;flex:none;color:#aab8c3;font-size:20px;line-height:1}
+.heading>#queryBack:not([hidden])+.heading-separator{display:block}
+@media(max-width:899px){
+  .heading{gap:9px}
+  .heading>#queryBack{font-size:13px}
+  .heading #pageTitle{font-size:22px}
+  .heading>.heading-separator{font-size:18px}
+  /* 手机阶段考情：只有存在返回历史时才显示标题栏 */
+  body[data-mobile-ui][data-m-exam-page="stages"] #main>.heading:has(> #queryBack:not([hidden])) {
+    display:flex!important;
+  }
+}
