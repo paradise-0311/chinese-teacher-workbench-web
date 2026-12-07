@@ -85,7 +85,7 @@ function create({engine,view,stageEngine,h,show,meta,originalLinks,versionNote})
   notes.push(...parts.flatMap(p=>p.answers.map(a=>a.kind)).filter(x=>x&&x!=='confirmed'));
   html+=(notes.length?'<details class="reading-provenance"><summary>来源与核验信息</summary>'+uniq(notes).map(n=>'<p>'+h(n)+'</p>').join('')+'</details>':'')+origin(p)+'</div>';return html;
  }
- function origin(p){return '<footer class="reading-origin"><h3>原卷出处</h3><p>'+h(p?.title||'原卷出处尚未登记')+'</p>'+(p?.source_files?.length?originalLinks(p):'<p class="reading-missing">原卷文件尚未挂接。</p>')+'</footer>';}
+ function origin(p){return '<footer class="reading-origin"><h3>原卷出处</h3><p>'+h(p?.title||'原卷出处尚未登记')+'</p>'+((p?.source_files?.length||window.KQ_A4_DOWNLOADS?.papers?.[p?.id])?originalLinks(p):'<p class="reading-missing">原卷文件尚未挂接。</p>')+'</footer>';}
  function open(record){if(!record)return false;show(render(record),record.kind==='essay'?'作文原题与写作要求':'原文、题目与答案');return true;}
  return {model,list,render,open,source};
 }
