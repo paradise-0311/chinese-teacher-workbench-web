@@ -92,3 +92,6 @@
     display:flex!important;
   }
 }
+
+/* Show one loading message while the shared status is active. */
+#phase3cLoadState:not([hidden]) + #summary{display:none}
