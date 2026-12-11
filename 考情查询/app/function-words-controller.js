@@ -1,9 +1,9 @@
 (function (root) {
   'use strict';
-  const version = 'function-words-six-finals-20261211';
+  const version = 'priority-nine-20261211';
   const uiVersion = 'textbook-scope-ui-20261204';
   const base = 'data/function-words/' + version + '/';
-  const textbookScopeSpec={"path":"data/textbook-scope/scope-c35935195752a296.json","bytes":64103,"sha256":"c35935195752a2968636dd7c74c57630f3e6463384336824b914be3f5dda9467"};
+  const textbookScopeSpec={"path":"data/textbook-scope/scope-437e0187d6439cf9.json","bytes":90684,"sha256":"437e0187d6439cf9569c7ec4e2f880cfbeb85f8aef660837e4085ef764b51ac6"};
   const jobs = new Map(), cache = new Map();
   let manifest, index, ready, sharedReady;
   const anchorBindings = new WeakMap();

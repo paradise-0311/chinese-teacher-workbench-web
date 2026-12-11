@@ -1,8 +1,8 @@
 {
   "release": "v1.4.0-classical-lexicon",
   "sourceCommit": "7f5612a7caff9a557e4c199a6493d598434854c7",
-  "dataVersion": "2ffbaeb7582faf33221d",
-  "manifest": "考情查询/data/phase-3c/2ffbaeb7582faf33221d/manifest.json",
+  "dataVersion": "4b5264037d804b9122be",
+  "manifest": "考情查询/data/phase-3c/4b5264037d804b9122be/manifest.json",
   "previousMain": "7f5612a7caff9a557e4c199a6493d598434854c7",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
@@ -28,15 +28,15 @@
   },
   "classicalLexicon": {
     "uiVersion": "lexicon-ui-4-20261202",
-    "dataVersion": "six-finals-20261211",
+    "dataVersion": "priority-nine-20261211",
     "sourceDatabaseSha256": "2531c94e41eb2654e812d04e2e7e8b7db02ba5be178ea0a86b813f1c0ae43a66",
-    "effectiveWords": 258,
-    "directExams": 529,
-    "standardSenses": 316,
-    "formalExamPapers": 149,
+    "effectiveWords": 265,
+    "directExams": 562,
+    "standardSenses": 328,
+    "formalExamPapers": 158,
     "route": "topics/textbook",
     "reviewedDataUnchanged": false,
-    "controllerRevision": "six-finals-20261211",
+    "controllerRevision": "priority-nine-20261211",
     "examDataUnchanged": false,
     "textbookRelationReview": {
       "batch": "textbook-relations-20261203",
@@ -75,23 +75,14 @@
     "sourceFactsSha256": "88c1ea19b5b61254123a28ce7ac717450cc571c53f5c1c76f46794c55c4e509f"
   },
   "examIncrementalIntake": {
-    "batch": "20261211_七上期末六卷",
-    "baselineCommit": "7f5612a7caff9a557e4c199a6493d598434854c7",
-    "previousDataVersion": "ea478aa0c09db46c2aae",
-    "date": "2026-12-11",
-    "papers": 155,
-    "independentPapers": 154,
-    "mainPapers": 153,
-    "paperIds": [
-      "七上|24-17-F",
-      "七上|24-40-F",
-      "七上|24-48-F",
-      "七上|24-44-F",
-      "七上|25-27-F",
-      "七上|25-44-F"
-    ],
-    "lexiconDataVersion": "six-finals-20261211",
-    "lexiconCorpusExpanded": true
+    "batch": "priority-nine-20261211",
+    "baselineCommit": "0cd16f133b2a7f62aef3da4b6152e09f477ad4a3",
+    "previousDataVersion": "2ffbaeb7582faf33221d",
+    "papers": 164,
+    "independentPapers": 163,
+    "mainPapers": 162,
+    "addedPapers": 9,
+    "date": "2026-12-11"
   },
   "samePaperRevision": {
     "parentCommit": "a6aa82230dfe002ff6de2ab22e5e8608e1fadcb5",
@@ -109,39 +100,37 @@
     "questionBankAndLexiconUnchanged": true
   },
   "fullModuleSync": {
-    "batch": "20261211_七上期末六卷",
+    "batch": "priority-nine-20261211",
     "paperIds": [
-      "七上|24-17-F",
-      "七上|24-40-F",
-      "七上|24-48-F",
-      "七上|24-44-F",
-      "七上|25-27-F",
-      "七上|25-44-F"
+      "七上|25-27-M",
+      "七下|25-48-M",
+      "九上|24-09-M",
+      "八上|24-17-M",
+      "八上|25-40-F",
+      "九上|25-28-F",
+      "八上|25-44-M",
+      "八上|26-41-M",
+      "九上|26-40-M"
     ],
     "date": "2026-12-11",
-    "baselineCommit": "7f5612a7caff9a557e4c199a6493d598434854c7",
     "maintenanceTarget": "web-only",
-    "status": "validated_for_publication",
-    "registeredPapers": 155,
-    "independentPapers": 154,
-    "mainPapers": 153,
-    "addedPapers": 6,
-    "addedQuestionPositions": 160,
+    "status": "validated",
     "questionBankUnchanged": true
   },
   "maintenancePolicy": {
     "target": "web-only",
     "effectiveDate": "2026-12-04",
-    "offlineEditionUpdated": false
+    "offlineEditionUpdated": false,
+    "monthlyAdmission": "七上月考以外不再新增月考卷"
   },
   "functionWordsRelease": {
-    "dataVersion": "function-words-six-finals-20261211",
+    "dataVersion": "priority-nine-20261211",
     "date": "2026-12-11",
     "baselineMain": "7f5612a7caff9a557e4c199a6493d598434854c7",
     "scope": "web-only",
-    "words": 29,
-    "directExams": 165,
-    "papers": 76,
+    "words": 38,
+    "directExams": 182,
+    "papers": 83,
     "sameUsageLinks": 945,
     "version": "function-words-six-finals-20261211",
     "testedUsages": 66,
@@ -211,12 +200,12 @@
     "cosChanged": false
   },
   "a4Downloads": {
-    "version": "a4-six-finals-20261211",
-    "revision": "A4-3",
-    "paperCount": 154,
-    "recordCount": 155,
+    "version": "priority-nine-20261211",
+    "revision": "A4-nine-20261211",
+    "paperCount": 163,
+    "recordCount": 164,
     "newOrCompletedAnswers": 25,
-    "wordFiles": 308,
+    "wordFiles": 326,
     "pdfFiles": 0,
     "duplicateAliases": {
       "九上|D01": "九上|F05"
@@ -224,7 +213,7 @@
     "directory": "考情查询/A4试卷下载.html",
     "baselineCommit": "7f5612a7caff9a557e4c199a6493d598434854c7",
     "sourceFactsPreserved": true,
-    "mainPaperCount": 153
+    "mainPaperCount": 162
   },
   "a4Replacement": {
     "status": "VALIDATED",
