@@ -1,9 +1,9 @@
 {
   "release": "v1.4.0-classical-lexicon",
-  "sourceCommit": "7f5612a7caff9a557e4c199a6493d598434854c7",
-  "dataVersion": "4b5264037d804b9122be",
-  "manifest": "考情查询/data/phase-3c/4b5264037d804b9122be/manifest.json",
-  "previousMain": "7f5612a7caff9a557e4c199a6493d598434854c7",
+  "sourceCommit": "00d16367534b811a52a6ef9abe798eae5cb50de1",
+  "dataVersion": "c404adb4e2a83c367d4e",
+  "manifest": "考情查询/data/phase-3c/c404adb4e2a83c367d4e/manifest.json",
+  "previousMain": "00d16367534b811a52a6ef9abe798eae5cb50de1",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
   "bankVersion": "bank-basic-phase31-20261205",
@@ -17,26 +17,25 @@
     "sourceSha256": "0b36934fbc62de411f173de9a76afc6aca3e11eea43a8180b2466adb31703cd1"
   },
   "originalDownloads": {
-    "version": "a4-six-finals-20261211",
+    "version": "jyeoo-intake-20261211",
     "date": "2026-12-11",
-    "files": 494,
-    "bytes": 139525691,
-    "deferred": [
-      "R_原始Word与PDF_增量资源包_20261124_十七中.zip"
-    ],
-    "description": "154套标准A4试卷及参考答案Word；原始来源本地归档；独立教研资料保留"
+    "files": 334,
+    "bytes": 85186509,
+    "deferred": [],
+    "description": "167套独立试卷的A4纵向单栏试卷及参考答案Word；原始题源在本地归档",
+    "a4WordFiles": 334
   },
   "classicalLexicon": {
     "uiVersion": "lexicon-ui-4-20261202",
-    "dataVersion": "priority-nine-20261211",
+    "dataVersion": "jyeoo-intake-20261211",
     "sourceDatabaseSha256": "2531c94e41eb2654e812d04e2e7e8b7db02ba5be178ea0a86b813f1c0ae43a66",
-    "effectiveWords": 265,
-    "directExams": 562,
-    "standardSenses": 328,
-    "formalExamPapers": 158,
+    "effectiveWords": 267,
+    "directExams": 582,
+    "standardSenses": 332,
+    "formalExamPapers": 162,
     "route": "topics/textbook",
     "reviewedDataUnchanged": false,
-    "controllerRevision": "priority-nine-20261211",
+    "controllerRevision": "jyeoo-intake-20261211",
     "examDataUnchanged": false,
     "textbookRelationReview": {
       "batch": "textbook-relations-20261203",
@@ -72,16 +71,16 @@
         "特殊用法关联": 1
       }
     },
-    "sourceFactsSha256": "88c1ea19b5b61254123a28ce7ac717450cc571c53f5c1c76f46794c55c4e509f"
+    "sourceFactsSha256": "02e5247a41075ac1ad042d69b4332777cd134ef428bcdd2de906266045d57c34"
   },
   "examIncrementalIntake": {
-    "batch": "priority-nine-20261211",
-    "baselineCommit": "0cd16f133b2a7f62aef3da4b6152e09f477ad4a3",
-    "previousDataVersion": "2ffbaeb7582faf33221d",
-    "papers": 164,
-    "independentPapers": 163,
-    "mainPapers": 162,
-    "addedPapers": 9,
+    "batch": "jyeoo-intake-20261211",
+    "baselineCommit": "00d16367534b811a52a6ef9abe798eae5cb50de1",
+    "previousDataVersion": "4b5264037d804b9122be",
+    "papers": 168,
+    "independentPapers": 167,
+    "mainPapers": 166,
+    "addedPapers": 4,
     "date": "2026-12-11"
   },
   "samePaperRevision": {
@@ -100,17 +99,12 @@
     "questionBankAndLexiconUnchanged": true
   },
   "fullModuleSync": {
-    "batch": "priority-nine-20261211",
+    "batch": "jyeoo-intake-20261211",
     "paperIds": [
-      "七上|25-27-M",
-      "七下|25-48-M",
-      "九上|24-09-M",
-      "八上|24-17-M",
-      "八上|25-40-F",
-      "九上|25-28-F",
-      "八上|25-44-M",
-      "八上|26-41-M",
-      "九上|26-40-M"
+      "七上|24-27-SEP",
+      "七上|24-27-M",
+      "七上|24-17-M",
+      "七上|25-44-M"
     ],
     "date": "2026-12-11",
     "maintenanceTarget": "web-only",
@@ -124,17 +118,17 @@
     "monthlyAdmission": "七上月考以外不再新增月考卷"
   },
   "functionWordsRelease": {
-    "dataVersion": "priority-nine-20261211",
+    "dataVersion": "jyeoo-intake-20261211",
     "date": "2026-12-11",
-    "baselineMain": "7f5612a7caff9a557e4c199a6493d598434854c7",
+    "baselineMain": "00d16367534b811a52a6ef9abe798eae5cb50de1",
     "scope": "web-only",
     "words": 38,
-    "directExams": 182,
-    "papers": 83,
+    "directExams": 185,
+    "papers": 84,
     "sameUsageLinks": 945,
-    "version": "function-words-six-finals-20261211",
+    "version": "function-words-jyeoo-20261211",
     "testedUsages": 66,
-    "effectiveSides": 246
+    "effectiveSides": 272
   },
   "lexiconTextbookScope": {
     "uiVersion": "textbook-scope-ui-20261204",
@@ -200,20 +194,20 @@
     "cosChanged": false
   },
   "a4Downloads": {
-    "version": "priority-nine-20261211",
-    "revision": "A4-nine-20261211",
-    "paperCount": 163,
-    "recordCount": 164,
+    "version": "jyeoo-intake-20261211",
+    "revision": "A4-jyeoo-20261211",
+    "paperCount": 167,
+    "recordCount": 168,
     "newOrCompletedAnswers": 25,
-    "wordFiles": 326,
+    "wordFiles": 334,
     "pdfFiles": 0,
     "duplicateAliases": {
       "九上|D01": "九上|F05"
     },
     "directory": "考情查询/A4试卷下载.html",
-    "baselineCommit": "7f5612a7caff9a557e4c199a6493d598434854c7",
+    "baselineCommit": "00d16367534b811a52a6ef9abe798eae5cb50de1",
     "sourceFactsPreserved": true,
-    "mainPaperCount": 162
+    "mainPaperCount": 166
   },
   "a4Replacement": {
     "status": "VALIDATED",
@@ -231,14 +225,13 @@
     "wordShaRegistryUpdated": true
   },
   "previousExamIncrementalIntake": {
-    "batch": "20261203_43中九上二阶",
-    "baselineCommit": "7439601a969c15ddbfae546577ab5c5a0cc91e91",
-    "previousDataVersion": "bfbf4d0ef9376b4a5a59",
-    "papers": 149,
-    "mainPapers": 147,
-    "paperId": "九上|26-43-S2",
-    "date": "2026-12-03",
-    "lexiconDataVersion": "phase2-textbook-relations-20261203",
-    "lexiconCorpusExpanded": false
+    "batch": "priority-nine-20261211",
+    "baselineCommit": "0cd16f133b2a7f62aef3da4b6152e09f477ad4a3",
+    "previousDataVersion": "2ffbaeb7582faf33221d",
+    "papers": 164,
+    "independentPapers": 163,
+    "mainPapers": 162,
+    "addedPapers": 9,
+    "date": "2026-12-11"
   }
 }

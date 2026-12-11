@@ -1,9 +1,9 @@
 (function (root) {
   'use strict';
-  const version = 'priority-nine-20261211';
+  const version = 'jyeoo-intake-20261211';
   const uiVersion = 'textbook-scope-ui-20261204';
   const base = 'data/classical-lexicon/' + version + '/';
-  const textbookScopeSpec={"path":"data/textbook-scope/scope-437e0187d6439cf9.json","bytes":90684,"sha256":"437e0187d6439cf9569c7ec4e2f880cfbeb85f8aef660837e4085ef764b51ac6"};
+  const textbookScopeSpec={"path":"data/textbook-scope/scope-701f254395c44e0e.json","bytes":90917,"sha256":"701f254395c44e0e4eacabd67ce0d724b303cb1e88c7421bcd64596dfc45c9a1"};
   const jobs = new Map(), cache = new Map();
   let manifest, index, ready;
   const anchorBindings = new WeakMap();
