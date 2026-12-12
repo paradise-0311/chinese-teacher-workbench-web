@@ -3,7 +3,7 @@
   const version = 'jyeoo-intake-20261211';
   const uiVersion = 'textbook-scope-ui-20261204';
   const base = 'data/classical-lexicon/' + version + '/';
-  const textbookScopeSpec={"path":"data/textbook-scope/scope-701f254395c44e0e.json","bytes":90917,"sha256":"701f254395c44e0e4eacabd67ce0d724b303cb1e88c7421bcd64596dfc45c9a1"};
+  const textbookScopeSpec={"path":"data/textbook-scope/scope-0746961cb72a6fb4.json","bytes":68340,"sha256":"0746961cb72a6fb47e411fe122c5f84636a67d965cded22a03038ae118c5484e"};
   const jobs = new Map(), cache = new Map();
   let manifest, index, ready;
   const anchorBindings = new WeakMap();

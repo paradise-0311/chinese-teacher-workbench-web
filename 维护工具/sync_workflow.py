@@ -3,6 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 import math
+import re
 
 MODULES = (
     'sources', 'questions_answers', 'paper_scope', 'stage_school', 'types',
@@ -144,6 +145,32 @@ def check_evidence(check, report_dir, cache):
     require(passed, '证据实际值与预期不符：' + relative + '#' + check['pointer'])
 
 
+def validate_textbook_scope(app):
+    """Reject derived book lookups that disagree with audited sense relations."""
+    app = Path(app)
+    builder = app / '维护工具/function-words/build_textbook_scope.py'
+    if not builder.is_file():
+        return
+    scopes = []
+    for name in ['classical-lexicon-controller.js', 'function-words-controller.js']:
+        source = app / '考情查询/app' / name
+        if not source.is_file():
+            continue
+        match = re.search(r'const textbookScopeSpec=(\{[^;]+\});', source.read_text('utf-8'))
+        if match:
+            scopes.append(json.loads(match[1]))
+    if not scopes:
+        return
+    require(all(value == scopes[0] for value in scopes), '实词与虚词引用不同的教材篇目索引')
+    scope = scopes[0]
+    target = (app / '考情查询' / scope['path']).resolve()
+    require(target.is_relative_to((app / '考情查询').resolve()), '教材索引路径越界')
+    require(target.stat().st_size == scope['bytes'] and file_sha(target) == scope['sha256'], '教材篇目索引校验不一致')
+    namespace = {'__name__': 'kq_scope_validation'}
+    exec(compile(builder.read_text('utf-8'), str(builder), 'exec'), namespace)
+    namespace['build'](app, check_scope=scope['path'])
+
+
 def validate_report(report_path, app, current_hashes=None, expected_batch=None, expected_papers=None):
     report_path, app = Path(report_path).resolve(), Path(app).resolve()
     require(report_path.is_file(), '缺少全模块同步验收报告；基础入库不等于全部同步')
@@ -152,6 +179,7 @@ def validate_report(report_path, app, current_hashes=None, expected_batch=None, 
     require(report.get('schema') == 'kq-full-sync-1', '同步报告schema不正确')
     require(Path(report.get('candidate_app', '')).resolve() == app, '同步报告不是当前候选')
     hashes = file_hashes(app) if current_hashes is None else current_hashes
+    validate_textbook_scope(app)
     require(fingerprint(app, hashes) == report.get('candidate_fingerprint'),
             '候选在同步验收后已改变，须重新验收')
     batch = report.get('batch_id')

@@ -233,5 +233,18 @@
     "mainPapers": 162,
     "addedPapers": 9,
     "date": "2026-12-11"
+  },
+  "textbookScopeCorrection": {
+    "version": "textbook-sense-scope-fix-20261212",
+    "date": "2026-12-12",
+    "baselineCommit": "45279b1c298cff894f29712a0041af2e84e1b395",
+    "classicalPolicy": "只按已核同词同义关联匹配已考义项",
+    "functionWordPolicy": "只按有效同用法关联匹配已考用法",
+    "reviewedMeaningsAndExamRecordsUnchanged": true,
+    "derivedScope": {
+      "path": "data/textbook-scope/scope-0746961cb72a6fb4.json",
+      "bytes": 68340,
+      "sha256": "0746961cb72a6fb47e411fe122c5f84636a67d965cded22a03038ae118c5484e"
+    }
   }
 }
