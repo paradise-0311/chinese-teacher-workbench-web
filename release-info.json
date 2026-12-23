@@ -6,7 +6,7 @@
   "previousMain": "00d16367534b811a52a6ef9abe798eae5cb50de1",
   "diagnostics": "diagnostics-3c.html",
   "reviewedMaterials": 10,
-  "bankVersion": "bank-basic-phase31-20261205",
+  "bankVersion": "bank-finals-20261223",
   "confirmedReadingGroup": {
     "date": "2026-11-25",
     "paperId": "七上|25-23-SEP",
@@ -246,5 +246,62 @@
       "bytes": 68340,
       "sha256": "0746961cb72a6fb47e411fe122c5f84636a67d965cded22a03038ae118c5484e"
     }
+  },
+  "bankFinalsRelease": {
+    "version": "bank-finals-20261223",
+    "scope": "web-only",
+    "baselineCommit": "c2a6e16dff1b9240b9d5ab7347b6b7cdeb8c0594",
+    "teacherReview": "2026-12-23",
+    "reviewSha256": "5ef6277fe1f77f967e78ffb0e7303704b2e961568e699c6b64d643b72d6a7147",
+    "sourceYear": "2025-2026",
+    "term": "上学期期末",
+    "groups": 26,
+    "questions": 83,
+    "selectable": 82,
+    "paused": [
+      "9A-F26-WY-S1#04"
+    ],
+    "pictures": 11,
+    "tables": 7,
+    "stages": [
+      15,
+      8,
+      3
+    ],
+    "groupIds": [
+      "7A-F26-ZH-F10",
+      "7A-F26-SG-J2",
+      "7A-F26-YD-C28",
+      "7B-F26-YD-C49",
+      "8A-F26-ZH-Q4",
+      "8A-F26-SG-L5",
+      "8A-F26-WY-M34",
+      "8A-F26-WY-M29",
+      "8A-F26-YD-C69",
+      "9A-F26-ZH-T21",
+      "9A-F26-ZH-T34",
+      "9A-F26-SG-U7",
+      "9A-F26-SG-U8",
+      "9A-F26-YD-W1",
+      "9A-F26-YD-W48",
+      "7A-F26-ZH-G8",
+      "7A-F26-ZH-G5",
+      "7A-F26-ZH-F1",
+      "7A-F26-SG-J14",
+      "7A-F26-WY-E49",
+      "7A-F26-WY-E20",
+      "8A-F26-WY-M10",
+      "9A-F26-WY-V65",
+      "8A-F26-WY-M1",
+      "9A-F26-WY-S1",
+      "9A-F26-SY-AA1"
+    ],
+    "teachingPools": {
+      "七上": 9,
+      "七下": 1,
+      "八上": 7,
+      "九上": 9
+    },
+    "unreviewedExcluded": 33
   }
 }

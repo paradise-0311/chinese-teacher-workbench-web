@@ -24,3 +24,9 @@
 # Keep immutable bank release bytes identical to integrity metadata.
 精品题库/运行资源/分层数据/bank-dedup-shijiang-20261205/** -text
 精品题库/打开题库.html -text
+
+# Preserve verified bank bytes for 2026 autumn finals
+精品题库/运行资源/分层数据/bank-finals-20261223/** -text
+精品题库/运行资源/正文/*.js -text
+精品题库/打开题库.html -text
+release-info.json -text
